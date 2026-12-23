@@ -1,0 +1,35 @@
+{
+  "manifestVersion": 1,
+  "repo": "sonic700/clicker-scripts",
+  "branch": "main",
+  "basePath": "",
+  "updatedAt": "2026-12-24T00:46:08+08:00",
+  "scripts": [
+    {
+      "id": "dc_steel_3v1_elio_poppy_gloria",
+      "name": "单钢 3v1 伤挑 极速HS1（小阳/波琵/25A小优）",
+      "stage": "伤害挑战 3v1 弱钢 · 哈乌 & 好胜毛蟹 (180s)",
+      "file": "dc_steel_3v1.json",
+      "steps": 21,
+      "taps": 41,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "b509d5e3fcb0a4f528a0734a1b38e55c4c64909207d23bf928c42e97e4bf7d01",
+      "updatedAt": "2026-12-24T00:46:08+08:00",
+      "notes": "伤害挑战 3v1 单体钢（哈乌 & 好胜毛蟹，180s，3x 速，Xiaomi 14 1200×2670）0 凹 536w+ 全自动脚本。\n【站位必须一致！】左 = 波琵 & 铁辙迹，中 = 冠军小阳 & 奈克洛兹玛（默认展开），右 = 25A小优 & 闪焰王牌。\n【潜能要求】\n• 冠军小阳：专属潜能「寻找光芒的尖牙」"
+    },
+    {
+      "id": "fire_tower_f39_double_mga",
+      "name": "火塔 F39 双MGA（阿尔银/阿尔丹/冠叶）",
+      "stage": "帕希欧高塔 火系 39F (bpId=74141)",
+      "file": "fire_tower_f39.json",
+      "steps": 50,
+      "taps": 104,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "76cd85f71cc5d15d4f0a8013a61f21cf1bf6027ad85043ad0d19876cf322819e",
+      "updatedAt": "2026-12-24T00:46:08+08:00",
+      "notes": "火塔 F39 双计量槽加速(Double-MGA) 8/8 稳过脚本（3x 速，Xiaomi 14 1200×2670 实机标定）。\n【站位重要】实机左=冠军叶子(actorSlot=2)，中=阿尔丹帝(actorSlot=1，开局默认展开)，右=阿尔小银(actorSlot=0)。\n【修复原轴Bug】原 export"
+    }
+  ]
+}
