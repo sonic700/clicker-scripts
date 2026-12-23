@@ -3186,15 +3186,15 @@
       "step": 36,
       "round": 16,
       "slotInRound": 2,
-      "label": "银「神圣之火・圣天」#3 全队挺住",
+      "label": "银「神圣之火」（防HP<50%锁圣天）",
       "actorSlot": 0,
-      "moveName": "神圣之火・圣天",
+      "moveName": "神圣之火",
       "moveType": "normal",
-      "moveSlot": 3,
+      "moveSlot": 1,
       "target": "none",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 1,
+      "gaugeCost": 3,
       "waitCondition": "move_ready",
       "branchIf": "",
       "pipelineGroup": 13,
@@ -3214,12 +3214,12 @@
         {
           "action": "tap",
           "x": 666,
-          "y": 2394,
+          "y": 2175,
           "x2": 666,
-          "y2": 2394,
+          "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "[FMN实际0G] 点银「神圣之火・圣天」"
+          "comment": "点银「神圣之火」（主轴/分支均不锁招）"
         }
       ]
     },
