@@ -3186,15 +3186,15 @@
       "step": 36,
       "round": 16,
       "slotInRound": 2,
-      "label": "银「神圣之火」（防HP<50%锁圣天）",
+      "label": "银「神圣之火・圣天」#3",
       "actorSlot": 0,
-      "moveName": "神圣之火",
+      "moveName": "神圣之火・圣天",
       "moveType": "normal",
-      "moveSlot": 1,
+      "moveSlot": 3,
       "target": "none",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 3,
+      "gaugeCost": 1,
       "waitCondition": "move_ready",
       "branchIf": "",
       "pipelineGroup": 13,
@@ -3214,12 +3214,12 @@
         {
           "action": "tap",
           "x": 666,
-          "y": 2175,
+          "y": 2394,
           "x2": 666,
-          "y2": 2175,
+          "y2": 2394,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点银「神圣之火」（主轴/分支均不锁招）"
+          "comment": "点银「神圣之火・圣天」#3"
         }
       ]
     },
@@ -3534,12 +3534,12 @@
       "step": 44,
       "round": 19,
       "slotInRound": 2,
-      "label": "银「神圣之火」→左（FMN 0G，压左路血量）",
+      "label": "银「神圣之火」（FMN 0G）",
       "actorSlot": 0,
       "moveName": "神圣之火",
       "moveType": "normal",
       "moveSlot": 1,
-      "target": "enemy_L",
+      "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
       "gaugeCost": 3,
@@ -3547,7 +3547,7 @@
       "branchIf": "",
       "pipelineGroup": 16,
       "barrier": false,
-      "targetSwitch": true,
+      "targetSwitch": false,
       "taps": [
         {
           "action": "tap",
@@ -3558,16 +3558,6 @@
           "durationMs": 60,
           "delayAfterMs": 220,
           "comment": "切到银（Leon(center) -> Silver(right)）"
-        },
-        {
-          "action": "tap",
-          "x": 376,
-          "y": 755,
-          "x2": 376,
-          "y2": 755,
-          "durationMs": 60,
-          "delayAfterMs": 200,
-          "comment": "切换目标敌方左"
         },
         {
           "action": "tap",
@@ -3626,12 +3616,12 @@
       "step": 46,
       "round": 20,
       "slotInRound": 1,
-      "label": "丹「炼狱」→左（挂灼伤降特防）",
+      "label": "丹「炼狱」",
       "actorSlot": 1,
       "moveName": "炼狱",
       "moveType": "normal",
       "moveSlot": 1,
-      "target": "enemy_L",
+      "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
       "gaugeCost": 4,
@@ -3708,12 +3698,12 @@
       "step": 48,
       "round": 21,
       "slotInRound": 1,
-      "label": "丹「炼狱」→右（压血降特防）",
+      "label": "丹「炼狱」",
       "actorSlot": 1,
       "moveName": "炼狱",
       "moveType": "normal",
       "moveSlot": 1,
-      "target": "enemy_R",
+      "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
       "gaugeCost": 4,
@@ -3721,7 +3711,7 @@
       "branchIf": "",
       "pipelineGroup": 16,
       "barrier": false,
-      "targetSwitch": true,
+      "targetSwitch": false,
       "taps": [
         {
           "action": "tap",
@@ -3732,16 +3722,6 @@
           "durationMs": 60,
           "delayAfterMs": 220,
           "comment": "切到丹（Leaf(left) -> Leon(center)）"
-        },
-        {
-          "action": "tap",
-          "x": 856,
-          "y": 752,
-          "x2": 856,
-          "y2": 752,
-          "durationMs": 60,
-          "delayAfterMs": 200,
-          "comment": "切换目标敌方右"
         },
         {
           "action": "tap",
@@ -3841,48 +3821,7 @@
       "step": 51,
       "round": 22,
       "slotInRound": 2,
-      "label": "银「神圣之火」（收尾补刀）",
-      "actorSlot": 0,
-      "moveName": "神圣之火",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "none",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 3,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "pipelineGroup": 18,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 1058,
-          "y": 2390,
-          "x2": 1058,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到银（Leon(center) -> Silver(right)）"
-        },
-        {
-          "action": "tap",
-          "x": 666,
-          "y": 2175,
-          "x2": 666,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点银「神圣之火」"
-        }
-      ]
-    },
-    {
-      "step": 52,
-      "round": 22,
-      "slotInRound": 3,
-      "label": "叶「瞪眼」（收尾减拍）",
+      "label": "叶「瞪眼」（补刀减拍）",
       "actorSlot": 2,
       "moveName": "瞪眼",
       "moveType": "normal",
@@ -3899,13 +3838,13 @@
       "taps": [
         {
           "action": "tap",
-          "x": 140,
+          "x": 141,
           "y": 2390,
-          "x2": 140,
+          "x2": 141,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
-          "comment": "切到叶（Silver(right) -> Leaf(left)）"
+          "comment": "切到叶（Leon(center) -> Leaf(left)）"
         },
         {
           "action": "tap",
@@ -3920,7 +3859,7 @@
       ]
     },
     {
-      "step": 53,
+      "step": 52,
       "round": 23,
       "slotInRound": 1,
       "label": "丹「炼狱」（收尾补刀）",
@@ -3961,51 +3900,10 @@
       ]
     },
     {
-      "step": 54,
+      "step": 53,
       "round": 23,
       "slotInRound": 2,
-      "label": "银「神圣之火」（收尾补刀）",
-      "actorSlot": 0,
-      "moveName": "神圣之火",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "none",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 3,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "pipelineGroup": 18,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 1058,
-          "y": 2390,
-          "x2": 1058,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到银（Leon(center) -> Silver(right)）"
-        },
-        {
-          "action": "tap",
-          "x": 666,
-          "y": 2175,
-          "x2": 666,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点银「神圣之火」"
-        }
-      ]
-    },
-    {
-      "step": 55,
-      "round": 23,
-      "slotInRound": 3,
-      "label": "叶「瞪眼」（收尾减拍）",
+      "label": "叶「瞪眼」（补刀减拍）",
       "actorSlot": 2,
       "moveName": "瞪眼",
       "moveType": "normal",
@@ -4022,13 +3920,95 @@
       "taps": [
         {
           "action": "tap",
-          "x": 140,
+          "x": 141,
           "y": 2390,
-          "x2": 140,
+          "x2": 141,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
-          "comment": "切到叶（Silver(right) -> Leaf(left)）"
+          "comment": "切到叶（Leon(center) -> Leaf(left)）"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点叶「瞪眼」"
+        }
+      ]
+    },
+    {
+      "step": 54,
+      "round": 24,
+      "slotInRound": 1,
+      "label": "丹「炼狱」（收尾补刀）",
+      "actorSlot": 1,
+      "moveName": "炼狱",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "pipelineGroup": 18,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到丹（Leaf(left) -> Leon(center)）"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点丹「炼狱」"
+        }
+      ]
+    },
+    {
+      "step": 55,
+      "round": 24,
+      "slotInRound": 2,
+      "label": "叶「瞪眼」（补刀减拍）",
+      "actorSlot": 2,
+      "moveName": "瞪眼",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 5200,
+      "gaugeCost": 1,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "pipelineGroup": 18,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到叶（Leon(center) -> Leaf(left)）"
         },
         {
           "action": "tap",
@@ -4044,7 +4024,7 @@
     },
     {
       "step": 56,
-      "round": 24,
+      "round": 25,
       "slotInRound": 1,
       "label": "丹「炼狱」（收尾补刀）",
       "actorSlot": 1,
@@ -4080,129 +4060,6 @@
           "durationMs": 60,
           "delayAfterMs": 0,
           "comment": "点丹「炼狱」"
-        }
-      ]
-    },
-    {
-      "step": 57,
-      "round": 24,
-      "slotInRound": 2,
-      "label": "银「神圣之火」（收尾补刀）",
-      "actorSlot": 0,
-      "moveName": "神圣之火",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "none",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 3,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "pipelineGroup": 18,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 1058,
-          "y": 2390,
-          "x2": 1058,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到银（Leon(center) -> Silver(right)）"
-        },
-        {
-          "action": "tap",
-          "x": 666,
-          "y": 2175,
-          "x2": 666,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点银「神圣之火」"
-        }
-      ]
-    },
-    {
-      "step": 58,
-      "round": 24,
-      "slotInRound": 3,
-      "label": "叶「瞪眼」（收尾减拍）",
-      "actorSlot": 2,
-      "moveName": "瞪眼",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "none",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 5200,
-      "gaugeCost": 1,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "pipelineGroup": 18,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 140,
-          "y": 2390,
-          "x2": 140,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到叶（Silver(right) -> Leaf(left)）"
-        },
-        {
-          "action": "tap",
-          "x": 158,
-          "y": 2175,
-          "x2": 158,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点叶「瞪眼」"
-        }
-      ]
-    },
-    {
-      "step": 59,
-      "round": 25,
-      "slotInRound": 1,
-      "label": "[S7] 丹拍组招式（终结兜底）",
-      "actorSlot": 1,
-      "moveName": "烈焰万丈的神招之大字爆炎",
-      "moveType": "sync",
-      "moveSlot": 0,
-      "target": "none",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 1500,
-      "gaugeCost": 0,
-      "waitCondition": "sync_ready",
-      "branchIf": "",
-      "pipelineGroup": 19,
-      "barrier": true,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 806,
-          "y": 2390,
-          "x2": 806,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到丹（Leaf(left) -> Leon(center)）"
-        },
-        {
-          "action": "tap",
-          "x": 600,
-          "y": 2266,
-          "x2": 600,
-          "y2": 2266,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点丹拍组招式"
         }
       ]
     }

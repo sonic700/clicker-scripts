@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-24T02:24:28+08:00",
+  "updatedAt": "2026-12-24T07:38:20+08:00",
   "scripts": [
     {
       "id": "dc_steel_3v1_elio_poppy_gloria",
@@ -23,12 +23,12 @@
       "name": "火塔 F39 双MGA（阿尔银/阿尔丹/冠叶）",
       "stage": "帕希欧高塔 火系 39F (bpId=74141)",
       "file": "fire_tower_f39.json",
-      "steps": 59,
-      "taps": 124,
+      "steps": 56,
+      "taps": 116,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "8a2f3368d97bfd3e32f30ff813e7dad187e7bf3d76997474a1c3399c19738b81",
-      "updatedAt": "2026-12-24T02:24:28+08:00",
+      "sha256": "3ac585bc60a88fb103e42b57e8711aebcc96ff40202cba05f8e82b75654baee2",
+      "updatedAt": "2026-12-24T07:38:20+08:00",
       "notes": "火塔 F39 双计量槽加速(Double-MGA) 8/8 稳过脚本（3x 速，Xiaomi 14 1200×2670 实机标定）。\n【站位重要】实机左=冠军叶子(actorSlot=2)，中=阿尔丹帝(actorSlot=1，开局默认展开)，右=阿尔小银(actorSlot=0)。\n【修复原轴Bug】原 export"
     }
   ]
