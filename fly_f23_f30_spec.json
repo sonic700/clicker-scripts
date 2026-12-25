@@ -1,0 +1,2707 @@
+{
+  "schemaVersion": 1,
+  "id": "fly_f23_f30_spec",
+  "name": "飞行塔 F23/25/26/28/29/30 三神特攻通杀（雕+洛+龙）",
+  "stage": "帕希欧高塔 · 飞行属性 F23 / F25 / F26 / F28 / F29 / F30",
+  "resolution": {
+    "width": 1200,
+    "height": 2670
+  },
+  "gameSpeed": 3,
+  "notes": "【站位必须一致】左 = 1/5 青绿快龙，中 = 5/5 阿尔洛奇亚（默认展开+1号主坦），右 = 3/5 阿尔比雕。\n【通用 6 层】一套通刷 F23(异常)、F25(物免)、F26(异常)、F28(物免)、F29(异常)、F30(水君Boss)，全部在敌拍前 100% 收割！",
+  "team": [
+    {
+      "slot": 0,
+      "uid": 0,
+      "pairId": "10021910000",
+      "screenSlot": 2,
+      "screenPosition": "right",
+      "name": "阿尔比雕",
+      "pair": "阿尔青绿 & 大比鸟",
+      "role": "双阿尔(-1抵抗/+30%招式) / 关都斗阵(特殊) / 全体混乱 / Mega全体拍",
+      "moveLevel": 3,
+      "level": 180,
+      "luckySkill": "击中要害时威力提升2",
+      "luckySkillId": 13010602,
+      "gridEnergy": 62,
+      "gridCoords": [
+        [
+          -2,
+          -3
+        ],
+        [
+          -2,
+          5
+        ],
+        [
+          -1,
+          -3
+        ],
+        [
+          -1,
+          -2
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          4
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          -3
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          -4
+        ],
+        [
+          3,
+          -5
+        ]
+      ],
+      "gridSummary": "3LV 62/66E（上场拍强5(3,-5)、依特攻拍(-2,5)、混乱全伤3(-2,-3)、拍后特强2(-1,4)、0E特攻+20&拍+50）",
+      "gridPng": "grid-fly-arcpidgeot-3lv-62e.png"
+    },
+    {
+      "slot": 1,
+      "uid": 1,
+      "pairId": "10112900000",
+      "screenSlot": 1,
+      "screenPosition": "center",
+      "name": "阿尔洛奇亚",
+      "pair": "阿尔阿响 & 洛奇亚",
+      "role": "中位默认展开+主坦 / 全员麻痹 / 圣海750BP×2+100%畏缩 / -4BC / 全体拍",
+      "moveLevel": 5,
+      "level": 180,
+      "luckySkill": "击中要害时威力提升2",
+      "luckySkillId": 13010602,
+      "gridEnergy": 64,
+      "gridCoords": [
+        [
+          -2,
+          2
+        ],
+        [
+          -2,
+          3
+        ],
+        [
+          -2,
+          4
+        ],
+        [
+          -2,
+          5
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          -3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          -5
+        ],
+        [
+          3,
+          -4
+        ]
+      ],
+      "gridSummary": "5LV 64/70E（必中化(1,3)、首次上场拍强4(2,3)、电磁波绝佳9(3,-4)、麻痹威3(3,-5)、蓝天HP回复1(-2,4)、麻痹拍9(-2,5)、0E全点）",
+      "gridPng": "grid-fly-arclugia-5lv-64e.png"
+    },
+    {
+      "slot": 2,
+      "uid": 2,
+      "pairId": "10021400000",
+      "screenSlot": 0,
+      "screenPosition": "left",
+      "name": "青绿快龙",
+      "pair": "青绿 & 快龙",
+      "role": "开场EX蓝天领域(3.0×) / 2关都大师(+35%) / 物理核爆(F24/F27主C) / 全体Def-6",
+      "moveLevel": 1,
+      "level": 180,
+      "luckySkill": "击中要害时威力提升2",
+      "luckySkillId": 13010602,
+      "gridEnergy": 49,
+      "gridCoords": [
+        [
+          -4,
+          0
+        ],
+        [
+          -4,
+          1
+        ],
+        [
+          -4,
+          2
+        ],
+        [
+          -3,
+          -2
+        ],
+        [
+          -3,
+          -1
+        ],
+        [
+          -3,
+          2
+        ],
+        [
+          -2,
+          -2
+        ],
+        [
+          -2,
+          -1
+        ],
+        [
+          -2,
+          1
+        ],
+        [
+          -2,
+          2
+        ],
+        [
+          -1,
+          -2
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          -2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "gridSummary": "1LV 49/60E（0E三拍+90BP(-4,0/-4,1/-4,2)、攻击下降无效(3,-2)、全攻/招式威力/双防HP格）",
+      "gridPng": "grid-fly-bluedragonite-1lv-49e.png"
+    }
+  ],
+  "hudCoords": {
+    "panelLayout": {
+      "mode": "expanded_bubble",
+      "defaultExpandedScreenSlot": 1,
+      "defaultExpandedActorSlot": 1,
+      "bubbleWidth": 660,
+      "bubbleHeight": 510,
+      "bubbleYRange": [
+        2030,
+        2540
+      ],
+      "horizontalStep": 254,
+      "bubbles": {
+        "left": {
+          "screenSlot": 0,
+          "actorSlot": 2,
+          "character": "青绿 & 快龙",
+          "x1": 18,
+          "x2": 674,
+          "centerX": 346,
+          "domeTip": [
+            228,
+            2036
+          ]
+        },
+        "center": {
+          "screenSlot": 1,
+          "actorSlot": 1,
+          "character": "阿尔阿响 & 洛奇亚",
+          "x1": 270,
+          "x2": 930,
+          "centerX": 600,
+          "domeTip": [
+            600,
+            2036
+          ]
+        },
+        "right": {
+          "screenSlot": 2,
+          "actorSlot": 0,
+          "character": "阿尔青绿 & 大比鸟",
+          "x1": 522,
+          "x2": 1182,
+          "centerX": 854,
+          "domeTip": [
+            972,
+            2036
+          ]
+        }
+      }
+    },
+    "slotMap": {
+      "byActorSlot": {
+        "0": {
+          "actorSlot": 0,
+          "uid": 0,
+          "pairId": "10021910000",
+          "name": "阿尔青绿 & 大比鸟",
+          "screenPosition": "right",
+          "screenSlot": 2
+        },
+        "1": {
+          "actorSlot": 1,
+          "uid": 1,
+          "pairId": "10112900000",
+          "name": "阿尔阿响 & 洛奇亚",
+          "screenPosition": "center",
+          "screenSlot": 1
+        },
+        "2": {
+          "actorSlot": 2,
+          "uid": 2,
+          "pairId": "10021400000",
+          "name": "青绿 & 快龙",
+          "screenPosition": "left",
+          "screenSlot": 0
+        }
+      },
+      "byScreenSlot": {
+        "0": {
+          "screenSlot": 0,
+          "screenPosition": "left",
+          "actorSlot": 2,
+          "name": "青绿 & 快龙"
+        },
+        "1": {
+          "screenSlot": 1,
+          "screenPosition": "center",
+          "actorSlot": 1,
+          "name": "阿尔阿响 & 洛奇亚"
+        },
+        "2": {
+          "screenSlot": 2,
+          "screenPosition": "right",
+          "actorSlot": 0,
+          "name": "阿尔青绿 & 大比鸟"
+        }
+      }
+    },
+    "allySelect": {
+      "description": "Mini-card tap coordinates to expand target ally when another ally is currently expanded. Safe portrait area y=2390 (card spans y=2192..2465).",
+      "byCurrentScreenSlot": {
+        "0": {
+          "1": {
+            "x": 806,
+            "y": 2390,
+            "targetScreenSlot": 1,
+            "targetActorSlot": 1,
+            "name": "阿尔阿响 & 洛奇亚",
+            "cardBBox": [
+              692,
+              2193,
+              229,
+              272
+            ]
+          },
+          "2": {
+            "x": 1060,
+            "y": 2390,
+            "targetScreenSlot": 2,
+            "targetActorSlot": 0,
+            "name": "阿尔青绿 & 大比鸟",
+            "cardBBox": [
+              944,
+              2192,
+              233,
+              273
+            ]
+          }
+        },
+        "1": {
+          "0": {
+            "x": 141,
+            "y": 2390,
+            "targetScreenSlot": 0,
+            "targetActorSlot": 2,
+            "name": "青绿 & 快龙",
+            "cardBBox": [
+              26,
+              2192,
+              231,
+              273
+            ]
+          },
+          "2": {
+            "x": 1058,
+            "y": 2390,
+            "targetScreenSlot": 2,
+            "targetActorSlot": 0,
+            "name": "阿尔青绿 & 大比鸟",
+            "cardBBox": [
+              940,
+              2189,
+              237,
+              276
+            ]
+          }
+        },
+        "2": {
+          "0": {
+            "x": 140,
+            "y": 2390,
+            "targetScreenSlot": 0,
+            "targetActorSlot": 2,
+            "name": "青绿 & 快龙",
+            "cardBBox": [
+              26,
+              2194,
+              228,
+              271
+            ]
+          },
+          "1": {
+            "x": 394,
+            "y": 2390,
+            "targetScreenSlot": 1,
+            "targetActorSlot": 1,
+            "name": "阿尔阿响 & 洛奇亚",
+            "cardBBox": [
+              280,
+              2194,
+              228,
+              271
+            ]
+          }
+        }
+      },
+      "byCurrentActorSlot": {
+        "0": {
+          "1": {
+            "x": 394,
+            "y": 2390,
+            "note": "Silver(right) -> Leon(center)"
+          },
+          "2": {
+            "x": 140,
+            "y": 2390,
+            "note": "Silver(right) -> Leaf(left)"
+          }
+        },
+        "1": {
+          "0": {
+            "x": 1058,
+            "y": 2390,
+            "note": "Leon(center) -> Silver(right)"
+          },
+          "2": {
+            "x": 141,
+            "y": 2390,
+            "note": "Leon(center) -> Leaf(left)"
+          }
+        },
+        "2": {
+          "0": {
+            "x": 1060,
+            "y": 2390,
+            "note": "Leaf(left) -> Silver(right)"
+          },
+          "1": {
+            "x": 806,
+            "y": 2390,
+            "note": "Leaf(left) -> Leon(center)"
+          }
+        }
+      },
+      "expandedPositionHints": {
+        "0": {
+          "x": 1060,
+          "y": 2390,
+          "note": "阿尔小银 (screen right), valid when Leaf or Leon expanded"
+        },
+        "1": {
+          "x": 600,
+          "y": 2390,
+          "note": "阿尔丹帝 (screen center); when collapsed tap (806,2390) from Leaf or (394,2390) from Silver"
+        },
+        "2": {
+          "x": 140,
+          "y": 2390,
+          "note": "冠军叶子 (screen left), valid when Leon or Silver expanded"
+        }
+      }
+    },
+    "moveSlot": {
+      "buttonLayout": {
+        "1": "top-left (TL)",
+        "2": "top-right (TR)",
+        "3": "bottom-left (BL)",
+        "4": "bottom-right (BR)"
+      },
+      "buttonRadiusPx": 98,
+      "byScreenSlot": {
+        "0": {
+          "screenPosition": "left",
+          "actorSlot": 2,
+          "name": "青绿 & 快龙",
+          "1": {
+            "x": 158,
+            "y": 2175,
+            "pos": "TL"
+          },
+          "2": {
+            "x": 534,
+            "y": 2175,
+            "pos": "TR"
+          },
+          "3": {
+            "x": 158,
+            "y": 2394,
+            "pos": "BL"
+          },
+          "4": {
+            "x": 534,
+            "y": 2394,
+            "pos": "BR"
+          },
+          "sync": {
+            "x": 346,
+            "y": 2266
+          }
+        },
+        "1": {
+          "screenPosition": "center",
+          "actorSlot": 1,
+          "name": "阿尔阿响 & 洛奇亚",
+          "1": {
+            "x": 412,
+            "y": 2175,
+            "pos": "TL"
+          },
+          "2": {
+            "x": 788,
+            "y": 2175,
+            "pos": "TR"
+          },
+          "3": {
+            "x": 412,
+            "y": 2394,
+            "pos": "BL"
+          },
+          "4": {
+            "x": 788,
+            "y": 2394,
+            "pos": "BR"
+          },
+          "sync": {
+            "x": 600,
+            "y": 2266
+          },
+          "maxToggle": {
+            "x": 600,
+            "y": 2436
+          }
+        },
+        "2": {
+          "screenPosition": "right",
+          "actorSlot": 0,
+          "name": "阿尔青绿 & 大比鸟",
+          "1": {
+            "x": 666,
+            "y": 2175,
+            "pos": "TL"
+          },
+          "2": {
+            "x": 1042,
+            "y": 2175,
+            "pos": "TR"
+          },
+          "3": {
+            "x": 666,
+            "y": 2394,
+            "pos": "BL"
+          },
+          "4": {
+            "x": 1042,
+            "y": 2394,
+            "pos": "BR"
+          },
+          "sync": {
+            "x": 854,
+            "y": 2266
+          }
+        }
+      },
+      "byActorSlot": {
+        "0": {
+          "name": "阿尔青绿 & 大比鸟",
+          "screenPosition": "right",
+          "screenSlot": 2,
+          "1": {
+            "x": 666,
+            "y": 2175,
+            "pos": "TL",
+            "moveId": 6158,
+            "moveName": "暴风・圣岚",
+            "gaugeBars": 4,
+            "mp": null,
+            "type": "buddy_special_attack",
+            "target": "all_enemies"
+          },
+          "2": {
+            "x": 1042,
+            "y": 2175,
+            "pos": "TR",
+            "moveId": 182,
+            "moveName": "守住",
+            "gaugeBars": 2,
+            "mp": 1,
+            "type": "status",
+            "target": "self"
+          },
+          "3": {
+            "x": 666,
+            "y": 2394,
+            "pos": "BL",
+            "moveId": 403,
+            "moveName": "空气斩/天刃",
+            "gaugeBars": 2,
+            "mp": null,
+            "type": "special_attack",
+            "target": "single_enemy"
+          },
+          "4": {
+            "x": 1042,
+            "y": 2394,
+            "pos": "BR",
+            "moveId": 10213,
+            "moveName": "就让你见识见识吧!",
+            "gaugeBars": 0,
+            "mp": 1,
+            "type": "trainer_move",
+            "target": "self"
+          },
+          "sync": {
+            "x": 854,
+            "y": 2266,
+            "moveId": 64700,
+            "moveName": "云散天开的神招之暴风"
+          }
+        },
+        "1": {
+          "name": "阿尔阿响 & 洛奇亚",
+          "screenPosition": "center",
+          "screenSlot": 1,
+          "1": {
+            "x": 412,
+            "y": 2175,
+            "pos": "TL",
+            "moveId": 177,
+            "moveName": "气旋攻击",
+            "gaugeBars": 4,
+            "mp": null,
+            "type": "special_attack",
+            "target": "single_enemy"
+          },
+          "2": {
+            "x": 788,
+            "y": 2175,
+            "pos": "TR",
+            "moveId": 86,
+            "moveName": "电磁波",
+            "gaugeBars": 2,
+            "mp": null,
+            "type": "status",
+            "target": "single_enemy"
+          },
+          "3": {
+            "x": 412,
+            "y": 2394,
+            "pos": "BL",
+            "moveId": 6133,
+            "moveName": "气旋攻击・圣海",
+            "gaugeBars": 4,
+            "mp": 1,
+            "type": "buddy_special_attack",
+            "target": "single_enemy"
+          },
+          "4": {
+            "x": 788,
+            "y": 2394,
+            "pos": "BR",
+            "moveId": 11122,
+            "moveName": "展现灵魂的光辉!",
+            "gaugeBars": 0,
+            "mp": 1,
+            "type": "trainer_move",
+            "target": "self"
+          },
+          "sync": {
+            "x": 600,
+            "y": 2266,
+            "moveId": 114900,
+            "moveName": "银河落九天的神招之气旋攻击"
+          }
+        },
+        "2": {
+          "name": "青绿 & 快龙",
+          "screenPosition": "left",
+          "screenSlot": 0,
+          "1": {
+            "x": 158,
+            "y": 2175,
+            "pos": "TL",
+            "moveId": 6228,
+            "moveName": "白翼之燕返",
+            "gaugeBars": 3,
+            "mp": null,
+            "type": "buddy_physical_attack",
+            "target": "all_enemies"
+          },
+          "2": {
+            "x": 534,
+            "y": 2175,
+            "pos": "TR",
+            "moveId": 6229,
+            "moveName": "终极冲击・霸极",
+            "gaugeBars": 0,
+            "mp": 1,
+            "type": "buddy_physical_attack",
+            "target": "all_enemies"
+          },
+          "3": {
+            "x": 158,
+            "y": 2394,
+            "pos": "BL",
+            "moveId": 6230,
+            "moveName": "瞬光之神速",
+            "gaugeBars": 0,
+            "mp": 1,
+            "type": "buddy_physical_attack",
+            "target": "all_enemies"
+          },
+          "4": {
+            "x": 534,
+            "y": 2394,
+            "pos": "BR",
+            "moveId": 10212,
+            "moveName": "放马过来吧!",
+            "gaugeBars": 0,
+            "mp": 1,
+            "type": "trainer_move",
+            "target": "self"
+          },
+          "sync": {
+            "x": 346,
+            "y": 2266,
+            "moveId": 65600,
+            "moveName": "将爱化作力量之飞翔"
+          }
+        }
+      }
+    },
+    "syncMove": {
+      "0": {
+        "x": 854,
+        "y": 2266,
+        "screenPosition": "right",
+        "name": "阿尔青绿 & 大比鸟"
+      },
+      "1": {
+        "x": 600,
+        "y": 2266,
+        "screenPosition": "center",
+        "name": "阿尔阿响 & 洛奇亚"
+      },
+      "2": {
+        "x": 346,
+        "y": 2266,
+        "screenPosition": "left",
+        "name": "青绿 & 快龙"
+      }
+    },
+    "maxMove": {
+      "ownerActorSlot": 1,
+      "ownerScreenSlot": 1,
+      "ownerName": "阿尔丹帝 & 喷火龙",
+      "requiresTwoTaps": true,
+      "toggleBtn": {
+        "x": 600,
+        "y": 2436,
+        "label": "拍组极巨化",
+        "bbox": [
+          508,
+          2365,
+          184,
+          133
+        ]
+      },
+      "subPanelWaitMs": 350,
+      "subMoves": {
+        "1": {
+          "x": 412,
+          "y": 2175,
+          "pos": "TL",
+          "moveId": 7047,
+          "moveName": "超极巨地狱灭焰",
+          "sourceMove": "炼狱",
+          "note": "Verified on m_238.5s.png (recommended tap target)"
+        },
+        "2": {
+          "x": 788,
+          "y": 2175,
+          "pos": "TR",
+          "moveId": 7039,
+          "moveName": "极巨防壁",
+          "sourceMove": "守住",
+          "target": "ally_single"
+        },
+        "3": {
+          "x": 412,
+          "y": 2394,
+          "pos": "BL",
+          "moveId": 7047,
+          "moveName": "超极巨地狱灭焰",
+          "sourceMove": "大字爆炎・神火"
+        },
+        "4": {
+          "x": 788,
+          "y": 2394,
+          "pos": "BR",
+          "moveName": null,
+          "note": "Empty slot"
+        }
+      },
+      "backBtn": {
+        "x": 600,
+        "y": 2436,
+        "label": "返回"
+      }
+    },
+    "enemyTarget": {
+      "L": {
+        "x": 376,
+        "y": 755,
+        "label": "左敌 (肋骨海龟)",
+        "bodyBBox": [
+          325,
+          715,
+          103,
+          97
+        ]
+      },
+      "C": {
+        "x": 618,
+        "y": 718,
+        "label": "中敌 (始祖大鸟)",
+        "bodyBBox": [
+          530,
+          660,
+          170,
+          115
+        ]
+      },
+      "R": {
+        "x": 856,
+        "y": 752,
+        "label": "右敌 (庞岩怪)",
+        "bodyBBox": [
+          790,
+          700,
+          130,
+          115
+        ]
+      },
+      "enemy_L": {
+        "x": 376,
+        "y": 755
+      },
+      "enemy_C": {
+        "x": 618,
+        "y": 718
+      },
+      "enemy_R": {
+        "x": 856,
+        "y": 752
+      }
+    },
+    "allyHealTarget": {
+      "opensModal": true,
+      "modalTitle": "要用在哪對拍組上？",
+      "modalWaitMs": 320,
+      "byScreenSlot": {
+        "0": {
+          "x": 319,
+          "y": 2304,
+          "label": "左翼 (冠军叶子 & 火焰鸟)",
+          "cardBBox": [
+            196,
+            2162,
+            246,
+            284
+          ]
+        },
+        "1": {
+          "x": 602,
+          "y": 2304,
+          "label": "中锋 (阿尔丹帝 & 喷火龙)",
+          "cardBBox": [
+            480,
+            2162,
+            244,
+            284
+          ]
+        },
+        "2": {
+          "x": 885,
+          "y": 2304,
+          "label": "右翼 (阿尔小银 & 凤王)",
+          "cardBBox": [
+            762,
+            2162,
+            246,
+            284
+          ]
+        }
+      },
+      "byActorSlot": {
+        "0": {
+          "x": 885,
+          "y": 2304,
+          "label": "右翼 (阿尔小银 & 凤王)",
+          "screenPosition": "right"
+        },
+        "1": {
+          "x": 602,
+          "y": 2304,
+          "label": "中锋 (阿尔丹帝 & 喷火龙)",
+          "screenPosition": "center"
+        },
+        "2": {
+          "x": 319,
+          "y": 2304,
+          "label": "左翼 (冠军叶子 & 火焰鸟)",
+          "screenPosition": "left"
+        }
+      },
+      "ally_0": {
+        "x": 885,
+        "y": 2304,
+        "note": "阿尔小银 (右翼)"
+      },
+      "ally_1": {
+        "x": 602,
+        "y": 2304,
+        "note": "阿尔丹帝 (中锋)"
+      },
+      "ally_2": {
+        "x": 319,
+        "y": 2304,
+        "note": "冠军叶子 (左翼)"
+      },
+      "cancelBtn": {
+        "x": 81,
+        "y": 2576,
+        "label": "返回"
+      }
+    },
+    "topBar": {
+      "pauseBtn": {
+        "x": 73,
+        "y": 208,
+        "bbox": [
+          25,
+          158,
+          96,
+          81
+        ],
+        "rgbLive": [
+          122,
+          167,
+          180
+        ],
+        "rgbPaused": [
+          26,
+          61,
+          85
+        ]
+      },
+      "speedBtn": {
+        "x": 882,
+        "y": 184,
+        "bbox": [
+          780,
+          120,
+          184,
+          97
+        ],
+        "rgb3x": [
+          123,
+          176,
+          174
+        ]
+      },
+      "autoBtn": {
+        "x": 1096,
+        "y": 190,
+        "bbox": [
+          1016,
+          156,
+          159,
+          67
+        ],
+        "rgbOff": [
+          144,
+          198,
+          201
+        ]
+      }
+    },
+    "timing3xMs": {
+      "comment": "Measured directly from Screenrecorder-2026-12-20-23-00-34-35.mp4 (3x speed, pause spans excluded: 49.9-59.8s, 93.5-94.0s, 104.3-104.8s, 130.1-132.0s, 150.8-155.8s).",
+      "pauseSpansExcludedSec": [
+        [
+          49.9,
+          59.8
+        ],
+        [
+          93.5,
+          94.0
+        ],
+        [
+          104.3,
+          104.8
+        ],
+        [
+          130.1,
+          132.0
+        ],
+        [
+          150.8,
+          155.8
+        ]
+      ],
+      "openingPassiveSettlingMs": 3200,
+      "allySwitchDelayMs": 220,
+      "enemyTargetTapDelayMs": 200,
+      "potionModalOpenDelayMs": 320,
+      "maxSubPanelOpenDelayMs": 350,
+      "playerNormalMoveTapGapMs": 550,
+      "normalMoveExecAnimMs": 1350,
+      "statusOrTrainerMoveAnimMs": 1150,
+      "enemyNormalMoveAnimMs": 1450,
+      "roundQueueToNextRoundMs": 4200,
+      "syncCutscenePlayerMs": 3250,
+      "syncCutsceneRangeMs": [
+        3000,
+        3500
+      ],
+      "syncCutsceneEnemyMs": 3250,
+      "maxMoveCutsceneMs": 5000,
+      "exSunDeployExtraMs": 800,
+      "flinchOrPassiveBannerExtraMs": 450,
+      "observedSyncTimestampsSec": {
+        "silverS1": [
+          35.25,
+          38.25
+        ],
+        "leafS2_withBriefPause": [
+          93.0,
+          97.5
+        ],
+        "leonS3": [
+          135.0,
+          138.25
+        ],
+        "enemySync1": [
+          196.0,
+          199.25
+        ],
+        "enemySync2AndMax": [
+          236.0,
+          241.0
+        ]
+      },
+      "recommendedScriptDefaults": {
+        "waitBeforeSyncMs": 450,
+        "waitAfterSyncMs": 3800,
+        "waitAfterMaxMs": 5200,
+        "waitAfterSlot1NormalMs": 450,
+        "waitAfterSlot2NormalMs": 450,
+        "waitAfterSlot3RoundEndMs": 4000,
+        "waitAfterEnemySyncRoundMs": 4200
+      }
+    }
+  },
+  "visionRois": {
+    "battleActive": {
+      "description": "True when bottom gauge bezel/cyan bar is visible AND top-left pause button is not darkened by pause modal. Verified 15/15.",
+      "pauseBtnProbe": {
+        "x": 60,
+        "y": 195,
+        "w": 26,
+        "h": 25,
+        "liveRgb": [
+          122,
+          167,
+          180
+        ],
+        "pausedRgb": [
+          26,
+          61,
+          85
+        ],
+        "minMean": 95
+      },
+      "gaugeBarRegion": {
+        "x": 186,
+        "y": 2576,
+        "w": 824,
+        "h": 63,
+        "cyanRatioMin": 0.3,
+        "liveRatioRange": [
+          0.85,
+          0.88
+        ],
+        "animRatio": 0.0
+      }
+    },
+    "expandedSlot": {
+      "description": "Chroma-agnostic dome top probes (works on Fire/pink AND Ice/cyan bubbles). Check selectAllyModal first, then maxSubPanel, then these 3 strips: L&!R -> 0, R&!L -> 2, C&!L&!R -> 1. Verified 15/15.",
+      "left": {
+        "x": 120,
+        "y": 2062,
+        "w": 50,
+        "h": 14
+      },
+      "center": {
+        "x": 575,
+        "y": 2055,
+        "w": 50,
+        "h": 14
+      },
+      "right": {
+        "x": 1030,
+        "y": 2062,
+        "w": 50,
+        "h": 14
+      },
+      "rule": "max(r,g,b) > 175 && (max(r,g,b) - min(r,g,b)) > 38"
+    },
+    "selectAllyModal": {
+      "description": "Teal header bar of '要用在哪對拍組上？' Potion modal. Check BEFORE battleActive gaugeBar because modal dims the gauge behind it.",
+      "x": 350,
+      "y": 2050,
+      "w": 500,
+      "h": 30,
+      "sampleRgb": [
+        62,
+        118,
+        130
+      ],
+      "rule": "b > 100 && g > 90 && r < 90 && (b - r) > 40"
+    },
+    "maxSubPanel": {
+      "description": "Dark interior of 拍组极巨化 sub-move panel (where Sync hex normally sits).",
+      "x": 520,
+      "y": 2150,
+      "w": 160,
+      "h": 200,
+      "sampleRgb": [
+        51,
+        51,
+        51
+      ],
+      "rule": "max(r,g,b) < 85 && gaugeBar.cyanRatio >= 0.30"
+    },
+    "syncReady": {
+      "description": "Rainbow interior hue detector inside [cx-62, 2234, 124, 78] (strictly below top Physical/Special badge y<=2233 and above Leaf dark-blue hat y>=2330). Replaces 12-pt ring which false-triggered Silver at BC=6/2 via Physical red/yellow icon at k=8,9,10. Verified 19/19 (250x gap): BC=0 ready lime=0.232..0.260, viol=0.120..0.152 vs all 16 BC=1..9 wait frames lime=0.000..0.001, viol=0.000..0.001.",
+      "interiorOffset": {
+        "dx": -62,
+        "y": 2234,
+        "w": 124,
+        "h": 78
+      },
+      "limeRule": "g >= r - 6 && (g - b) >= 28 && g >= 135",
+      "limeMinFrac": 0.06,
+      "violetRule": "(b - g) >= 22 && (r - g) >= 15 && b >= 130",
+      "violetMinFrac": 0.04,
+      "byScreenSlot": {
+        "0": {
+          "cx": 346,
+          "cy": 2266,
+          "interiorBox": {
+            "x": 284,
+            "y": 2234,
+            "w": 124,
+            "h": 78
+          },
+          "digitBox": {
+            "x": 332,
+            "y": 2334,
+            "w": 28,
+            "h": 34,
+            "note": "Leaf dark-blue hat poisons darkBlueFrac=0.294; do NOT use!"
+          }
+        },
+        "1": {
+          "cx": 600,
+          "cy": 2266,
+          "interiorBox": {
+            "x": 538,
+            "y": 2234,
+            "w": 124,
+            "h": 78
+          },
+          "digitBox": {
+            "x": 586,
+            "y": 2334,
+            "w": 28,
+            "h": 34
+          }
+        },
+        "2": {
+          "cx": 854,
+          "cy": 2266,
+          "interiorBox": {
+            "x": 792,
+            "y": 2234,
+            "w": 124,
+            "h": 78
+          },
+          "digitBox": {
+            "x": 840,
+            "y": 2334,
+            "w": 28,
+            "h": 34
+          }
+        }
+      },
+      "miniCardStarburst": {
+        "description": "Collapsed mini-card BC=0 golden-white burst (70x70 box around (cx, 2260)): ready white=0.185..0.244 & gold=0.427..0.431 vs BC>=1 white=0.000..0.069 & gold=0.000..0.091.",
+        "halfPx": 35,
+        "cy": 2260,
+        "whiteMinFrac": 0.12,
+        "goldMinFrac": 0.25
+      },
+      "rule": "Inside interiorBox (cx-62, 2234, 124x78): limeFrac >= 0.06 && violetFrac >= 0.04. NEVER confirm Sync from !syncReady unless syncReady was true before tap (or cutscene appeared)."
+    },
+    "gaugeBars": {
+      "description": "6 gauge segments sampled at right-inner quarter (cx+42, y=2607) so charging segments stay dark until ~80%+ filled. Separators at x=181,320,459,598,737,875,1015.",
+      "y": 2607,
+      "segmentHeightRange": [
+        2576,
+        2639
+      ],
+      "litRgb": [
+        53,
+        214,
+        244
+      ],
+      "darkRgb": [
+        45,
+        109,
+        129
+      ],
+      "chargingMidRgb": [
+        46,
+        165,
+        159
+      ],
+      "litRule": "g >= 180 && b >= 200 (equivalently V >= 0.78)",
+      "bars": [
+        {
+          "bar": 1,
+          "x": 292,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 250
+        },
+        {
+          "bar": 2,
+          "x": 432,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 390
+        },
+        {
+          "bar": 3,
+          "x": 570,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 528
+        },
+        {
+          "bar": 4,
+          "x": 709,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 667
+        },
+        {
+          "bar": 5,
+          "x": 848,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 806
+        },
+        {
+          "bar": 6,
+          "x": 987,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 945
+        }
+      ]
+    },
+    "enemyBcBadge": {
+      "x": 410,
+      "y": 580,
+      "w": 72,
+      "h": 92,
+      "digitBox": {
+        "x": 434,
+        "y": 636,
+        "w": 30,
+        "h": 38
+      }
+    },
+    "enemyBcZero": {
+      "x": 434,
+      "y": 636,
+      "w": 30,
+      "h": 38,
+      "sampleRgb": [
+        249,
+        234,
+        181
+      ],
+      "darkTealFrac": 0.0,
+      "brightGoldFrac": 0.779,
+      "rule": "brightGoldFrac (r>235 && g>220) >= 0.55 && darkTealFrac (b>95 && g>70 && r<70) <= 0.02"
+    },
+    "enemyBcOne": {
+      "x": 434,
+      "y": 636,
+      "w": 30,
+      "h": 38,
+      "sampleRgb": [
+        186,
+        202,
+        183
+      ],
+      "darkTealFrac": 0.089,
+      "brightGoldFrac": 0.372,
+      "limitation": "BC=1/2/3 all share the golden aura rays under EX Sun (brightGoldFrac 0.34-0.37, darkTealFrac 0.09-0.12). Color-only matching cannot separate BC=1 from BC=2/3 reliably; VisionGate should combine template/stroke width (narrow '1' centered at x=444..456) OR prompt/track enemy BC turn count / graceful timeout fallback.",
+      "samplesByBc": {
+        "6": {
+          "digRgb": [
+            134,
+            153,
+            160
+          ],
+          "darkTealFrac": 0.139,
+          "brightGoldFrac": 0.034
+        },
+        "5": {
+          "digRgb": [
+            128,
+            150,
+            159
+          ],
+          "darkTealFrac": 0.145,
+          "brightGoldFrac": 0.016
+        },
+        "3": {
+          "digRgb": [
+            179,
+            198,
+            181
+          ],
+          "darkTealFrac": 0.111,
+          "brightGoldFrac": 0.338
+        },
+        "2": {
+          "digRgb": [
+            178,
+            199,
+            181
+          ],
+          "darkTealFrac": 0.119,
+          "brightGoldFrac": 0.363
+        },
+        "1": {
+          "digRgb": [
+            186,
+            202,
+            183
+          ],
+          "darkTealFrac": 0.089,
+          "brightGoldFrac": 0.372
+        },
+        "0": {
+          "digRgb": [
+            249,
+            234,
+            181
+          ],
+          "darkTealFrac": 0.0,
+          "brightGoldFrac": 0.779
+        }
+      }
+    },
+    "moveUsable": {
+      "description": "Lower-left inner patch (mx-58..mx-26, my+32..my+52) safely clear of move titles and X/Y MP counters. Zero overlap between ready (V>=0.49) and dim/0-MP (V<=0.38). Caveat: X-chain locked Buddy moves (moveSlot 3) reflect bright silver chains (~V=0.55, S=0.10), so also check saturation S >= 0.25 or inner-corner low-V for locked Buddy moves.",
+      "probeOffset": {
+        "dx1": -58,
+        "dy1": 32,
+        "dx2": -26,
+        "dy2": 52,
+        "w": 32,
+        "h": 20
+      },
+      "readyMinV": 0.45,
+      "dimMaxV": 0.4,
+      "observedReadyV": {
+        "leaf_leer_normal": {
+          "V": 0.49,
+          "S": 0.05
+        },
+        "leaf_potion": {
+          "V": 0.63,
+          "S": 0.41
+        },
+        "leaf_b_flare_blitz": {
+          "V": 0.77,
+          "S": 0.66
+        },
+        "leaf_tm": {
+          "V": 0.62,
+          "S": 0.42
+        },
+        "leon_inferno": {
+          "V": 0.7,
+          "S": 0.69
+        },
+        "leon_protect_normal": {
+          "V": 0.54,
+          "S": 0.04
+        },
+        "leon_b_fire_blast_unlocked": {
+          "V": 0.64,
+          "S": 0.53
+        }
+      },
+      "observedDimOrSpentV": {
+        "queued_or_waiting_moves": [
+          0.29,
+          0.38
+        ],
+        "leon_tm_spent_0_1": {
+          "V": 0.37,
+          "S": 0.55
+        }
+      },
+      "observedBuddyXChainLock": {
+        "leon_6091_locked_r01": {
+          "V": 0.55,
+          "S": 0.1,
+          "note": "Bright silver X-chain elevates V above 0.45; require S >= 0.25 on Buddy slots!"
+        }
+      },
+      "byScreenSlot": {
+        "0": {
+          "1": {
+            "x": 100,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "2": {
+            "x": 476,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "3": {
+            "x": 100,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          },
+          "4": {
+            "x": 476,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          }
+        },
+        "1": {
+          "1": {
+            "x": 354,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "2": {
+            "x": 730,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "3": {
+            "x": 354,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          },
+          "4": {
+            "x": 730,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          }
+        },
+        "2": {
+          "1": {
+            "x": 608,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "2": {
+            "x": 984,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "3": {
+            "x": 608,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          },
+          "4": {
+            "x": 984,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          }
+        }
+      }
+    },
+    "targetRing": {
+      "description": "Curved bracket under selected enemy (cycles white/cyan animation). Sample bottom-left arc around Center enemy feet.",
+      "center": {
+        "x": 540,
+        "y": 755,
+        "w": 45,
+        "h": 35,
+        "whiteFracActive": 0.175,
+        "cyanFracActive": 0.158,
+        "inactiveFrac": 0.0
+      },
+      "left": {
+        "x": 300,
+        "y": 775,
+        "w": 45,
+        "h": 35
+      },
+      "right": {
+        "x": 780,
+        "y": 775,
+        "w": 45,
+        "h": 35
+      },
+      "rule": "whiteFrac (r,g,b>220) >= 0.08 || cyanFrac (b>180 && g>160 && r<140) >= 0.08"
+    },
+    "nextQueue": {
+      "description": "Right-side NEXT action queue (verified 10/10 exact totalQueued 0..4 on nq_u2/f15/m193/f30/e3s/f18/f180/f210/m34/u1). Starts at x=920..1176 (skips category icon x=868..914 & Ho-Oh crest). Row pitch=40px. baseTeal>=0.25 blocks Ho-Oh red wings.",
+      "headerBox": {
+        "x": 852,
+        "y": 1046,
+        "w": 84,
+        "h": 28
+      },
+      "baseTealRule": "(b-r)>=28 && (g-r)>=20 && r<=115 && b>=80 && b<=165",
+      "cyanAllyRule": "r<=105 && g>=150 && b>=180 && (b-r)>=85",
+      "redEnemyRule": "r>=175 && (r-b)>=85 && (r-g)>=85",
+      "minBaseTealFrac": 0.25,
+      "minOccupiedFrac": 0.38,
+      "enemyRedMinFrac": 0.022,
+      "rows": [
+        {
+          "row": 0,
+          "x": 920,
+          "y": 1076,
+          "w": 256,
+          "h": 32
+        },
+        {
+          "row": 1,
+          "x": 920,
+          "y": 1116,
+          "w": 256,
+          "h": 32
+        },
+        {
+          "row": 2,
+          "x": 920,
+          "y": 1156,
+          "w": 256,
+          "h": 32
+        },
+        {
+          "row": 3,
+          "x": 920,
+          "y": 1196,
+          "w": 256,
+          "h": 32
+        }
+      ],
+      "rule": "Row occupied iff baseTeal>=0.25 && (baseTeal+cyan+red)>=0.38; ENEMY if (red>=0.022 && red>cyan) else ALLY. Verified 19/19 rows (incl. short enemy status 力量強化G rc=0.024,cc=0.00)."
+    }
+  },
+  "steps": [
+    {
+      "step": 1,
+      "round": 1,
+      "slotInRound": 1,
+      "label": "雕「暴风・圣岚」(0G/全员混乱+关都斗阵+BC9→5)",
+      "actorSlot": 0,
+      "moveId": 6158,
+      "moveName": "暴风・圣岚",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 0,
+      "waitCondition": "round_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 1,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕（right）"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「暴风・圣岚」"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "round": 1,
+      "slotInRound": 2,
+      "label": "龙「放马过来吧!」(0G/伤害防御+BC5→4)",
+      "actorSlot": 2,
+      "moveId": 10212,
+      "moveName": "放马过来吧!",
+      "moveType": "normal",
+      "moveSlot": 4,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 1,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到龙（left）"
+        },
+        {
+          "action": "tap",
+          "x": 534,
+          "y": 2394,
+          "x2": 534,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点龙「放马过来吧!」"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "round": 1,
+      "slotInRound": 3,
+      "label": "洛「展现灵魂的光辉!」(0G/SU=4→-4BC+挺住/BC4→0)",
+      "actorSlot": 1,
+      "moveId": 11122,
+      "moveName": "展现灵魂的光辉!",
+      "moveType": "normal",
+      "moveSlot": 4,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 1,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛（center）"
+        },
+        {
+          "action": "tap",
+          "x": 788,
+          "y": 2394,
+          "x2": 788,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「展现灵魂的光辉!」"
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "round": 2,
+      "slotInRound": 1,
+      "label": "[S1] 雕Mega全体拍(SU5/SB0→1/+2特攻增强/挺住)",
+      "actorSlot": 0,
+      "moveId": 64700,
+      "moveName": "云散天开的神招之暴风",
+      "moveType": "sync",
+      "moveSlot": 0,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 4500,
+      "gaugeCost": 0,
+      "waitCondition": "sync_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕（right）"
+        },
+        {
+          "action": "tap",
+          "x": 854,
+          "y": 2266,
+          "x2": 854,
+          "y2": 2266,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕拍组招式"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "round": 2,
+      "slotInRound": 2,
+      "label": "洛「电磁波」(必中100%全员麻痹+SpA+6+SU6+SEUN1.5×)",
+      "actorSlot": 1,
+      "moveId": 86,
+      "moveName": "电磁波",
+      "moveType": "normal",
+      "moveSlot": 2,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛（center）"
+        },
+        {
+          "action": "tap",
+          "x": 788,
+          "y": 2175,
+          "x2": 788,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「电磁波」"
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "round": 2,
+      "slotInRound": 3,
+      "label": "龙「白翼之燕返」(BC8→7)",
+      "actorSlot": 2,
+      "moveId": 6228,
+      "moveName": "白翼之燕返",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 3,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到龙（left）"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点龙「白翼之燕返」"
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "round": 3,
+      "slotInRound": 1,
+      "label": "洛「圣海#1」(750BP×SEUN核爆+100%畏缩+SpD-3/下次0气)",
+      "actorSlot": 1,
+      "moveId": 6133,
+      "moveName": "气旋攻击・圣海",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 2800,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛（center）"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「气旋攻击・圣海」"
+        }
+      ]
+    },
+    {
+      "step": 8,
+      "round": 3,
+      "slotInRound": 2,
+      "label": "雕「个人技」(0G/+5特攻增强+回次天刃+-1BC→4)",
+      "actorSlot": 0,
+      "moveId": 10213,
+      "moveName": "就让你见识见识吧!",
+      "moveType": "normal",
+      "moveSlot": 4,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕（right）"
+        },
+        {
+          "action": "tap",
+          "x": 1042,
+          "y": 2394,
+          "x2": 1042,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「就让你见识见识吧!」"
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "round": 3,
+      "slotInRound": 3,
+      "label": "龙「白翼之燕返」(BC4→3)",
+      "actorSlot": 2,
+      "moveId": 6228,
+      "moveName": "白翼之燕返",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 3,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到龙（left）"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点龙「白翼之燕返」"
+        }
+      ]
+    },
+    {
+      "step": 10,
+      "round": 4,
+      "slotInRound": 1,
+      "label": "雕「暴风・圣岚」(Mega200BP+7层特强全体清怪/BC3→2)",
+      "actorSlot": 0,
+      "moveId": 6158,
+      "moveName": "暴风・圣岚",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕（right）"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「暴风・圣岚」"
+        }
+      ]
+    },
+    {
+      "step": 11,
+      "round": 4,
+      "slotInRound": 2,
+      "label": "洛「气旋攻击」(0G/SpD-6/SU→10/BC2→1)",
+      "actorSlot": 1,
+      "moveId": 177,
+      "moveName": "气旋攻击",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛（center）"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「气旋攻击」"
+        }
+      ]
+    },
+    {
+      "step": 12,
+      "round": 4,
+      "slotInRound": 3,
+      "label": "龙「白翼之燕返」(BC1→0/龙尾动防自锁)",
+      "actorSlot": 2,
+      "moveId": 6228,
+      "moveName": "白翼之燕返",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 3,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到龙（left）"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点龙「白翼之燕返」"
+        }
+      ]
+    },
+    {
+      "step": 13,
+      "round": 5,
+      "slotInRound": 1,
+      "label": "[S2] 洛满10SU全体拍(续领域+回次圣海!)",
+      "actorSlot": 1,
+      "moveId": 114900,
+      "moveName": "银河落九天的神招之气旋攻击",
+      "moveType": "sync",
+      "moveSlot": 0,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 4500,
+      "gaugeCost": 0,
+      "waitCondition": "sync_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 6,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛（center）"
+        },
+        {
+          "action": "tap",
+          "x": 600,
+          "y": 2266,
+          "x2": 600,
+          "y2": 2266,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛拍组招式"
+        }
+      ]
+    },
+    {
+      "step": 14,
+      "round": 5,
+      "slotInRound": 2,
+      "label": "雕「空气斩・天刃」(100%畏缩断F30水君敌拍/BC9→8)",
+      "actorSlot": 0,
+      "moveId": 6159,
+      "moveName": "空气斩・天刃",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 7,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕（right）"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2394,
+          "x2": 666,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「空气斩・天刃」"
+        }
+      ]
+    },
+    {
+      "step": 15,
+      "round": 5,
+      "slotInRound": 3,
+      "label": "龙「白翼之燕返」(BC8→7)",
+      "actorSlot": 2,
+      "moveId": 6228,
+      "moveName": "白翼之燕返",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 3,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 7,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到龙（left）"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点龙「白翼之燕返」"
+        }
+      ]
+    },
+    {
+      "step": 16,
+      "round": 6,
+      "slotInRound": 1,
+      "label": "洛「电磁波」(解锁圣海#2+再挂SEUN1.5×/BC7→6)",
+      "actorSlot": 1,
+      "moveId": 86,
+      "moveName": "电磁波",
+      "moveType": "normal",
+      "moveSlot": 2,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 8,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛（center）"
+        },
+        {
+          "action": "tap",
+          "x": 788,
+          "y": 2175,
+          "x2": 788,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「电磁波」"
+        }
+      ]
+    },
+    {
+      "step": 17,
+      "round": 6,
+      "slotInRound": 2,
+      "label": "雕「暴风・圣岚」(Mega200BP补刀/BC6→5)",
+      "actorSlot": 0,
+      "moveId": 6158,
+      "moveName": "暴风・圣岚",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 8,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕（right）"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「暴风・圣岚」"
+        }
+      ]
+    },
+    {
+      "step": 18,
+      "round": 6,
+      "slotInRound": 3,
+      "label": "龙「白翼之燕返」(BC5→4)",
+      "actorSlot": 2,
+      "moveId": 6228,
+      "moveName": "白翼之燕返",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 3,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 8,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到龙（left）"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点龙「白翼之燕返」"
+        }
+      ]
+    },
+    {
+      "step": 19,
+      "round": 7,
+      "slotInRound": 1,
+      "label": "洛「圣海#2」(750BP×SEUN×SB2核爆收尾F30水君!)",
+      "actorSlot": 1,
+      "moveId": 6133,
+      "moveName": "气旋攻击・圣海",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 2800,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 9,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛（center）"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「气旋攻击・圣海」"
+        }
+      ]
+    },
+    {
+      "step": 20,
+      "round": 7,
+      "slotInRound": 2,
+      "label": "雕「暴风・圣岚」(保险补刀/BC3→2)",
+      "actorSlot": 0,
+      "moveId": 6158,
+      "moveName": "暴风・圣岚",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 9,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕（right）"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「暴风・圣岚」"
+        }
+      ]
+    },
+    {
+      "step": 21,
+      "round": 7,
+      "slotInRound": 3,
+      "label": "龙「白翼之燕返」(BC2→1)",
+      "actorSlot": 2,
+      "moveId": 6228,
+      "moveName": "白翼之燕返",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 3,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 9,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到龙（left）"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点龙「白翼之燕返」"
+        }
+      ]
+    },
+    {
+      "step": 22,
+      "round": 8,
+      "slotInRound": 1,
+      "label": "洛「气旋攻击」(0G/BC1→0)",
+      "actorSlot": 1,
+      "moveId": 177,
+      "moveName": "气旋攻击",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 10,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛（center）"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「气旋攻击」"
+        }
+      ]
+    },
+    {
+      "step": 23,
+      "round": 8,
+      "slotInRound": 2,
+      "label": "[S3] 雕保险全体拍",
+      "actorSlot": 0,
+      "moveId": 64700,
+      "moveName": "云散天开的神招之暴风",
+      "moveType": "sync",
+      "moveSlot": 0,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 4500,
+      "gaugeCost": 0,
+      "waitCondition": "sync_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 11,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕（right）"
+        },
+        {
+          "action": "tap",
+          "x": 854,
+          "y": 2266,
+          "x2": 854,
+          "y2": 2266,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕拍组招式"
+        }
+      ]
+    }
+  ],
+  "branches": {}
+}

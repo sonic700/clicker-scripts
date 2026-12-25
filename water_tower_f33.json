@@ -1,0 +1,2452 @@
+{
+  "schemaVersion": 1,
+  "id": "water_tower_f33_amm",
+  "name": "水塔 F33 照遥霞 统一稳轴版（v1.0）",
+  "stage": "帕希欧高塔 水系 33F (bpId=74143, 波琵 & 巨锻匠)",
+  "resolution": {
+    "width": 1200,
+    "height": 2670
+  },
+  "gameSpeed": 3,
+  "notes": "水塔 F33（波琵 & 巨锻匠 · PHYSICAL_ZERO）统一固定盘稳轴版（31步12回合 · 0切靶 · 0畏缩依赖 · 0-Gear 100% 满活）。\n【固定站位】左=阿尔套装小霞(actorSlot=2, 70/70E, 天气威力提升3)，中=冠军小遥(actorSlot=1, 69/70E, 天气威力提升3)，右=夏小照(actorSlot=0, 39/62E, 要害无效)。\n【核心爆发】开场原始盖欧卡EX下雨(3层下雨延长3=140bc)+5BC开局，R01夏小照流暢優美直接归0；R02夏小照[S1]辅助+冲刺(-3BC)+自动续雨+小霞自动关都斗阵，R04小霞[S2]补-2水抗+L5 8201补次-3BC爆发满层特攻增幅「水炮・聖流」，R06小遥[S3]续雨-2BC，R07小遥600BP「根源波動・藍」+小霞「撐住並不斷進攻！」硬吃eS#1，R09小霞[S4]460BP全屏拍+「水炮・聖流」无损收尾！",
+  "team": [
+    {
+      "slot": 0,
+      "uid": 0,
+      "pairId": "10291400000",
+      "screenSlot": 2,
+      "screenPosition": "right",
+      "name": "夏小照",
+      "pair": "夏小照 & 玛纳霏",
+      "role": "右位坦克 / 下雨延长3 / 3次拍后自动续雨+回血 / 全队双防与威力增幅 / 攻击10%吸血",
+      "moveLevel": 1,
+      "level": 200,
+      "luckySkill": "击中要害无效",
+      "luckySkillId": 21010101,
+      "gridEnergy": 39,
+      "gridCoords": [
+        [
+          -3,
+          0
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -2,
+          -1
+        ],
+        [
+          -2,
+          0
+        ],
+        [
+          -2,
+          2
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          -4
+        ],
+        [
+          2,
+          -3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -5
+        ],
+        [
+          3,
+          -4
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "gridSummary": "1LV 39/62E（全部L1血防特防格 + 防御/特防下降无效 + 畏缩无效）",
+      "gridPng": "grid-water-akari-1lv-39e.png"
+    },
+    {
+      "slot": 1,
+      "uid": 1,
+      "pairId": "10126900000",
+      "screenSlot": 1,
+      "screenPosition": "center",
+      "name": "冠军小遥",
+      "pair": "冠军小遥 & 盖欧卡",
+      "role": "中位 EX 下雨手 / 开场-3BC / 600BP根源波动蓝 / 给队友+8拍强 / 下雨全队拍+30%",
+      "moveLevel": 5,
+      "level": 200,
+      "luckySkill": "天气变化时威力提升3",
+      "luckySkillId": 13010903,
+      "gridEnergy": 69,
+      "gridCoords": [
+        [
+          -2,
+          4
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          0,
+          -2
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          -5
+        ],
+        [
+          1,
+          -4
+        ],
+        [
+          1,
+          -3
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          -6
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          -6
+        ]
+      ],
+      "gridSummary": "5LV 69/70E（L4 0E下雨延长3、L5 0E首拍-2BC、天气招/拍+30%、依特攻拍+100%、下雨全队拍+30%、攻击降特防9、拍+25BP）",
+      "gridPng": "grid-water-ncmay-5lv-69e.png"
+    },
+    {
+      "slot": 2,
+      "uid": 2,
+      "pairId": "10110900000",
+      "screenSlot": 0,
+      "screenPosition": "left",
+      "name": "阿尔套装小霞",
+      "pair": "阿尔套装小霞 & 宝石海星",
+      "role": "左位阿尔主力 / 水神话+30%/-26%DR / -2水抗 / 关都特殊斗阵110bc / 100%混乱 / 460BP全屏拍",
+      "moveLevel": 5,
+      "level": 200,
+      "luckySkill": "天气变化时威力提升3",
+      "luckySkillId": 13010903,
+      "gridEnergy": 70,
+      "gridCoords": [
+        [
+          -3,
+          -2
+        ],
+        [
+          -3,
+          -1
+        ],
+        [
+          -3,
+          1
+        ],
+        [
+          -2,
+          -1
+        ],
+        [
+          -2,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          4
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          -2
+        ]
+      ],
+      "gridSummary": "5LV 70/70E（L3 0E拍+50BP、L4 0E首拍下雨延长3、L5 0E 8201补次-3BC、关都斗阵延长5、混乱招/拍+30%、拍后自+2特攻增幅、混乱攻击降能力2、拍+50BP）",
+      "gridPng": "grid-water-arcmisty-5lv-70e.png"
+    }
+  ],
+  "hudCoords": {
+    "panelLayout": {
+      "mode": "expanded_bubble",
+      "defaultExpandedScreenSlot": 1,
+      "defaultExpandedActorSlot": 1,
+      "bubbleWidth": 660,
+      "bubbleHeight": 510,
+      "bubbleYRange": [
+        2030,
+        2540
+      ],
+      "horizontalStep": 254,
+      "bubbles": {
+        "left": {
+          "screenSlot": 0,
+          "actorSlot": 2,
+          "character": "阿尔套装小霞 & 宝石海星",
+          "x1": 18,
+          "x2": 674,
+          "centerX": 346,
+          "domeTip": [
+            228,
+            2036
+          ]
+        },
+        "center": {
+          "screenSlot": 1,
+          "actorSlot": 1,
+          "character": "冠军小遥 & 盖欧卡",
+          "x1": 270,
+          "x2": 930,
+          "centerX": 600,
+          "domeTip": [
+            600,
+            2036
+          ]
+        },
+        "right": {
+          "screenSlot": 2,
+          "actorSlot": 0,
+          "character": "夏小照 & 玛纳霏",
+          "x1": 522,
+          "x2": 1182,
+          "centerX": 854,
+          "domeTip": [
+            972,
+            2036
+          ]
+        }
+      }
+    },
+    "slotMap": {
+      "byActorSlot": {
+        "0": {
+          "actorSlot": 0,
+          "uid": 0,
+          "pairId": "10291400000",
+          "name": "夏小照 & 玛纳霏",
+          "screenPosition": "right",
+          "screenSlot": 2
+        },
+        "1": {
+          "actorSlot": 1,
+          "uid": 1,
+          "pairId": "10126900000",
+          "name": "冠军小遥 & 盖欧卡",
+          "screenPosition": "center",
+          "screenSlot": 1
+        },
+        "2": {
+          "actorSlot": 2,
+          "uid": 2,
+          "pairId": "10110900000",
+          "name": "阿尔套装小霞 & 宝石海星",
+          "screenPosition": "left",
+          "screenSlot": 0
+        }
+      },
+      "byScreenSlot": {
+        "0": {
+          "screenSlot": 0,
+          "screenPosition": "left",
+          "actorSlot": 2,
+          "name": "阿尔套装小霞 & 宝石海星"
+        },
+        "1": {
+          "screenSlot": 1,
+          "screenPosition": "center",
+          "actorSlot": 1,
+          "name": "冠军小遥 & 盖欧卡"
+        },
+        "2": {
+          "screenSlot": 2,
+          "screenPosition": "right",
+          "actorSlot": 0,
+          "name": "夏小照 & 玛纳霏"
+        }
+      }
+    },
+    "allySelect": {
+      "description": "Mini-card tap coordinates to expand target ally when another ally is currently expanded. Safe portrait area y=2390 (card spans y=2192..2465).",
+      "byCurrentScreenSlot": {
+        "0": {
+          "1": {
+            "x": 806,
+            "y": 2390,
+            "targetScreenSlot": 1,
+            "targetActorSlot": 1,
+            "name": "阿尔丹帝 & 喷火龙",
+            "cardBBox": [
+              692,
+              2193,
+              229,
+              272
+            ]
+          },
+          "2": {
+            "x": 1060,
+            "y": 2390,
+            "targetScreenSlot": 2,
+            "targetActorSlot": 0,
+            "name": "阿尔小银 & 凤王",
+            "cardBBox": [
+              944,
+              2192,
+              233,
+              273
+            ]
+          }
+        },
+        "1": {
+          "0": {
+            "x": 141,
+            "y": 2390,
+            "targetScreenSlot": 0,
+            "targetActorSlot": 2,
+            "name": "冠军叶子 & 火焰鸟",
+            "cardBBox": [
+              26,
+              2192,
+              231,
+              273
+            ]
+          },
+          "2": {
+            "x": 1058,
+            "y": 2390,
+            "targetScreenSlot": 2,
+            "targetActorSlot": 0,
+            "name": "阿尔小银 & 凤王",
+            "cardBBox": [
+              940,
+              2189,
+              237,
+              276
+            ]
+          }
+        },
+        "2": {
+          "0": {
+            "x": 140,
+            "y": 2390,
+            "targetScreenSlot": 0,
+            "targetActorSlot": 2,
+            "name": "冠军叶子 & 火焰鸟",
+            "cardBBox": [
+              26,
+              2194,
+              228,
+              271
+            ]
+          },
+          "1": {
+            "x": 394,
+            "y": 2390,
+            "targetScreenSlot": 1,
+            "targetActorSlot": 1,
+            "name": "阿尔丹帝 & 喷火龙",
+            "cardBBox": [
+              280,
+              2194,
+              228,
+              271
+            ]
+          }
+        }
+      },
+      "byCurrentActorSlot": {
+        "0": {
+          "1": {
+            "x": 394,
+            "y": 2390,
+            "note": "Silver(right) -> Leon(center)"
+          },
+          "2": {
+            "x": 140,
+            "y": 2390,
+            "note": "Silver(right) -> Leaf(left)"
+          }
+        },
+        "1": {
+          "0": {
+            "x": 1058,
+            "y": 2390,
+            "note": "Leon(center) -> Silver(right)"
+          },
+          "2": {
+            "x": 141,
+            "y": 2390,
+            "note": "Leon(center) -> Leaf(left)"
+          }
+        },
+        "2": {
+          "0": {
+            "x": 1060,
+            "y": 2390,
+            "note": "Leaf(left) -> Silver(right)"
+          },
+          "1": {
+            "x": 806,
+            "y": 2390,
+            "note": "Leaf(left) -> Leon(center)"
+          }
+        }
+      },
+      "expandedPositionHints": {
+        "0": {
+          "x": 1060,
+          "y": 2390,
+          "note": "阿尔小银 (screen right), valid when Leaf or Leon expanded"
+        },
+        "1": {
+          "x": 600,
+          "y": 2390,
+          "note": "阿尔丹帝 (screen center); when collapsed tap (806,2390) from Leaf or (394,2390) from Silver"
+        },
+        "2": {
+          "x": 140,
+          "y": 2390,
+          "note": "冠军叶子 (screen left), valid when Leon or Silver expanded"
+        }
+      }
+    },
+    "moveSlot": {
+      "buttonLayout": {
+        "1": "top-left (TL)",
+        "2": "top-right (TR)",
+        "3": "bottom-left (BL)",
+        "4": "bottom-right (BR)"
+      },
+      "buttonRadiusPx": 98,
+      "byScreenSlot": {
+        "0": {
+          "screenPosition": "left",
+          "actorSlot": 2,
+          "name": "阿尔套装小霞 & 宝石海星",
+          "1": {
+            "x": 158,
+            "y": 2175,
+            "pos": "TL"
+          },
+          "2": {
+            "x": 534,
+            "y": 2175,
+            "pos": "TR"
+          },
+          "3": {
+            "x": 158,
+            "y": 2394,
+            "pos": "BL"
+          },
+          "4": {
+            "x": 534,
+            "y": 2394,
+            "pos": "BR"
+          },
+          "sync": {
+            "x": 346,
+            "y": 2266
+          }
+        },
+        "1": {
+          "screenPosition": "center",
+          "actorSlot": 1,
+          "name": "冠军小遥 & 盖欧卡",
+          "1": {
+            "x": 412,
+            "y": 2175,
+            "pos": "TL"
+          },
+          "2": {
+            "x": 788,
+            "y": 2175,
+            "pos": "TR"
+          },
+          "3": {
+            "x": 412,
+            "y": 2394,
+            "pos": "BL"
+          },
+          "4": {
+            "x": 788,
+            "y": 2394,
+            "pos": "BR"
+          },
+          "sync": {
+            "x": 600,
+            "y": 2266
+          },
+          "maxToggle": {
+            "x": 600,
+            "y": 2436
+          }
+        },
+        "2": {
+          "screenPosition": "right",
+          "actorSlot": 0,
+          "name": "夏小照 & 玛纳霏",
+          "1": {
+            "x": 666,
+            "y": 2175,
+            "pos": "TL"
+          },
+          "2": {
+            "x": 1042,
+            "y": 2175,
+            "pos": "TR"
+          },
+          "3": {
+            "x": 666,
+            "y": 2394,
+            "pos": "BL"
+          },
+          "4": {
+            "x": 1042,
+            "y": 2394,
+            "pos": "BR"
+          },
+          "sync": {
+            "x": 854,
+            "y": 2266
+          }
+        }
+      },
+      "byActorSlot": {
+        "0": {
+          "name": "夏小照 & 玛纳霏",
+          "screenPosition": "right",
+          "screenSlot": 2,
+          "1": {
+            "x": 412,
+            "y": 2175,
+            "pos": "TL",
+            "moveId": 145,
+            "moveName": "泡沫",
+            "gaugeBars": 1
+          },
+          "2": {
+            "x": 788,
+            "y": 2175,
+            "pos": "TR",
+            "moveId": 18500,
+            "moveName": "文柚果",
+            "gaugeBars": 0
+          },
+          "3": {
+            "x": 412,
+            "y": 2394,
+            "pos": "BL",
+            "moveId": 6209,
+            "moveName": "蒼海之勇氣填充",
+            "gaugeBars": 2
+          },
+          "4": {
+            "x": 788,
+            "y": 2394,
+            "pos": "BR",
+            "moveId": 12914,
+            "moveName": "流暢優美",
+            "gaugeBars": 0
+          },
+          "sync": {
+            "x": 600,
+            "y": 2266,
+            "moveId": 126700,
+            "moveName": "重現海之傳說之水之光線"
+          }
+        },
+        "1": {
+          "name": "冠军小遥 & 盖欧卡",
+          "screenPosition": "center",
+          "screenSlot": 1,
+          "1": {
+            "x": 412,
+            "y": 2175,
+            "pos": "TL",
+            "moveId": 617,
+            "moveName": "根源波動",
+            "gaugeBars": 4
+          },
+          "2": {
+            "x": 788,
+            "y": 2175,
+            "pos": "TR",
+            "moveId": 87,
+            "moveName": "打雷",
+            "gaugeBars": 3
+          },
+          "3": {
+            "x": 412,
+            "y": 2394,
+            "pos": "BL",
+            "moveId": 6110,
+            "moveName": "根源波動・藍",
+            "gaugeBars": 4
+          },
+          "4": {
+            "x": 788,
+            "y": 2394,
+            "pos": "BR",
+            "moveId": 11267,
+            "moveName": "閃耀於星空的榮耀",
+            "gaugeBars": 0
+          },
+          "sync": {
+            "x": 600,
+            "y": 2266,
+            "moveId": 111600,
+            "moveName": "呼風喚雨的大海化身之根源波動"
+          }
+        },
+        "2": {
+          "name": "阿尔套装小霞 & 宝石海星",
+          "screenPosition": "left",
+          "screenSlot": 0,
+          "1": {
+            "x": 412,
+            "y": 2175,
+            "pos": "TL",
+            "moveId": 6174,
+            "moveName": "泡沫光線・聖泡",
+            "gaugeBars": 2
+          },
+          "2": {
+            "x": 788,
+            "y": 2175,
+            "pos": "TR",
+            "moveId": 8201,
+            "moveName": "關都的分析",
+            "gaugeBars": 2
+          },
+          "3": {
+            "x": 412,
+            "y": 2394,
+            "pos": "BL",
+            "moveId": 6175,
+            "moveName": "水炮・聖流",
+            "gaugeBars": 2
+          },
+          "4": {
+            "x": 788,
+            "y": 2394,
+            "pos": "BR",
+            "moveId": 11103,
+            "moveName": "撐住並不斷進攻！",
+            "gaugeBars": 0
+          },
+          "sync": {
+            "x": 600,
+            "y": 2266,
+            "moveId": 120000,
+            "moveName": "滴水穿石的神招之泡沫光線"
+          }
+        }
+      }
+    },
+    "syncMove": {
+      "0": {
+        "x": 854,
+        "y": 2266,
+        "screenPosition": "right",
+        "name": "夏小照 & 玛纳霏"
+      },
+      "1": {
+        "x": 600,
+        "y": 2266,
+        "screenPosition": "center",
+        "name": "冠军小遥 & 盖欧卡"
+      },
+      "2": {
+        "x": 346,
+        "y": 2266,
+        "screenPosition": "left",
+        "name": "阿尔套装小霞 & 宝石海星"
+      }
+    },
+    "maxMove": {
+      "ownerActorSlot": 1,
+      "ownerScreenSlot": 1,
+      "ownerName": "阿尔丹帝 & 喷火龙",
+      "requiresTwoTaps": true,
+      "toggleBtn": {
+        "x": 600,
+        "y": 2436,
+        "label": "拍组极巨化",
+        "bbox": [
+          508,
+          2365,
+          184,
+          133
+        ]
+      },
+      "subPanelWaitMs": 350,
+      "subMoves": {
+        "1": {
+          "x": 412,
+          "y": 2175,
+          "pos": "TL",
+          "moveId": 7047,
+          "moveName": "超极巨地狱灭焰",
+          "sourceMove": "炼狱",
+          "note": "Verified on m_238.5s.png (recommended tap target)"
+        },
+        "2": {
+          "x": 788,
+          "y": 2175,
+          "pos": "TR",
+          "moveId": 7039,
+          "moveName": "极巨防壁",
+          "sourceMove": "守住",
+          "target": "ally_single"
+        },
+        "3": {
+          "x": 412,
+          "y": 2394,
+          "pos": "BL",
+          "moveId": 7047,
+          "moveName": "超极巨地狱灭焰",
+          "sourceMove": "大字爆炎・神火"
+        },
+        "4": {
+          "x": 788,
+          "y": 2394,
+          "pos": "BR",
+          "moveName": null,
+          "note": "Empty slot"
+        }
+      },
+      "backBtn": {
+        "x": 600,
+        "y": 2436,
+        "label": "返回"
+      }
+    },
+    "enemyTarget": {
+      "L": {
+        "x": 376,
+        "y": 755,
+        "label": "左敌 (肋骨海龟)",
+        "bodyBBox": [
+          325,
+          715,
+          103,
+          97
+        ]
+      },
+      "C": {
+        "x": 618,
+        "y": 718,
+        "label": "中敌 (波琵 & 巨锻匠)",
+        "bodyBBox": [
+          530,
+          660,
+          170,
+          115
+        ]
+      },
+      "R": {
+        "x": 856,
+        "y": 752,
+        "label": "右敌 (庞岩怪)",
+        "bodyBBox": [
+          790,
+          700,
+          130,
+          115
+        ]
+      },
+      "enemy_L": {
+        "x": 376,
+        "y": 755
+      },
+      "enemy_C": {
+        "x": 618,
+        "y": 718
+      },
+      "enemy_R": {
+        "x": 856,
+        "y": 752
+      }
+    },
+    "allyHealTarget": {
+      "opensModal": true,
+      "modalTitle": "要用在哪對拍組上？",
+      "modalWaitMs": 320,
+      "byScreenSlot": {
+        "0": {
+          "x": 319,
+          "y": 2304,
+          "label": "左翼 (冠军叶子 & 火焰鸟)",
+          "cardBBox": [
+            196,
+            2162,
+            246,
+            284
+          ]
+        },
+        "1": {
+          "x": 602,
+          "y": 2304,
+          "label": "中锋 (阿尔丹帝 & 喷火龙)",
+          "cardBBox": [
+            480,
+            2162,
+            244,
+            284
+          ]
+        },
+        "2": {
+          "x": 885,
+          "y": 2304,
+          "label": "右翼 (阿尔小银 & 凤王)",
+          "cardBBox": [
+            762,
+            2162,
+            246,
+            284
+          ]
+        }
+      },
+      "byActorSlot": {
+        "0": {
+          "x": 885,
+          "y": 2304,
+          "label": "夏小照 & 玛纳霏",
+          "screenPosition": "right"
+        },
+        "1": {
+          "x": 602,
+          "y": 2304,
+          "label": "冠军小遥 & 盖欧卡",
+          "screenPosition": "center"
+        },
+        "2": {
+          "x": 319,
+          "y": 2304,
+          "label": "阿尔套装小霞 & 宝石海星",
+          "screenPosition": "left"
+        }
+      },
+      "ally_0": {
+        "x": 885,
+        "y": 2304,
+        "note": "阿尔小银 (右翼)"
+      },
+      "ally_1": {
+        "x": 602,
+        "y": 2304,
+        "note": "阿尔丹帝 (中锋)"
+      },
+      "ally_2": {
+        "x": 319,
+        "y": 2304,
+        "note": "冠军叶子 (左翼)"
+      },
+      "cancelBtn": {
+        "x": 81,
+        "y": 2576,
+        "label": "返回"
+      }
+    },
+    "topBar": {
+      "pauseBtn": {
+        "x": 73,
+        "y": 208,
+        "bbox": [
+          25,
+          158,
+          96,
+          81
+        ],
+        "rgbLive": [
+          122,
+          167,
+          180
+        ],
+        "rgbPaused": [
+          26,
+          61,
+          85
+        ]
+      },
+      "speedBtn": {
+        "x": 882,
+        "y": 184,
+        "bbox": [
+          780,
+          120,
+          184,
+          97
+        ],
+        "rgb3x": [
+          123,
+          176,
+          174
+        ]
+      },
+      "autoBtn": {
+        "x": 1096,
+        "y": 190,
+        "bbox": [
+          1016,
+          156,
+          159,
+          67
+        ],
+        "rgbOff": [
+          144,
+          198,
+          201
+        ]
+      }
+    },
+    "timing3xMs": {
+      "comment": "Measured directly from Screenrecorder-2026-12-20-23-00-34-35.mp4 (3x speed, pause spans excluded: 49.9-59.8s, 93.5-94.0s, 104.3-104.8s, 130.1-132.0s, 150.8-155.8s).",
+      "pauseSpansExcludedSec": [
+        [
+          49.9,
+          59.8
+        ],
+        [
+          93.5,
+          94.0
+        ],
+        [
+          104.3,
+          104.8
+        ],
+        [
+          130.1,
+          132.0
+        ],
+        [
+          150.8,
+          155.8
+        ]
+      ],
+      "openingPassiveSettlingMs": 3200,
+      "allySwitchDelayMs": 220,
+      "enemyTargetTapDelayMs": 200,
+      "potionModalOpenDelayMs": 320,
+      "maxSubPanelOpenDelayMs": 350,
+      "playerNormalMoveTapGapMs": 550,
+      "normalMoveExecAnimMs": 1350,
+      "statusOrTrainerMoveAnimMs": 1150,
+      "enemyNormalMoveAnimMs": 1450,
+      "roundQueueToNextRoundMs": 4200,
+      "syncCutscenePlayerMs": 3250,
+      "syncCutsceneRangeMs": [
+        3000,
+        3500
+      ],
+      "syncCutsceneEnemyMs": 3250,
+      "maxMoveCutsceneMs": 5000,
+      "exSunDeployExtraMs": 800,
+      "flinchOrPassiveBannerExtraMs": 450,
+      "observedSyncTimestampsSec": {
+        "silverS1": [
+          35.25,
+          38.25
+        ],
+        "leafS2_withBriefPause": [
+          93.0,
+          97.5
+        ],
+        "leonS3": [
+          135.0,
+          138.25
+        ],
+        "enemySync1": [
+          196.0,
+          199.25
+        ],
+        "enemySync2AndMax": [
+          236.0,
+          241.0
+        ]
+      },
+      "recommendedScriptDefaults": {
+        "waitBeforeSyncMs": 450,
+        "waitAfterSyncMs": 3800,
+        "waitAfterMaxMs": 5200,
+        "waitAfterSlot1NormalMs": 450,
+        "waitAfterSlot2NormalMs": 450,
+        "waitAfterSlot3RoundEndMs": 4000,
+        "waitAfterEnemySyncRoundMs": 4200
+      }
+    }
+  },
+  "steps": [
+    {
+      "step": 1,
+      "round": 1,
+      "slotInRound": 1,
+      "label": "照「流暢優美」",
+      "actorSlot": 0,
+      "moveName": "流暢優美",
+      "moveType": "normal",
+      "moveSlot": 4,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 6500,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 1,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到照"
+        },
+        {
+          "action": "tap",
+          "x": 788,
+          "y": 2394,
+          "x2": 788,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点照「流暢優美」"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "round": 1,
+      "slotInRound": 2,
+      "label": "霞「泡沫光線・聖泡」",
+      "actorSlot": 2,
+      "moveName": "泡沫光線・聖泡",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 1,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到霞"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点霞「泡沫光線・聖泡」"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "round": 1,
+      "slotInRound": 3,
+      "label": "遥「閃耀於星空的榮耀」→阿尔套装小霞",
+      "actorSlot": 1,
+      "moveName": "閃耀於星空的榮耀",
+      "moveType": "potion",
+      "moveSlot": 4,
+      "target": "ally_2",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 1,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到遥"
+        },
+        {
+          "action": "tap",
+          "x": 788,
+          "y": 2394,
+          "x2": 788,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 320,
+          "comment": "点遥「閃耀於星空的榮耀」→阿尔套装小霞"
+        },
+        {
+          "action": "tap",
+          "x": 319,
+          "y": 2304,
+          "x2": 319,
+          "y2": 2304,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "选择对象：阿尔套装小霞 & 宝石海星"
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "round": 2,
+      "slotInRound": 1,
+      "label": "[S1] 照拍组招式",
+      "actorSlot": 0,
+      "moveName": "重現海之傳說之水之光線",
+      "moveType": "sync",
+      "moveSlot": 0,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 3800,
+      "gaugeCost": 0,
+      "waitCondition": "sync_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到照"
+        },
+        {
+          "action": "tap",
+          "x": 600,
+          "y": 2266,
+          "x2": 600,
+          "y2": 2266,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点[S1] 照拍组招式"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "round": 2,
+      "slotInRound": 2,
+      "label": "霞「水炮・聖流」",
+      "actorSlot": 2,
+      "moveName": "水炮・聖流",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到霞"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点霞「水炮・聖流」"
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "round": 2,
+      "slotInRound": 3,
+      "label": "遥「閃耀於星空的榮耀」→阿尔套装小霞",
+      "actorSlot": 1,
+      "moveName": "閃耀於星空的榮耀",
+      "moveType": "potion",
+      "moveSlot": 4,
+      "target": "ally_2",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到遥"
+        },
+        {
+          "action": "tap",
+          "x": 788,
+          "y": 2394,
+          "x2": 788,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 320,
+          "comment": "点遥「閃耀於星空的榮耀」→阿尔套装小霞"
+        },
+        {
+          "action": "tap",
+          "x": 319,
+          "y": 2304,
+          "x2": 319,
+          "y2": 2304,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "选择对象：阿尔套装小霞 & 宝石海星"
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "round": 3,
+      "slotInRound": 1,
+      "label": "照「蒼海之勇氣填充」",
+      "actorSlot": 0,
+      "moveName": "蒼海之勇氣填充",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到照"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点照「蒼海之勇氣填充」"
+        }
+      ]
+    },
+    {
+      "step": 8,
+      "round": 3,
+      "slotInRound": 2,
+      "label": "霞「泡沫光線・聖泡」",
+      "actorSlot": 2,
+      "moveName": "泡沫光線・聖泡",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到霞"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点霞「泡沫光線・聖泡」"
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "round": 3,
+      "slotInRound": 3,
+      "label": "遥「根源波動」",
+      "actorSlot": 1,
+      "moveName": "根源波動",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到遥"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点遥「根源波動」"
+        }
+      ]
+    },
+    {
+      "step": 10,
+      "round": 4,
+      "slotInRound": 1,
+      "label": "[S2] 霞拍组招式",
+      "actorSlot": 2,
+      "moveName": "滴水穿石的神招之泡沫光線",
+      "moveType": "sync",
+      "moveSlot": 0,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 3800,
+      "gaugeCost": 0,
+      "waitCondition": "sync_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到霞"
+        },
+        {
+          "action": "tap",
+          "x": 600,
+          "y": 2266,
+          "x2": 600,
+          "y2": 2266,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点[S2] 霞拍组招式"
+        }
+      ]
+    },
+    {
+      "step": 11,
+      "round": 4,
+      "slotInRound": 2,
+      "label": "照「蒼海之勇氣填充」",
+      "actorSlot": 0,
+      "moveName": "蒼海之勇氣填充",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到照"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点照「蒼海之勇氣填充」"
+        }
+      ]
+    },
+    {
+      "step": 12,
+      "round": 4,
+      "slotInRound": 3,
+      "label": "霞「水炮・聖流」",
+      "actorSlot": 2,
+      "moveName": "水炮・聖流",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到霞"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点霞「水炮・聖流」"
+        }
+      ]
+    },
+    {
+      "step": 13,
+      "round": 5,
+      "slotInRound": 1,
+      "label": "照「蒼海之勇氣填充」",
+      "actorSlot": 0,
+      "moveName": "蒼海之勇氣填充",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到照"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点照「蒼海之勇氣填充」"
+        }
+      ]
+    },
+    {
+      "step": 14,
+      "round": 5,
+      "slotInRound": 2,
+      "label": "遥「根源波動」",
+      "actorSlot": 1,
+      "moveName": "根源波動",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到遥"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点遥「根源波動」"
+        }
+      ]
+    },
+    {
+      "step": 15,
+      "round": 5,
+      "slotInRound": 3,
+      "label": "霞「泡沫光線・聖泡」",
+      "actorSlot": 2,
+      "moveName": "泡沫光線・聖泡",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到霞"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点霞「泡沫光線・聖泡」"
+        }
+      ]
+    },
+    {
+      "step": 16,
+      "round": 6,
+      "slotInRound": 1,
+      "label": "[S3] 遥拍组招式",
+      "actorSlot": 1,
+      "moveName": "呼風喚雨的大海化身之根源波動",
+      "moveType": "sync",
+      "moveSlot": 0,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 3800,
+      "gaugeCost": 0,
+      "waitCondition": "sync_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到遥"
+        },
+        {
+          "action": "tap",
+          "x": 600,
+          "y": 2266,
+          "x2": 600,
+          "y2": 2266,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点[S3] 遥拍组招式"
+        }
+      ]
+    },
+    {
+      "step": 17,
+      "round": 6,
+      "slotInRound": 2,
+      "label": "照「蒼海之勇氣填充」",
+      "actorSlot": 0,
+      "moveName": "蒼海之勇氣填充",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到照"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点照「蒼海之勇氣填充」"
+        }
+      ]
+    },
+    {
+      "step": 18,
+      "round": 6,
+      "slotInRound": 3,
+      "label": "霞「水炮・聖流」",
+      "actorSlot": 2,
+      "moveName": "水炮・聖流",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到霞"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点霞「水炮・聖流」"
+        }
+      ]
+    },
+    {
+      "step": 19,
+      "round": 7,
+      "slotInRound": 1,
+      "label": "照「蒼海之勇氣填充」",
+      "actorSlot": 0,
+      "moveName": "蒼海之勇氣填充",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到照"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点照「蒼海之勇氣填充」"
+        }
+      ]
+    },
+    {
+      "step": 20,
+      "round": 7,
+      "slotInRound": 2,
+      "label": "遥「根源波動・藍」",
+      "actorSlot": 1,
+      "moveName": "根源波動・藍",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到遥"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点遥「根源波動・藍」"
+        }
+      ]
+    },
+    {
+      "step": 21,
+      "round": 7,
+      "slotInRound": 3,
+      "label": "霞「撐住並不斷進攻！」",
+      "actorSlot": 2,
+      "moveName": "撐住並不斷進攻！",
+      "moveType": "normal",
+      "moveSlot": 4,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到霞"
+        },
+        {
+          "action": "tap",
+          "x": 788,
+          "y": 2394,
+          "x2": 788,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点霞「撐住並不斷進攻！」"
+        }
+      ]
+    },
+    {
+      "step": 22,
+      "round": 8,
+      "slotInRound": 1,
+      "label": "照「泡沫」",
+      "actorSlot": 0,
+      "moveName": "泡沫",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 1,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到照"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点照「泡沫」"
+        }
+      ]
+    },
+    {
+      "step": 23,
+      "round": 9,
+      "slotInRound": 1,
+      "label": "[S4] 霞拍组招式",
+      "actorSlot": 2,
+      "moveName": "滴水穿石的神招之泡沫光線",
+      "moveType": "sync",
+      "moveSlot": 0,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 3800,
+      "gaugeCost": 0,
+      "waitCondition": "sync_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到霞"
+        },
+        {
+          "action": "tap",
+          "x": 600,
+          "y": 2266,
+          "x2": 600,
+          "y2": 2266,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点[S4] 霞拍组招式"
+        }
+      ]
+    },
+    {
+      "step": 24,
+      "round": 9,
+      "slotInRound": 2,
+      "label": "遥「根源波動」",
+      "actorSlot": 1,
+      "moveName": "根源波動",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到遥"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点遥「根源波動」"
+        }
+      ]
+    },
+    {
+      "step": 25,
+      "round": 9,
+      "slotInRound": 3,
+      "label": "霞「水炮・聖流」",
+      "actorSlot": 2,
+      "moveName": "水炮・聖流",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到霞"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点霞「水炮・聖流」"
+        }
+      ]
+    },
+    {
+      "step": 26,
+      "round": 10,
+      "slotInRound": 1,
+      "label": "遥「根源波動」",
+      "actorSlot": 1,
+      "moveName": "根源波動",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到遥"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点遥「根源波動」"
+        }
+      ]
+    },
+    {
+      "step": 27,
+      "round": 10,
+      "slotInRound": 2,
+      "label": "霞「泡沫光線・聖泡」",
+      "actorSlot": 2,
+      "moveName": "泡沫光線・聖泡",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到霞"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点霞「泡沫光線・聖泡」"
+        }
+      ]
+    },
+    {
+      "step": 28,
+      "round": 11,
+      "slotInRound": 1,
+      "label": "遥「根源波動」",
+      "actorSlot": 1,
+      "moveName": "根源波動",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到遥"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点遥「根源波動」"
+        }
+      ]
+    },
+    {
+      "step": 29,
+      "round": 11,
+      "slotInRound": 2,
+      "label": "霞「泡沫光線・聖泡」",
+      "actorSlot": 2,
+      "moveName": "泡沫光線・聖泡",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到霞"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点霞「泡沫光線・聖泡」"
+        }
+      ]
+    },
+    {
+      "step": 30,
+      "round": 12,
+      "slotInRound": 1,
+      "label": "遥「根源波動」",
+      "actorSlot": 1,
+      "moveName": "根源波動",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到遥"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点遥「根源波動」"
+        }
+      ]
+    },
+    {
+      "step": 31,
+      "round": 12,
+      "slotInRound": 2,
+      "label": "霞「泡沫光線・聖泡」",
+      "actorSlot": 2,
+      "moveName": "泡沫光線・聖泡",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到霞"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点霞「泡沫光線・聖泡」"
+        }
+      ]
+    }
+  ]
+}
