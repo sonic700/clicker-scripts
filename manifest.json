@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-26T01:25:20+08:00",
+  "updatedAt": "2026-12-26T01:53:01+08:00",
   "scripts": [
     {
       "id": "dc_grass_3v3_guoweicha",
@@ -175,15 +175,15 @@
     },
     {
       "id": "fly_f30_boss",
-      "name": "飞行塔 F30 水君Boss 稳轴（比雕+洛+青木）",
-      "stage": "帕希欧高塔 · 飞行属性 F30（水君 Boss）",
+      "name": "飞行塔 F30 水君Boss 稳轴（快龙+金饼洛+青木）",
+      "stage": "帕希欧高塔 · 飞行属性 F30 Boss（水君）",
       "file": "fly_f30_boss.json",
-      "steps": 48,
-      "taps": 98,
+      "steps": 42,
+      "taps": 86,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "8966ca4a27cb0bdd59bc8b5c7609382ac9af1ad16d4f55fdfc4e30e6bd10d1f7",
-      "updatedAt": "2026-12-26T00:51:05+08:00"
+      "sha256": "88bef509bf0f1217d7ca6fd75fd25c7299c85975e4675a6c2bf28613b649fe60",
+      "updatedAt": "2026-12-26T01:52:38+08:00"
     },
     {
       "id": "water_tower_f33_amm",
