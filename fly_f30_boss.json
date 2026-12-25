@@ -8,17 +8,23 @@
     "height": 2670
   },
   "gameSpeed": 3,
-  "notes": "左：1宝青绿快龙(要害无效) | 中：5宝阿尔洛奇亚(要害无效·68E盘) | 右：1宝青木缠红鹤(要害无效·1号主坦)",
+  "tankOrder": [
+    0,
+    1,
+    2
+  ],
+  "notes": "左(3号位)：1宝青绿快龙(要害无效) | 中(2号位)：5宝阿尔洛奇亚(要害无效·68E盘) | 右(1号位)：1宝青木缠红鹤(要害无效)",
   "team": [
     {
       "slot": 0,
       "uid": 0,
+      "tankOrder": 1,
       "pairId": "10304400000",
       "screenSlot": 2,
       "screenPosition": "right",
-      "name": "青木缠红鹤",
+      "name": "青木缠红鹤(1号位)",
       "pair": "青木（25夏季） & 缠红鹤",
-      "role": "1号主坦 / 首拍+2气魄+EX蓝天续时长 / 全体双防+4&命中+1 / 双伤药 / 全体降双攻+双增幅",
+      "role": "1号位主坦 / 首拍+2气魄+EX蓝天续时长 / 全体双防+4&命中+1 / 双伤药 / 全体降双攻+双增幅",
       "moveLevel": 1,
       "level": 180,
       "luckySkill": "击中要害无效",
@@ -52,7 +58,7 @@
         [3,1],
         [3,2]
       ],
-      "gridSummary": "1LV 50/62E（全1宝白值与HP/双防格全点，主坦承伤最大化）",
+      "gridSummary": "1LV 50/62E（全1宝白值与HP/双防格全点，1号位主坦承伤最大化）",
       "gridMaxEnergy": 62,
       "gridTiles": [
         [-3,-2,"r",10,3,0,"味道很夠對吧：訓練家出招後計數加速9"],
@@ -108,12 +114,13 @@
     {
       "slot": 1,
       "uid": 1,
+      "tankOrder": 2,
       "pairId": "10112900000",
       "screenSlot": 1,
       "screenPosition": "center",
-      "name": "阿尔洛奇亚",
+      "name": "阿尔洛奇亚(2号位)",
       "pair": "阿尔阿响 & 洛奇亚",
-      "role": "中位主力输出 / 首次拍后-1BC / 圣海×2重开EX蓝天+压哨畏缩 / 全体高倍拍",
+      "role": "2号位副坦(中位主力输出) / 首次拍后-1BC / 圣海×2重开EX蓝天+压哨畏缩 / 全体高倍拍",
       "moveLevel": 5,
       "level": 180,
       "luckySkill": "击中要害无效",
@@ -201,12 +208,13 @@
     {
       "slot": 2,
       "uid": 2,
+      "tankOrder": 3,
       "pairId": "10021400000",
       "screenSlot": 0,
       "screenPosition": "left",
-      "name": "青绿快龙",
+      "name": "青绿快龙(3号位)",
       "pair": "青绿 & 快龙",
-      "role": "开场EX蓝天领域(3.0×) / 物理AOE核爆(F24/F27主C) / 霸极-4BC",
+      "role": "3号位后排 / 开场EX蓝天领域(3.0×) / 物理AOE核爆(F24/F27主C) / 霸极-4BC",
       "moveLevel": 1,
       "level": 180,
       "luckySkill": "击中要害无效",
@@ -1131,6 +1139,538 @@
       }
     }
   },
+  "visionRois": {
+    "battleActive": {
+      "description": "True when bottom gauge bezel/cyan bar is visible AND top-left pause button is not darkened by pause modal. Verified 15/15.",
+      "pauseBtnProbe": {
+        "x": 60,
+        "y": 195,
+        "w": 26,
+        "h": 25,
+        "liveRgb": [
+          122,
+          167,
+          180
+        ],
+        "pausedRgb": [
+          26,
+          61,
+          85
+        ],
+        "minMean": 95
+      },
+      "gaugeBarRegion": {
+        "x": 186,
+        "y": 2576,
+        "w": 824,
+        "h": 63,
+        "cyanRatioMin": 0.3,
+        "liveRatioRange": [
+          0.85,
+          0.88
+        ],
+        "animRatio": 0.0
+      }
+    },
+    "expandedSlot": {
+      "description": "Chroma-agnostic dome top probes (works on Fire/pink AND Ice/cyan bubbles). Check selectAllyModal first, then maxSubPanel, then these 3 strips: L&!R -> 0, R&!L -> 2, C&!L&!R -> 1. Verified 15/15.",
+      "left": {
+        "x": 120,
+        "y": 2062,
+        "w": 50,
+        "h": 14
+      },
+      "center": {
+        "x": 575,
+        "y": 2055,
+        "w": 50,
+        "h": 14
+      },
+      "right": {
+        "x": 1030,
+        "y": 2062,
+        "w": 50,
+        "h": 14
+      },
+      "rule": "max(r,g,b) > 175 && (max(r,g,b) - min(r,g,b)) > 38"
+    },
+    "selectAllyModal": {
+      "description": "Teal header bar of '要用在哪對拍組上？' Potion modal. Check BEFORE battleActive gaugeBar because modal dims the gauge behind it.",
+      "x": 350,
+      "y": 2050,
+      "w": 500,
+      "h": 30,
+      "sampleRgb": [
+        62,
+        118,
+        130
+      ],
+      "rule": "b > 100 && g > 90 && r < 90 && (b - r) > 40"
+    },
+    "maxSubPanel": {
+      "description": "Dark interior of 拍组极巨化 sub-move panel (where Sync hex normally sits).",
+      "x": 520,
+      "y": 2150,
+      "w": 160,
+      "h": 200,
+      "sampleRgb": [
+        51,
+        51,
+        51
+      ],
+      "rule": "max(r,g,b) < 85 && gaugeBar.cyanRatio >= 0.30"
+    },
+    "syncReady": {
+      "description": "Rainbow interior hue detector inside [cx-62, 2234, 124, 78] (strictly below top Physical/Special badge y<=2233 and above Leaf dark-blue hat y>=2330). Replaces 12-pt ring which false-triggered Silver at BC=6/2 via Physical red/yellow icon at k=8,9,10. Verified 19/19 (250x gap): BC=0 ready lime=0.232..0.260, viol=0.120..0.152 vs all 16 BC=1..9 wait frames lime=0.000..0.001, viol=0.000..0.001.",
+      "interiorOffset": {
+        "dx": -62,
+        "y": 2234,
+        "w": 124,
+        "h": 78
+      },
+      "limeRule": "g >= r - 6 && (g - b) >= 28 && g >= 135",
+      "limeMinFrac": 0.06,
+      "violetRule": "(b - g) >= 22 && (r - g) >= 15 && b >= 130",
+      "violetMinFrac": 0.04,
+      "byScreenSlot": {
+        "0": {
+          "cx": 346,
+          "cy": 2266,
+          "interiorBox": {
+            "x": 284,
+            "y": 2234,
+            "w": 124,
+            "h": 78
+          },
+          "digitBox": {
+            "x": 332,
+            "y": 2334,
+            "w": 28,
+            "h": 34,
+            "note": "Leaf dark-blue hat poisons darkBlueFrac=0.294; do NOT use!"
+          }
+        },
+        "1": {
+          "cx": 600,
+          "cy": 2266,
+          "interiorBox": {
+            "x": 538,
+            "y": 2234,
+            "w": 124,
+            "h": 78
+          },
+          "digitBox": {
+            "x": 586,
+            "y": 2334,
+            "w": 28,
+            "h": 34
+          }
+        },
+        "2": {
+          "cx": 854,
+          "cy": 2266,
+          "interiorBox": {
+            "x": 792,
+            "y": 2234,
+            "w": 124,
+            "h": 78
+          },
+          "digitBox": {
+            "x": 840,
+            "y": 2334,
+            "w": 28,
+            "h": 34
+          }
+        }
+      },
+      "miniCardStarburst": {
+        "description": "Collapsed mini-card BC=0 golden-white burst (70x70 box around (cx, 2260)): ready white=0.185..0.244 & gold=0.427..0.431 vs BC>=1 white=0.000..0.069 & gold=0.000..0.091.",
+        "halfPx": 35,
+        "cy": 2260,
+        "whiteMinFrac": 0.12,
+        "goldMinFrac": 0.25
+      },
+      "rule": "Inside interiorBox (cx-62, 2234, 124x78): limeFrac >= 0.06 && violetFrac >= 0.04. NEVER confirm Sync from !syncReady unless syncReady was true before tap (or cutscene appeared)."
+    },
+    "gaugeBars": {
+      "description": "6 gauge segments sampled at right-inner quarter (cx+42, y=2607) so charging segments stay dark until ~80%+ filled. Separators at x=181,320,459,598,737,875,1015.",
+      "y": 2607,
+      "segmentHeightRange": [2576,2639],
+      "litRgb": [
+        53,
+        214,
+        244
+      ],
+      "darkRgb": [
+        45,
+        109,
+        129
+      ],
+      "chargingMidRgb": [
+        46,
+        165,
+        159
+      ],
+      "litRule": "g >= 180 && b >= 200 (equivalently V >= 0.78)",
+      "bars": [
+        {
+          "bar": 1,
+          "x": 292,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 250
+        },
+        {
+          "bar": 2,
+          "x": 432,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 390
+        },
+        {
+          "bar": 3,
+          "x": 570,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 528
+        },
+        {
+          "bar": 4,
+          "x": 709,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 667
+        },
+        {
+          "bar": 5,
+          "x": 848,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 806
+        },
+        {
+          "bar": 6,
+          "x": 987,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 945
+        }
+      ]
+    },
+    "enemyBcBadge": {
+      "x": 410,
+      "y": 580,
+      "w": 72,
+      "h": 92,
+      "digitBox": {
+        "x": 434,
+        "y": 636,
+        "w": 30,
+        "h": 38
+      }
+    },
+    "enemyBcZero": {
+      "x": 434,
+      "y": 636,
+      "w": 30,
+      "h": 38,
+      "sampleRgb": [
+        249,
+        234,
+        181
+      ],
+      "darkTealFrac": 0.0,
+      "brightGoldFrac": 0.779,
+      "rule": "brightGoldFrac (r>235 && g>220) >= 0.55 && darkTealFrac (b>95 && g>70 && r<70) <= 0.02"
+    },
+    "enemyBcOne": {
+      "x": 434,
+      "y": 636,
+      "w": 30,
+      "h": 38,
+      "sampleRgb": [
+        186,
+        202,
+        183
+      ],
+      "darkTealFrac": 0.089,
+      "brightGoldFrac": 0.372,
+      "limitation": "BC=1/2/3 all share the golden aura rays under EX Sun (brightGoldFrac 0.34-0.37, darkTealFrac 0.09-0.12). Color-only matching cannot separate BC=1 from BC=2/3 reliably; VisionGate should combine template/stroke width (narrow '1' centered at x=444..456) OR prompt/track enemy BC turn count / graceful timeout fallback.",
+      "samplesByBc": {
+        "6": {
+          "digRgb": [
+            134,
+            153,
+            160
+          ],
+          "darkTealFrac": 0.139,
+          "brightGoldFrac": 0.034
+        },
+        "5": {
+          "digRgb": [
+            128,
+            150,
+            159
+          ],
+          "darkTealFrac": 0.145,
+          "brightGoldFrac": 0.016
+        },
+        "3": {
+          "digRgb": [
+            179,
+            198,
+            181
+          ],
+          "darkTealFrac": 0.111,
+          "brightGoldFrac": 0.338
+        },
+        "2": {
+          "digRgb": [
+            178,
+            199,
+            181
+          ],
+          "darkTealFrac": 0.119,
+          "brightGoldFrac": 0.363
+        },
+        "1": {
+          "digRgb": [
+            186,
+            202,
+            183
+          ],
+          "darkTealFrac": 0.089,
+          "brightGoldFrac": 0.372
+        },
+        "0": {
+          "digRgb": [
+            249,
+            234,
+            181
+          ],
+          "darkTealFrac": 0.0,
+          "brightGoldFrac": 0.779
+        }
+      }
+    },
+    "moveUsable": {
+      "description": "Lower-left inner patch (mx-58..mx-26, my+32..my+52) safely clear of move titles and X/Y MP counters. Zero overlap between ready (V>=0.49) and dim/0-MP (V<=0.38). Caveat: X-chain locked Buddy moves (moveSlot 3) reflect bright silver chains (~V=0.55, S=0.10), so also check saturation S >= 0.25 or inner-corner low-V for locked Buddy moves.",
+      "probeOffset": {
+        "dx1": -58,
+        "dy1": 32,
+        "dx2": -26,
+        "dy2": 52,
+        "w": 32,
+        "h": 20
+      },
+      "readyMinV": 0.45,
+      "dimMaxV": 0.4,
+      "observedReadyV": {
+        "leaf_leer_normal": {
+          "V": 0.49,
+          "S": 0.05
+        },
+        "leaf_potion": {
+          "V": 0.63,
+          "S": 0.41
+        },
+        "leaf_b_flare_blitz": {
+          "V": 0.77,
+          "S": 0.66
+        },
+        "leaf_tm": {
+          "V": 0.62,
+          "S": 0.42
+        },
+        "leon_inferno": {
+          "V": 0.7,
+          "S": 0.69
+        },
+        "leon_protect_normal": {
+          "V": 0.54,
+          "S": 0.04
+        },
+        "leon_b_fire_blast_unlocked": {
+          "V": 0.64,
+          "S": 0.53
+        }
+      },
+      "observedDimOrSpentV": {
+        "queued_or_waiting_moves": [
+          0.29,
+          0.38
+        ],
+        "leon_tm_spent_0_1": {
+          "V": 0.37,
+          "S": 0.55
+        }
+      },
+      "observedBuddyXChainLock": {
+        "leon_6091_locked_r01": {
+          "V": 0.55,
+          "S": 0.1,
+          "note": "Bright silver X-chain elevates V above 0.45; require S >= 0.25 on Buddy slots!"
+        }
+      },
+      "byScreenSlot": {
+        "0": {
+          "1": {
+            "x": 100,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "2": {
+            "x": 476,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "3": {
+            "x": 100,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          },
+          "4": {
+            "x": 476,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          }
+        },
+        "1": {
+          "1": {
+            "x": 354,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "2": {
+            "x": 730,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "3": {
+            "x": 354,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          },
+          "4": {
+            "x": 730,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          }
+        },
+        "2": {
+          "1": {
+            "x": 608,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "2": {
+            "x": 984,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "3": {
+            "x": 608,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          },
+          "4": {
+            "x": 984,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          }
+        }
+      }
+    },
+    "targetRing": {
+      "description": "Curved bracket under selected enemy (cycles white/cyan animation). Sample bottom-left arc around Center enemy feet.",
+      "center": {
+        "x": 540,
+        "y": 755,
+        "w": 45,
+        "h": 35,
+        "whiteFracActive": 0.175,
+        "cyanFracActive": 0.158,
+        "inactiveFrac": 0.0
+      },
+      "left": {
+        "x": 300,
+        "y": 775,
+        "w": 45,
+        "h": 35
+      },
+      "right": {
+        "x": 780,
+        "y": 775,
+        "w": 45,
+        "h": 35
+      },
+      "rule": "whiteFrac (r,g,b>220) >= 0.08 || cyanFrac (b>180 && g>160 && r<140) >= 0.08"
+    },
+    "nextQueue": {
+      "description": "Right-side NEXT action queue (verified 10/10 exact totalQueued 0..4 on nq_u2/f15/m193/f30/e3s/f18/f180/f210/m34/u1). Starts at x=920..1176 (skips category icon x=868..914 & Ho-Oh crest). Row pitch=40px. baseTeal>=0.25 blocks Ho-Oh red wings.",
+      "headerBox": {
+        "x": 852,
+        "y": 1046,
+        "w": 84,
+        "h": 28
+      },
+      "baseTealRule": "(b-r)>=28 && (g-r)>=20 && r<=115 && b>=80 && b<=165",
+      "cyanAllyRule": "r<=105 && g>=150 && b>=180 && (b-r)>=85",
+      "redEnemyRule": "r>=175 && (r-b)>=85 && (r-g)>=85",
+      "minBaseTealFrac": 0.25,
+      "minOccupiedFrac": 0.38,
+      "enemyRedMinFrac": 0.022,
+      "rows": [
+        {
+          "row": 0,
+          "x": 920,
+          "y": 1076,
+          "w": 256,
+          "h": 32
+        },
+        {
+          "row": 1,
+          "x": 920,
+          "y": 1116,
+          "w": 256,
+          "h": 32
+        },
+        {
+          "row": 2,
+          "x": 920,
+          "y": 1156,
+          "w": 256,
+          "h": 32
+        },
+        {
+          "row": 3,
+          "x": 920,
+          "y": 1196,
+          "w": 256,
+          "h": 32
+        }
+      ],
+      "rule": "Row occupied iff baseTeal>=0.25 && (baseTeal+cyan+red)>=0.38; ENEMY if (red>=0.022 && red>cyan) else ALLY. Verified 19/19 rows (incl. short enemy status 力量強化G rc=0.024,cc=0.00)."
+    }
+  },
   "steps": [
     {
       "step": 1,
@@ -1892,7 +2432,7 @@
       "step": 19,
       "round": 7,
       "slotInRound": 1,
-      "label": "木「傷藥」→青木缠红鹤",
+      "label": "木「傷藥」→青木缠红鹤(1号位)",
       "actorSlot": 0,
       "moveName": "傷藥",
       "moveType": "potion",
@@ -1936,7 +2476,7 @@
           "y2": 2304,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "选择治疗对象：青木缠红鹤(right)"
+          "comment": "选择治疗对象：青木缠红鹤(1号位)(right)"
         }
       ]
     },
@@ -2868,7 +3408,7 @@
       "step": 42,
       "round": 14,
       "slotInRound": 3,
-      "label": "木「傷藥」→青绿快龙",
+      "label": "木「傷藥」→青绿快龙(3号位)",
       "actorSlot": 0,
       "moveName": "傷藥",
       "moveType": "potion",
@@ -2912,7 +3452,7 @@
           "y2": 2304,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "选择治疗对象：青绿快龙(left)"
+          "comment": "选择治疗对象：青绿快龙(3号位)(left)"
         }
       ]
     },

@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-25T22:34:13+08:00",
+  "updatedAt": "2026-12-25T22:40:38+08:00",
   "scripts": [
     {
       "id": "dc_grass_3v3_guoweicha",
@@ -158,8 +158,8 @@
       "taps": 86,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "fc1d4cdce7e01f8c231551bc1efcc96f50b8f735813f10b2b78bc51b42702edf",
-      "updatedAt": "2026-12-25T22:34:13+08:00"
+      "sha256": "b21ccb647463f4311b7755415160dd69205993bb48c06921c9a573c9fca00e3e",
+      "updatedAt": "2026-12-25T22:40:38+08:00"
     },
     {
       "id": "fly_f24_f27_phys",
@@ -170,8 +170,8 @@
       "taps": 122,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "bee835172240d5bb93dc5e2e076399b38accfe2e5f7156c21bfd0943057a030e",
-      "updatedAt": "2026-12-25T22:34:13+08:00"
+      "sha256": "eb7e37640dc9577e46c9d57c691e6bfd828cb5462f34fd4dca35f94ea4a332cd",
+      "updatedAt": "2026-12-25T22:40:38+08:00"
     },
     {
       "id": "fly_f30_boss",
@@ -182,8 +182,8 @@
       "taps": 92,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "d8166c954ae682aa7278d7a7e26e90e1367e9729fe6f0c942dbc049c35a0175d",
-      "updatedAt": "2026-12-25T22:34:13+08:00"
+      "sha256": "6eb001feb48dc6ba276169ca13cbf9a9522fbf7df962dc9ac49694ffb5adaca0",
+      "updatedAt": "2026-12-25T22:40:38+08:00"
     },
     {
       "id": "water_tower_f33_amm",
