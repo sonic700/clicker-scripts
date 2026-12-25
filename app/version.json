@@ -1,10 +1,10 @@
 {
-    "versionCode":  84,
-    "versionName":  "2.3.5",
+    "versionCode":  85,
+    "versionName":  "2.3.6",
     "apkUrl":  "https://cdn.jsdelivr.net/gh/sonic700/clicker-scripts@main/app/PMEXAxisClicker-latest.apk",
     "fallbackApkUrl":  "https://raw.githubusercontent.com/sonic700/clicker-scripts/main/app/PMEXAxisClicker-latest.apk",
-    "sha256":  "3D5B99FD4664C32F0721DEBBCED8804A9B01D24F8867C056A9345A8B90BE9922",
+    "sha256":  "F1255F02E8B2E4826A39C5C7067E6ED4B77EF99C2B31FEA75E97CACE8E2E0FCA",
     "sizeBytes":  433923,
-    "releasedAt":  "2026-12-25T23:30:59+08:00",
-    "changelog":  "修复 MuMu 12（Android 12）开启高速投屏识图后触发系统冻屏（DispatchFrozen）导致点加载无响应的问题：改用两段式延迟挂载 VirtualDisplay Surface + 闲时按需拷帧，实机验证 0 冻屏且 50ms 内正常出帧。"
+    "releasedAt":  "2026-12-25T23:38:53+08:00",
+    "changelog":  "修复 v2.3.5 闲时跳帧导致进战斗首帧超时误判投屏卡帧、回退 1Hz 截图不动作的问题；保持两段式挂载 Surface（MuMu 12 0 冻屏）并持续 20Hz 刷帧，同时为静态画面重建补齐 650ms 宽限窗口。"
 }
