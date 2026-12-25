@@ -1,10 +1,10 @@
 {
-    "versionCode":  86,
-    "versionName":  "2.3.7",
+    "versionCode":  87,
+    "versionName":  "2.3.8",
     "apkUrl":  "https://cdn.jsdelivr.net/gh/sonic700/clicker-scripts@main/app/PMEXAxisClicker-latest.apk",
     "fallbackApkUrl":  "https://raw.githubusercontent.com/sonic700/clicker-scripts/main/app/PMEXAxisClicker-latest.apk",
-    "sha256":  "D0DBF5B5EE81907C2C89EA49A6E3E1828971342F241C217D43CD20C0DD38784A",
+    "sha256":  "D56BFACAA3E5C73B1F5F11D1E5E8C94EA3474B4FC27BA4EC22A3CDEACE60E513",
     "sizeBytes":  433923,
-    "releasedAt":  "2026-12-26T00:10:17+08:00",
-    "changelog":  "1) 修复拍招预排队：等拍招亮起瞬间点下，入队后约 80ms 直接切人预排下两动，不再等拍招过场动画结束；2) 恢复 BC_RECOVER 0A/0E 6.5s 防误触门禁；3) 飞塔 F23-F30 全 3 套脚本已在补齐同步招式开放/再封印 + 6 格回气物理的新引擎下重编并全过 9/9 角点 + 200 次双随机 MC 0 违规。"
+    "releasedAt":  "2026-12-26T00:31:00+08:00",
+    "changelog":  "1) 彻底修复拍招预排队（拍后立即跟两动）：解决拍招排进 NEXT 但尚未播动画期间拍招六边形保持彩虹亮灯导致连点器傻等 4 秒的问题；新增拍招者招式面板变暗、拍招外圈白环、NEXT 彩虹拍招条三重入队检测，点击拍招后约 100ms 立即确认入队并抢在拍招动画开始前把后续两动预排进 NEXT（实现 拍组招式→我方两动→敌动→我方三动）；2) 修复拍招动画期间偶发误清空计数的问题。"
 }
