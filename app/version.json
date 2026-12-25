@@ -1,9 +1,9 @@
 {
-  "versionCode": 82,
-  "versionName": "2.3.3",
+  "versionCode": 83,
+  "versionName": "2.3.4",
   "apkFile": "app/PMEXAxisClicker-latest.apk",
-  "sizeBytes": 417461,
-  "sha256": "2c3fedba98aafd2c979f96cae7b8c17156d81f73f5e3e273ce2d925c07da8081",
-  "updatedAt": "2026-12-25T21:26:47+08:00",
-  "changelog": "• 优化拍后瞬间续排：① 拍招亮拍后加速轮询(40/90ms)，按下亮拍熄灭瞬间 100ms 内直接往下排队友招式；② 拍招过场 ≥2.2s 自动确认不再多点一次；③ 飞24/27 [S2] 拍后重排为洛→雕→龙，消除快龙拍后 1.8s 自锁\n• 修复队友动作中阵亡导致 BC=1 时敌方平 A 重置补拍计时器的冻结 Bug：0A 且未亮拍持续 4.5s 自动触发 BC_RECOVER 补一发 1 号招破冰开拍"
+  "sizeBytes": 429827,
+  "sha256": "5956fb79f6d2238bd70ef00eddf20999314434e754512adffeab0e46ddd4da68",
+  "updatedAt": "2026-12-25T22:59:08+08:00",
+  "changelog": "v2.3.4：彻底修复点加载脚本/切属性/云端同步卡死(ANR)——移除主线程重复解析19套脚本与JSONObject.toString重序列化，新增进程级内存缓存+异步加载+O(1)脚本ID索引，内含全部19套带1/2/3号位标注脚本"
 }
