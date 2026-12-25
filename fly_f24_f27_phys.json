@@ -2183,40 +2183,7 @@
       "step": 13,
       "round": 5,
       "slotInRound": 1,
-      "label": "龙「白翼之燕返」(SB3全体200BP/F24死!/BC9→8)",
-      "actorSlot": 2,
-      "moveId": 6228,
-      "moveName": "白翼之燕返",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 1800,
-      "gaugeCost": 3,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": true,
-      "pipelineGroup": 7,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 158,
-          "y": 2175,
-          "x2": 158,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点龙「白翼之燕返」"
-        }
-      ]
-    },
-    {
-      "step": 14,
-      "round": 5,
-      "slotInRound": 2,
-      "label": "洛「电磁波」(回血/BC8→7)",
+      "label": "洛「电磁波」(拍后秒排防龙自锁+回血/BC9→8)",
       "actorSlot": 1,
       "moveId": 86,
       "moveName": "电磁波",
@@ -2256,10 +2223,10 @@
       ]
     },
     {
-      "step": 15,
+      "step": 14,
       "round": 5,
-      "slotInRound": 3,
-      "label": "雕「空气斩」(BC7→6)",
+      "slotInRound": 2,
+      "label": "雕「空气斩」(拍后秒排/BC8→7)",
       "actorSlot": 0,
       "moveId": 403,
       "moveName": "空气斩",
@@ -2273,7 +2240,7 @@
       "branchIf": "",
       "skipIfDead": true,
       "pipelineGroup": 7,
-      "barrier": true,
+      "barrier": false,
       "targetSwitch": false,
       "taps": [
         {
@@ -2299,6 +2266,49 @@
       ]
     },
     {
+      "step": 15,
+      "round": 5,
+      "slotInRound": 3,
+      "label": "龙「白翼之燕返」(SB3全体200BP/BC7→6)",
+      "actorSlot": 2,
+      "moveId": 6228,
+      "moveName": "白翼之燕返",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 3,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": true,
+      "pipelineGroup": 7,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到龙（left）"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点龙「白翼之燕返」"
+        }
+      ]
+    },
+    {
       "step": 16,
       "round": 6,
       "slotInRound": 1,
@@ -2319,16 +2329,6 @@
       "barrier": false,
       "targetSwitch": false,
       "taps": [
-        {
-          "action": "tap",
-          "x": 140,
-          "y": 2390,
-          "x2": 140,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到龙（left）"
-        },
         {
           "action": "tap",
           "x": 158,

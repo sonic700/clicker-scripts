@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-25T21:20:11+08:00",
+  "updatedAt": "2026-12-25T21:26:47+08:00",
   "scripts": [
     {
       "id": "dc_grass_3v3_guoweicha",
@@ -170,8 +170,8 @@
       "taps": 49,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "c9e5ee164ca2a2d223e957a2d1be7a1471feafaa3b9a44d33c852c5c2c286906",
-      "updatedAt": "2026-12-25T21:14:42+08:00"
+      "sha256": "ed6ac4c79e9a978f1fed9d4d785f512f0d4a59c9fe2227ce9fd177233a52f18e",
+      "updatedAt": "2026-12-25T21:26:47+08:00"
     },
     {
       "id": "water_tower_f33_amm",
