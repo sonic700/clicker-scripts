@@ -1,9 +1,10 @@
 {
-  "versionCode": 83,
-  "versionName": "2.3.4",
-  "apkFile": "app/PMEXAxisClicker-latest.apk",
-  "sizeBytes": 429827,
-  "sha256": "5956fb79f6d2238bd70ef00eddf20999314434e754512adffeab0e46ddd4da68",
-  "updatedAt": "2026-12-25T22:59:08+08:00",
-  "changelog": "v2.3.4：彻底修复点加载脚本/切属性/云端同步卡死(ANR)——移除主线程重复解析19套脚本与JSONObject.toString重序列化，新增进程级内存缓存+异步加载+O(1)脚本ID索引，内含全部19套带1/2/3号位标注脚本"
+    "versionCode":  84,
+    "versionName":  "2.3.5",
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/sonic700/clicker-scripts@main/app/PMEXAxisClicker-latest.apk",
+    "fallbackApkUrl":  "https://raw.githubusercontent.com/sonic700/clicker-scripts/main/app/PMEXAxisClicker-latest.apk",
+    "sha256":  "3D5B99FD4664C32F0721DEBBCED8804A9B01D24F8867C056A9345A8B90BE9922",
+    "sizeBytes":  433923,
+    "releasedAt":  "2026-12-25T23:30:59+08:00",
+    "changelog":  "修复 MuMu 12（Android 12）开启高速投屏识图后触发系统冻屏（DispatchFrozen）导致点加载无响应的问题：改用两段式延迟挂载 VirtualDisplay Surface + 闲时按需拷帧，实机验证 0 冻屏且 50ms 内正常出帧。"
 }
