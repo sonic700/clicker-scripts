@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-26T00:10:17+08:00",
+  "updatedAt": "2026-12-26T00:51:05+08:00",
   "scripts": [
     {
       "id": "dc_grass_3v3_guoweicha",
@@ -158,8 +158,8 @@
       "taps": 86,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "0fcbfc07b51efb866b5ba05fd80486c39d32ead12d189042c42ef66b866fee8e",
-      "updatedAt": "2026-12-26T00:10:17+08:00"
+      "sha256": "70b69cc6777bc749c22403e8368ddc774fdec74ae4fcf2ddb13aae9b563fe3fc",
+      "updatedAt": "2026-12-26T00:51:05+08:00"
     },
     {
       "id": "fly_f24_f27_phys",
@@ -182,8 +182,8 @@
       "taps": 98,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "c31b304e8817d72b254d14db251561311f0252471a1a8ab059baff87e252b482",
-      "updatedAt": "2026-12-26T00:10:17+08:00"
+      "sha256": "8966ca4a27cb0bdd59bc8b5c7609382ac9af1ad16d4f55fdfc4e30e6bd10d1f7",
+      "updatedAt": "2026-12-26T00:51:05+08:00"
     },
     {
       "id": "water_tower_f33_amm",

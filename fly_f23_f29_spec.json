@@ -1998,15 +1998,15 @@
       "step": 9,
       "round": 3,
       "slotInRound": 3,
-      "label": "雕「空氣斬・天刃」",
+      "label": "雕「空氣斬」",
       "actorSlot": 2,
-      "moveName": "空氣斬・天刃",
+      "moveName": "空氣斬",
       "moveType": "normal",
       "moveSlot": 3,
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 0,
+      "gaugeCost": 2,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -2032,7 +2032,7 @@
           "y2": 2394,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点雕「空氣斬・天刃」"
+          "comment": "点雕「空氣斬」"
         }
       ]
     },
