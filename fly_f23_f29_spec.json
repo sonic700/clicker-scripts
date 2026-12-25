@@ -1,0 +1,2909 @@
+{
+  "schemaVersion": 1,
+  "id": "fly_f23_f29_spec",
+  "name": "飞行塔 F23/25/26/28/29 特攻通杀（比雕+洛+青木）",
+  "stage": "帕希欧高塔 · 飞行属性 F23 / F25 / F26 / F28 / F29",
+  "resolution": {
+    "width": 1200,
+    "height": 2670
+  },
+  "gameSpeed": 3,
+  "notes": "左：3宝阿尔比雕(要害2) | 中：5宝阿尔洛奇亚(要害2) | 右：1宝青木缠红鹤(要害无效·1号主坦)",
+  "team": [
+    {
+      "slot": 0,
+      "uid": 0,
+      "pairId": "10304400000",
+      "screenSlot": 2,
+      "screenPosition": "right",
+      "name": "青木缠红鹤",
+      "pair": "青木（25夏季） & 缠红鹤",
+      "role": "1号主坦 / 首拍+2气魄+EX蓝天续时长 / 全体双防+4&命中+1 / 双伤药 / 全体降双攻+双增幅",
+      "moveLevel": 1,
+      "level": 180,
+      "luckySkill": "击中要害无效",
+      "luckySkillId": 21010101,
+      "gridEnergy": 50,
+      "gridCoords": [
+        [-3,0],
+        [-3,3],
+        [-2,-1],
+        [-2,0],
+        [-2,2],
+        [-2,3],
+        [-1,-1],
+        [-1,0],
+        [-1,1],
+        [-1,2],
+        [0,-1],
+        [0,1],
+        [1,-3],
+        [1,-2],
+        [1,-1],
+        [1,0],
+        [1,1],
+        [1,2],
+        [2,-4],
+        [2,-3],
+        [2,1],
+        [2,2],
+        [3,-5],
+        [3,-4],
+        [3,1],
+        [3,2]
+      ],
+      "gridSummary": "1LV 50/62E（全1宝白值与HP/双防格全点，主坦承伤最大化）",
+      "gridMaxEnergy": 62,
+      "gridTiles": [
+        [-3,-2,"r",10,3,0,"味道很夠對吧：訓練家出招後計數加速9"],
+        [-3,-1,"b",4,2,0,"HP + 20"],
+        [-3,0,"y",5,1,1,"畏縮無效"],
+        [-3,3,"b",2,1,1,"速度 + 5"],
+        [-3,4,"y",9,2,0,"藍天領域時攻擊招式威力↓2"],
+        [-3,5,"y",10,3,0,"首次拍組招式後同步招式回復1"],
+        [-2,-2,"r",7,2,0,"味道很夠對吧：招式後招式次數回復2"],
+        [-2,-1,"g",3,1,1,"空氣斬：威力 + 4"],
+        [-2,0,"b",2,1,1,"防禦 + 5"],
+        [-2,2,"b",2,1,1,"防禦 + 5"],
+        [-2,3,"b",2,1,1,"特防 + 5"],
+        [-2,4,"r",9,2,0,"夏日晴空羽毛舞：招式後招式計量槽增加9"],
+        [-1,-3,"y",10,3,0,"首次被拍組招式攻擊時HP回復G1"],
+        [-1,-2,"g",3,2,0,"空氣斬：威力 + 4"],
+        [-1,-1,"b",2,1,1,"特防 + 5"],
+        [-1,0,"b",0,1,1,"特攻 + 5"],
+        [-1,1,"b",0,1,1,"特防 + 5"],
+        [-1,2,"b",2,1,1,"HP + 10"],
+        [-1,3,"y",9,2,0,"藍天領域時HP回復1"],
+        [-1,4,"y",10,3,0,"藍天領域時間延長3"],
+        [0,-3,"p",5,3,0,"滋味獨特強烈之飛行光線：威力 + 25"],
+        [0,-1,"b",0,1,1,"防禦 + 5"],
+        [0,1,"b",0,1,1,"速度 + 5"],
+        [0,3,"p",5,3,0,"滋味獨特強烈之飛行光線：威力 + 25"],
+        [1,-5,"r",10,3,0,"傷藥：HP回復招式回復量增加1"],
+        [1,-4,"y",10,2,0,"首次上場時場地招式計量槽加速"],
+        [1,-3,"b",2,1,1,"特防 + 5"],
+        [1,-2,"b",2,1,1,"速度 + 5"],
+        [1,-1,"b",0,1,1,"特攻 + 5"],
+        [1,0,"b",0,1,1,"HP + 10"],
+        [1,1,"b",2,1,1,"防禦 + 5"],
+        [1,2,"b",2,1,1,"HP + 10"],
+        [1,3,"g",3,2,0,"空氣斬：威力 + 4"],
+        [1,4,"r",10,3,0,"空氣斬：妨害機率提升1"],
+        [2,-6,"r",7,3,0,"傷藥：招式後招式次數回復2"],
+        [2,-5,"r",7,2,0,"傷藥：招式後招式次數回復2"],
+        [2,-4,"b",2,1,1,"HP + 10"],
+        [2,-3,"b",2,1,1,"防禦 + 5"],
+        [2,1,"b",2,1,1,"特防 + 5"],
+        [2,2,"g",3,1,1,"空氣斬：威力 + 4"],
+        [2,3,"r",7,2,0,"空氣斬：招式後招式計量槽增加3"],
+        [2,4,"r",10,3,0,"空氣斬：攻擊時攻擊特攻提升G9"],
+        [3,-6,"r",10,2,0,"傷藥：HP回復招式回復量增加1"],
+        [3,-5,"b",2,1,1,"速度 + 5"],
+        [3,-4,"y",5,1,1,"束縛無效"],
+        [3,1,"g",3,1,1,"空氣斬：威力 + 4"],
+        [3,2,"g",3,1,1,"空氣斬：命中率 + 5"],
+        [3,3,"y",7,2,0,"解除異常狀態"]
+      ]
+    },
+    {
+      "slot": 1,
+      "uid": 1,
+      "pairId": "10112900000",
+      "screenSlot": 1,
+      "screenPosition": "center",
+      "name": "阿尔洛奇亚",
+      "pair": "阿尔阿响 & 洛奇亚",
+      "role": "中位默认展开 / 全体麻痹 / 圣海750BP×2+100%畏缩 / 重开EX蓝天 / 全体拍",
+      "moveLevel": 5,
+      "level": 180,
+      "luckySkill": "击中要害时威力提升2",
+      "luckySkillId": 13010602,
+      "gridEnergy": 64,
+      "gridCoords": [
+        [-2,2],
+        [-2,3],
+        [-2,4],
+        [-2,5],
+        [-1,0],
+        [-1,1],
+        [0,-1],
+        [0,1],
+        [0,2],
+        [0,3],
+        [0,4],
+        [0,5],
+        [1,-2],
+        [1,-1],
+        [1,0],
+        [1,3],
+        [2,-3],
+        [2,3],
+        [3,-5],
+        [3,-4]
+      ],
+      "gridSummary": "5LV 64/70E（必中化(1,3)、首次上场拍强4(2,3)、电磁波绝佳9(3,-4)、麻痹威3(3,-5)、蓝天HP回复1(-2,4)、麻痹拍9(-2,5)、0E全点）",
+      "gridMaxEnergy": 70,
+      "gridTiles": [
+        [-3,-2,"y",9,3,0,"寶可夢首次使出變化招式時特殊增強G1"],
+        [-3,-1,"y",7,2,0,"攻擊麻痺中的對手時速度下降9"],
+        [-3,0,"g",3,2,0,"氣旋攻擊・聖海：威力 + 2"],
+        [-3,1,"p",5,3,0,"銀河落九天的神招之氣旋攻擊：威力 + 25"],
+        [-3,2,"b",2,1,0,"速度 + 5"],
+        [-3,3,"g",3,1,0,"氣旋攻擊・聖海：威力 + 2"],
+        [-3,4,"r",7,2,0,"展現靈魂的光輝!：招式後附帶回復9"],
+        [-3,5,"y",9,2,0,"藍天領域時招式計量槽加速2"],
+        [-2,-3,"y",10,3,0,"寶可夢首次使出變化招式時下次傷害防禦"],
+        [-2,-2,"r",7,2,0,"電磁波：招式後招式計量槽增加3"],
+        [-2,-1,"b",2,1,0,"HP + 10"],
+        [-2,0,"b",2,1,0,"特攻 + 5"],
+        [-2,2,"b",2,1,1,"特攻 + 5"],
+        [-2,3,"g",3,1,1,"氣旋攻擊・聖海：威力 + 2"],
+        [-2,4,"y",8,2,1,"藍天領域時HP回復1"],
+        [-2,5,"y",10,3,1,"對手麻痺時拍組招式↑9"],
+        [-1,-3,"g",3,1,0,"氣旋攻擊・聖海：威力 + 2"],
+        [-1,-2,"g",3,1,0,"氣旋攻擊・聖海：威力 + 2"],
+        [-1,-1,"b",2,1,0,"速度 + 5"],
+        [-1,0,"b",0,1,1,"特攻 + 5"],
+        [-1,1,"b",0,1,1,"特防 + 5"],
+        [-1,2,"y",5,1,0,"畏縮無效"],
+        [-1,4,"y",10,3,0,"首次拍組招式後計數加速1"],
+        [0,-1,"b",0,1,1,"防禦 + 5"],
+        [0,1,"b",0,1,1,"速度 + 5"],
+        [0,2,"o",0,2,1,"特攻 + 20"],
+        [0,3,"o",0,3,1,"銀河落九天的神招之氣旋攻擊：威力 + 50"],
+        [0,4,"o",0,4,1,"首次拍組招式後同步招式回復1"],
+        [0,5,"o",0,5,1,"藍天領域時間延長3"],
+        [1,-4,"g",3,1,0,"氣旋攻擊：威力 + 2"],
+        [1,-3,"g",3,1,0,"氣旋攻擊：威力 + 2"],
+        [1,-2,"b",2,1,1,"防禦 + 5"],
+        [1,-1,"b",0,1,1,"特攻 + 5"],
+        [1,0,"b",0,1,1,"HP + 10"],
+        [1,1,"b",2,1,0,"速度 + 5"],
+        [1,3,"y",9,3,1,"必中化"],
+        [2,-5,"r",10,3,0,"氣旋攻擊：攻擊時賦予畏縮4"],
+        [2,-4,"g",5,2,0,"電磁波：命中率 + 10"],
+        [2,-3,"b",2,1,1,"特防 + 5"],
+        [2,-2,"b",2,1,0,"HP + 10"],
+        [2,0,"b",2,1,0,"防禦 + 5"],
+        [2,1,"g",3,1,0,"氣旋攻擊：威力 + 2"],
+        [2,2,"g",3,2,0,"氣旋攻擊：威力 + 2"],
+        [2,3,"y",10,3,1,"首次上場時拍組招式增強4"],
+        [3,-5,"y",10,3,1,"對手麻痺時威力提升3"],
+        [3,-4,"r",8,2,1,"電磁波：招式後下次效果絕佳威力提升9"],
+        [3,-3,"g",3,2,0,"氣旋攻擊：命中率 + 5"],
+        [3,-2,"p",5,3,0,"銀河落九天的神招之氣旋攻擊：威力 + 25"],
+        [3,-1,"b",2,1,0,"特攻 + 5"],
+        [3,0,"g",3,1,0,"氣旋攻擊：威力 + 2"],
+        [3,1,"r",7,2,0,"氣旋攻擊：招式後招式計量槽增加3"],
+        [3,2,"y",7,2,0,"解除異常狀態"]
+      ]
+    },
+    {
+      "slot": 2,
+      "uid": 2,
+      "pairId": "10021910000",
+      "screenSlot": 0,
+      "screenPosition": "left",
+      "name": "阿尔比雕",
+      "pair": "阿尔青绿 & 大比鸟",
+      "role": "双阿尔(-1抵抗/+30%招式) / 关都斗阵(特殊) / 全体混乱 / Mega+7特强核爆",
+      "moveLevel": 3,
+      "level": 180,
+      "luckySkill": "击中要害时威力提升2",
+      "luckySkillId": 13010602,
+      "gridEnergy": 62,
+      "gridCoords": [
+        [-2,-3],
+        [-2,5],
+        [-1,-3],
+        [-1,-2],
+        [-1,-1],
+        [-1,0],
+        [-1,1],
+        [-1,4],
+        [0,-1],
+        [0,1],
+        [0,2],
+        [0,3],
+        [1,-3],
+        [1,-2],
+        [1,-1],
+        [1,0],
+        [2,-4],
+        [3,-5]
+      ],
+      "gridSummary": "3LV 62/66E（上场拍强5(3,-5)、依特攻拍(-2,5)、混乱全伤3(-2,-3)、拍后特强2(-1,4)、0E特攻+20&拍+50）",
+      "gridMaxEnergy": 66,
+      "gridTiles": [
+        [-3,-2,"y",10,3,0,"攻擊妨害狀態對手時能力下降2階段9"],
+        [-3,-1,"r",7,2,0,"空氣斬・天刃：招式後招式計量槽增加3"],
+        [-3,0,"y",9,2,0,"攻擊妨害狀態對手時下次效果絕佳威力提升4"],
+        [-3,1,"p",5,3,0,"雲散天開的神招之暴風：威力 + 25"],
+        [-3,2,"b",2,1,0,"HP + 10"],
+        [-3,3,"g",3,1,0,"空氣斬：威力 + 4"],
+        [-3,4,"g",3,2,0,"暴風・聖嵐：威力 + 2"],
+        [-3,5,"y",7,2,0,"解除妨害狀態"],
+        [-2,-3,"y",10,3,1,"對手混亂時寶可夢招式及拍組招式↑3"],
+        [-2,-2,"y",8,2,0,"鬥陣時攻擊招式威力↓2"],
+        [-2,-1,"g",3,1,0,"空氣斬・天刃：威力 + 2"],
+        [-2,0,"b",2,1,0,"HP + 10"],
+        [-2,2,"b",2,1,0,"特攻 + 5"],
+        [-2,3,"g",3,1,0,"空氣斬・天刃：威力 + 2"],
+        [-2,4,"y",8,2,0,"鬥陣時招式計量槽加速2"],
+        [-2,5,"y",10,3,1,"依特攻升幅拍組招式↑"],
+        [-1,-3,"y",5,1,1,"睡眠無效"],
+        [-1,-2,"g",3,1,1,"空氣斬・天刃：威力 + 2"],
+        [-1,-1,"b",2,1,1,"速度 + 5"],
+        [-1,0,"b",0,1,1,"特攻 + 5"],
+        [-1,1,"b",0,1,1,"特防 + 5"],
+        [-1,2,"b",2,1,0,"HP + 10"],
+        [-1,4,"y",10,3,1,"拍組招式後賦予特殊增強(2)9"],
+        [0,-1,"b",0,1,1,"防禦 + 5"],
+        [0,1,"b",0,1,1,"速度 + 5"],
+        [0,2,"o",0,2,1,"特攻 + 20"],
+        [0,3,"o",0,3,1,"雲散天開的神招之暴風：威力 + 50"],
+        [0,4,"o",0,4,0,"關都頂級水準"],
+        [0,5,"o",0,5,0,"超音速王牌"],
+        [1,-4,"g",3,1,0,"空氣斬：命中率 + 5"],
+        [1,-3,"g",3,1,1,"空氣斬：威力 + 4"],
+        [1,-2,"b",2,1,1,"特防 + 5"],
+        [1,-1,"b",0,1,1,"特攻 + 5"],
+        [1,0,"b",0,1,1,"HP + 10"],
+        [1,1,"b",2,1,0,"防禦 + 5"],
+        [1,3,"y",10,3,0,"命中時賦予拍組招式增強(1)9"],
+        [2,-5,"y",10,3,0,"攻擊時賦予特殊增強(1)9"],
+        [2,-4,"r",7,2,1,"空氣斬：招式後招式計量槽增加3"],
+        [2,-3,"g",3,1,0,"空氣斬：威力 + 4"],
+        [2,-2,"b",2,1,0,"防禦 + 5"],
+        [2,0,"b",2,1,0,"特防 + 5"],
+        [2,1,"g",3,1,0,"暴風・聖嵐：威力 + 2"],
+        [2,2,"y",8,2,0,"鬥陣時HP回復1"],
+        [2,3,"r",10,3,0,"就讓你見識見識吧!：首次招式後招式次數回復1"],
+        [3,-5,"y",10,3,1,"上場時拍組招式增強5"],
+        [3,-4,"r",9,2,0,"守住：寶可夢首次使出變化招式時HP回復4"],
+        [3,-3,"r",7,2,0,"守住：招式後招式計量槽增加9"],
+        [3,-2,"p",5,3,0,"雲散天開的神招之暴風：威力 + 25"],
+        [3,-1,"b",2,1,0,"速度 + 5"],
+        [3,0,"g",3,1,0,"暴風・聖嵐：威力 + 2"],
+        [3,1,"r",7,2,0,"暴風・聖嵐：招式後招式計量槽增加3"],
+        [3,2,"r",9,2,0,"暴風・聖嵐：招式後招式計量槽2↑9"]
+      ]
+    }
+  ],
+  "hudCoords": {
+    "panelLayout": {
+      "mode": "expanded_bubble",
+      "defaultExpandedScreenSlot": 1,
+      "defaultExpandedActorSlot": 1,
+      "bubbleWidth": 660,
+      "bubbleHeight": 510,
+      "bubbleYRange": [2030,2540],
+      "horizontalStep": 254,
+      "bubbles": {
+        "left": {
+          "screenSlot": 0,
+          "actorSlot": 2,
+          "character": "阿尔青绿 & 大比鸟",
+          "x1": 18,
+          "x2": 674,
+          "centerX": 346,
+          "domeTip": [228,2036]
+        },
+        "center": {
+          "screenSlot": 1,
+          "actorSlot": 1,
+          "character": "阿尔阿响 & 洛奇亚",
+          "x1": 270,
+          "x2": 930,
+          "centerX": 600,
+          "domeTip": [600,2036]
+        },
+        "right": {
+          "screenSlot": 2,
+          "actorSlot": 0,
+          "character": "青木（25夏季） & 缠红鹤",
+          "x1": 522,
+          "x2": 1182,
+          "centerX": 854,
+          "domeTip": [972,2036]
+        }
+      }
+    },
+    "slotMap": {
+      "byActorSlot": {
+        "0": {
+          "actorSlot": 0,
+          "uid": 0,
+          "pairId": "10304400000",
+          "name": "青木（25夏季） & 缠红鹤",
+          "screenPosition": "right",
+          "screenSlot": 2
+        },
+        "1": {
+          "actorSlot": 1,
+          "uid": 1,
+          "pairId": "10112900000",
+          "name": "阿尔阿响 & 洛奇亚",
+          "screenPosition": "center",
+          "screenSlot": 1
+        },
+        "2": {
+          "actorSlot": 2,
+          "uid": 2,
+          "pairId": "10021910000",
+          "name": "阿尔青绿 & 大比鸟",
+          "screenPosition": "left",
+          "screenSlot": 0
+        }
+      },
+      "byScreenSlot": {
+        "0": {
+          "screenSlot": 0,
+          "screenPosition": "left",
+          "actorSlot": 2,
+          "name": "阿尔青绿 & 大比鸟"
+        },
+        "1": {
+          "screenSlot": 1,
+          "screenPosition": "center",
+          "actorSlot": 1,
+          "name": "阿尔阿响 & 洛奇亚"
+        },
+        "2": {
+          "screenSlot": 2,
+          "screenPosition": "right",
+          "actorSlot": 0,
+          "name": "青木（25夏季） & 缠红鹤"
+        }
+      }
+    },
+    "allySelect": {
+      "description": "Mini-card tap coordinates to expand target ally when another ally is currently expanded. Safe portrait area y=2390 (card spans y=2192..2465).",
+      "byCurrentScreenSlot": {
+        "0": {
+          "1": {
+            "x": 806,
+            "y": 2390,
+            "targetScreenSlot": 1,
+            "targetActorSlot": 1,
+            "name": "阿尔阿响 & 洛奇亚",
+            "cardBBox": [
+              692,
+              2193,
+              229,
+              272
+            ]
+          },
+          "2": {
+            "x": 1060,
+            "y": 2390,
+            "targetScreenSlot": 2,
+            "targetActorSlot": 0,
+            "name": "青木（25夏季） & 缠红鹤",
+            "cardBBox": [
+              944,
+              2192,
+              233,
+              273
+            ]
+          }
+        },
+        "1": {
+          "0": {
+            "x": 141,
+            "y": 2390,
+            "targetScreenSlot": 0,
+            "targetActorSlot": 2,
+            "name": "阿尔青绿 & 大比鸟",
+            "cardBBox": [
+              26,
+              2192,
+              231,
+              273
+            ]
+          },
+          "2": {
+            "x": 1058,
+            "y": 2390,
+            "targetScreenSlot": 2,
+            "targetActorSlot": 0,
+            "name": "青木（25夏季） & 缠红鹤",
+            "cardBBox": [
+              940,
+              2189,
+              237,
+              276
+            ]
+          }
+        },
+        "2": {
+          "0": {
+            "x": 140,
+            "y": 2390,
+            "targetScreenSlot": 0,
+            "targetActorSlot": 2,
+            "name": "阿尔青绿 & 大比鸟",
+            "cardBBox": [
+              26,
+              2194,
+              228,
+              271
+            ]
+          },
+          "1": {
+            "x": 394,
+            "y": 2390,
+            "targetScreenSlot": 1,
+            "targetActorSlot": 1,
+            "name": "阿尔阿响 & 洛奇亚",
+            "cardBBox": [
+              280,
+              2194,
+              228,
+              271
+            ]
+          }
+        }
+      },
+      "byCurrentActorSlot": {
+        "0": {
+          "1": {
+            "x": 394,
+            "y": 2390,
+            "note": "Silver(right) -> Leon(center)"
+          },
+          "2": {
+            "x": 140,
+            "y": 2390,
+            "note": "Silver(right) -> Leaf(left)"
+          }
+        },
+        "1": {
+          "0": {
+            "x": 1058,
+            "y": 2390,
+            "note": "Leon(center) -> Silver(right)"
+          },
+          "2": {
+            "x": 141,
+            "y": 2390,
+            "note": "Leon(center) -> Leaf(left)"
+          }
+        },
+        "2": {
+          "0": {
+            "x": 1060,
+            "y": 2390,
+            "note": "Leaf(left) -> Silver(right)"
+          },
+          "1": {
+            "x": 806,
+            "y": 2390,
+            "note": "Leaf(left) -> Leon(center)"
+          }
+        }
+      },
+      "expandedPositionHints": {
+        "0": {
+          "x": 1060,
+          "y": 2390,
+          "note": "阿尔小银 (screen right), valid when Leaf or Leon expanded"
+        },
+        "1": {
+          "x": 600,
+          "y": 2390,
+          "note": "阿尔丹帝 (screen center); when collapsed tap (806,2390) from Leaf or (394,2390) from Silver"
+        },
+        "2": {
+          "x": 140,
+          "y": 2390,
+          "note": "冠军叶子 (screen left), valid when Leon or Silver expanded"
+        }
+      }
+    },
+    "moveSlot": {
+      "buttonLayout": {
+        "1": "top-left (TL)",
+        "2": "top-right (TR)",
+        "3": "bottom-left (BL)",
+        "4": "bottom-right (BR)"
+      },
+      "buttonRadiusPx": 98,
+      "byScreenSlot": {
+        "0": {
+          "screenPosition": "left",
+          "actorSlot": 2,
+          "name": "阿尔青绿 & 大比鸟",
+          "1": {
+            "x": 158,
+            "y": 2175,
+            "pos": "TL"
+          },
+          "2": {
+            "x": 534,
+            "y": 2175,
+            "pos": "TR"
+          },
+          "3": {
+            "x": 158,
+            "y": 2394,
+            "pos": "BL"
+          },
+          "4": {
+            "x": 534,
+            "y": 2394,
+            "pos": "BR"
+          },
+          "sync": {
+            "x": 346,
+            "y": 2266
+          }
+        },
+        "1": {
+          "screenPosition": "center",
+          "actorSlot": 1,
+          "name": "阿尔阿响 & 洛奇亚",
+          "1": {
+            "x": 412,
+            "y": 2175,
+            "pos": "TL"
+          },
+          "2": {
+            "x": 788,
+            "y": 2175,
+            "pos": "TR"
+          },
+          "3": {
+            "x": 412,
+            "y": 2394,
+            "pos": "BL"
+          },
+          "4": {
+            "x": 788,
+            "y": 2394,
+            "pos": "BR"
+          },
+          "sync": {
+            "x": 600,
+            "y": 2266
+          },
+          "maxToggle": {
+            "x": 600,
+            "y": 2436
+          }
+        },
+        "2": {
+          "screenPosition": "right",
+          "actorSlot": 0,
+          "name": "青木（25夏季） & 缠红鹤",
+          "1": {
+            "x": 666,
+            "y": 2175,
+            "pos": "TL"
+          },
+          "2": {
+            "x": 1042,
+            "y": 2175,
+            "pos": "TR"
+          },
+          "3": {
+            "x": 666,
+            "y": 2394,
+            "pos": "BL"
+          },
+          "4": {
+            "x": 1042,
+            "y": 2394,
+            "pos": "BR"
+          },
+          "sync": {
+            "x": 854,
+            "y": 2266
+          }
+        }
+      },
+      "byActorSlot": {
+        "0": {
+          "name": "青木（25夏季） & 缠红鹤",
+          "screenPosition": "right",
+          "screenSlot": 2,
+          "1": {
+            "x": 666,
+            "y": 2175,
+            "pos": "TL",
+            "moveId": 403,
+            "moveName": "空氣斬",
+            "gaugeBars": 2,
+            "mp": null,
+            "type": "special_attack",
+            "target": "single_enemy"
+          },
+          "2": {
+            "x": 1042,
+            "y": 2175,
+            "pos": "TR",
+            "moveId": 19000,
+            "moveName": "傷藥",
+            "gaugeBars": 0,
+            "mp": 2,
+            "type": "potion",
+            "target": "single_ally"
+          },
+          "3": {
+            "x": 666,
+            "y": 2394,
+            "pos": "BL",
+            "moveId": 6128,
+            "moveName": "夏日晴空羽毛舞",
+            "gaugeBars": 2,
+            "mp": 2,
+            "type": "buddy_status",
+            "target": "all_enemies"
+          },
+          "4": {
+            "x": 1042,
+            "y": 2394,
+            "pos": "BR",
+            "moveId": 13044,
+            "moveName": "味道很夠對吧",
+            "gaugeBars": 0,
+            "mp": 1,
+            "type": "trainer_move",
+            "target": "all_allies"
+          },
+          "sync": {
+            "x": 854,
+            "y": 2266,
+            "moveId": 119400,
+            "moveName": "滋味獨特強烈之飛行光線"
+          }
+        },
+        "1": {
+          "name": "阿尔阿响 & 洛奇亚",
+          "screenPosition": "center",
+          "screenSlot": 1,
+          "1": {
+            "x": 412,
+            "y": 2175,
+            "pos": "TL",
+            "moveId": 177,
+            "moveName": "氣旋攻擊",
+            "gaugeBars": 4,
+            "mp": null,
+            "type": "special_attack",
+            "target": "single_enemy"
+          },
+          "2": {
+            "x": 788,
+            "y": 2175,
+            "pos": "TR",
+            "moveId": 86,
+            "moveName": "電磁波",
+            "gaugeBars": 2,
+            "mp": null,
+            "type": "status",
+            "target": "single_enemy"
+          },
+          "3": {
+            "x": 412,
+            "y": 2394,
+            "pos": "BL",
+            "moveId": 6133,
+            "moveName": "氣旋攻擊・聖海",
+            "gaugeBars": 4,
+            "mp": 1,
+            "type": "buddy_special_attack",
+            "target": "single_enemy"
+          },
+          "4": {
+            "x": 788,
+            "y": 2394,
+            "pos": "BR",
+            "moveId": 11122,
+            "moveName": "展現靈魂的光輝！",
+            "gaugeBars": 0,
+            "mp": 1,
+            "type": "trainer_move",
+            "target": "self"
+          },
+          "sync": {
+            "x": 600,
+            "y": 2266,
+            "moveId": 114900,
+            "moveName": "銀河落九天的神招之氣旋攻擊"
+          }
+        },
+        "2": {
+          "name": "阿尔青绿 & 大比鸟",
+          "screenPosition": "left",
+          "screenSlot": 0,
+          "1": {
+            "x": 158,
+            "y": 2175,
+            "pos": "TL",
+            "moveId": 6158,
+            "moveName": "暴風・聖嵐",
+            "gaugeBars": 4,
+            "mp": null,
+            "type": "buddy_special_attack",
+            "target": "all_enemies"
+          },
+          "2": {
+            "x": 534,
+            "y": 2175,
+            "pos": "TR",
+            "moveId": 182,
+            "moveName": "守住",
+            "gaugeBars": 2,
+            "mp": 1,
+            "type": "status",
+            "target": "self"
+          },
+          "3": {
+            "x": 158,
+            "y": 2394,
+            "pos": "BL",
+            "moveId": 403,
+            "moveName": "空氣斬 / 空氣斬・天刃",
+            "gaugeBars": 2,
+            "mp": null,
+            "type": "special_attack",
+            "target": "single_enemy"
+          },
+          "4": {
+            "x": 534,
+            "y": 2394,
+            "pos": "BR",
+            "moveId": 10213,
+            "moveName": "就讓你見識見識吧！",
+            "gaugeBars": 0,
+            "mp": 1,
+            "type": "trainer_move",
+            "target": "self"
+          },
+          "sync": {
+            "x": 346,
+            "y": 2266,
+            "moveId": 64700,
+            "moveName": "雲散天開的神招之暴風"
+          }
+        }
+      }
+    },
+    "syncMove": {
+      "0": {
+        "x": 854,
+        "y": 2266,
+        "screenPosition": "right",
+        "name": "青木（25夏季） & 缠红鹤"
+      },
+      "1": {
+        "x": 600,
+        "y": 2266,
+        "screenPosition": "center",
+        "name": "阿尔阿响 & 洛奇亚"
+      },
+      "2": {
+        "x": 346,
+        "y": 2266,
+        "screenPosition": "left",
+        "name": "阿尔青绿 & 大比鸟"
+      }
+    },
+    "maxMove": {
+      "ownerActorSlot": 1,
+      "ownerScreenSlot": 1,
+      "ownerName": "阿尔丹帝 & 喷火龙",
+      "requiresTwoTaps": true,
+      "toggleBtn": {
+        "x": 600,
+        "y": 2436,
+        "label": "拍组极巨化",
+        "bbox": [
+          508,
+          2365,
+          184,
+          133
+        ]
+      },
+      "subPanelWaitMs": 350,
+      "subMoves": {
+        "1": {
+          "x": 412,
+          "y": 2175,
+          "pos": "TL",
+          "moveId": 7047,
+          "moveName": "超极巨地狱灭焰",
+          "sourceMove": "炼狱",
+          "note": "Verified on m_238.5s.png (recommended tap target)"
+        },
+        "2": {
+          "x": 788,
+          "y": 2175,
+          "pos": "TR",
+          "moveId": 7039,
+          "moveName": "极巨防壁",
+          "sourceMove": "守住",
+          "target": "ally_single"
+        },
+        "3": {
+          "x": 412,
+          "y": 2394,
+          "pos": "BL",
+          "moveId": 7047,
+          "moveName": "超极巨地狱灭焰",
+          "sourceMove": "大字爆炎・神火"
+        },
+        "4": {
+          "x": 788,
+          "y": 2394,
+          "pos": "BR",
+          "moveName": null,
+          "note": "Empty slot"
+        }
+      },
+      "backBtn": {
+        "x": 600,
+        "y": 2436,
+        "label": "返回"
+      }
+    },
+    "enemyTarget": {
+      "L": {
+        "x": 376,
+        "y": 755,
+        "label": "左敌 (肋骨海龟)",
+        "bodyBBox": [
+          325,
+          715,
+          103,
+          97
+        ]
+      },
+      "C": {
+        "x": 618,
+        "y": 718,
+        "label": "中敌 (始祖大鸟)",
+        "bodyBBox": [
+          530,
+          660,
+          170,
+          115
+        ]
+      },
+      "R": {
+        "x": 856,
+        "y": 752,
+        "label": "右敌 (庞岩怪)",
+        "bodyBBox": [
+          790,
+          700,
+          130,
+          115
+        ]
+      },
+      "enemy_L": {
+        "x": 376,
+        "y": 755
+      },
+      "enemy_C": {
+        "x": 618,
+        "y": 718
+      },
+      "enemy_R": {
+        "x": 856,
+        "y": 752
+      }
+    },
+    "allyHealTarget": {
+      "opensModal": true,
+      "modalTitle": "要用在哪對拍組上？",
+      "modalWaitMs": 320,
+      "byScreenSlot": {
+        "0": {
+          "x": 319,
+          "y": 2304,
+          "label": "左翼 (阿尔青绿 & 大比鸟)",
+          "cardBBox": [
+            196,
+            2162,
+            246,
+            284
+          ]
+        },
+        "1": {
+          "x": 602,
+          "y": 2304,
+          "label": "中锋 (阿尔阿响 & 洛奇亚)",
+          "cardBBox": [
+            480,
+            2162,
+            244,
+            284
+          ]
+        },
+        "2": {
+          "x": 885,
+          "y": 2304,
+          "label": "右翼 (青木（25夏季） & 缠红鹤)",
+          "cardBBox": [
+            762,
+            2162,
+            246,
+            284
+          ]
+        }
+      },
+      "byActorSlot": {
+        "0": {
+          "x": 885,
+          "y": 2304,
+          "label": "右翼 (青木（25夏季） & 缠红鹤)",
+          "screenPosition": "right"
+        },
+        "1": {
+          "x": 602,
+          "y": 2304,
+          "label": "中锋 (阿尔阿响 & 洛奇亚)",
+          "screenPosition": "center"
+        },
+        "2": {
+          "x": 319,
+          "y": 2304,
+          "label": "左翼 (阿尔青绿 & 大比鸟)",
+          "screenPosition": "left"
+        }
+      },
+      "ally_0": {
+        "x": 885,
+        "y": 2304,
+        "note": "青木（25夏季） & 缠红鹤"
+      },
+      "ally_1": {
+        "x": 602,
+        "y": 2304,
+        "note": "阿尔阿响 & 洛奇亚"
+      },
+      "ally_2": {
+        "x": 319,
+        "y": 2304,
+        "note": "阿尔青绿 & 大比鸟"
+      },
+      "cancelBtn": {
+        "x": 81,
+        "y": 2576,
+        "label": "返回"
+      }
+    },
+    "topBar": {
+      "pauseBtn": {
+        "x": 73,
+        "y": 208,
+        "bbox": [
+          25,
+          158,
+          96,
+          81
+        ],
+        "rgbLive": [
+          122,
+          167,
+          180
+        ],
+        "rgbPaused": [
+          26,
+          61,
+          85
+        ]
+      },
+      "speedBtn": {
+        "x": 882,
+        "y": 184,
+        "bbox": [
+          780,
+          120,
+          184,
+          97
+        ],
+        "rgb3x": [
+          123,
+          176,
+          174
+        ]
+      },
+      "autoBtn": {
+        "x": 1096,
+        "y": 190,
+        "bbox": [
+          1016,
+          156,
+          159,
+          67
+        ],
+        "rgbOff": [
+          144,
+          198,
+          201
+        ]
+      }
+    },
+    "timing3xMs": {
+      "comment": "Measured directly from Screenrecorder-2026-12-20-23-00-34-35.mp4 (3x speed, pause spans excluded: 49.9-59.8s, 93.5-94.0s, 104.3-104.8s, 130.1-132.0s, 150.8-155.8s).",
+      "pauseSpansExcludedSec": [
+        [
+          49.9,
+          59.8
+        ],
+        [
+          93.5,
+          94.0
+        ],
+        [
+          104.3,
+          104.8
+        ],
+        [
+          130.1,
+          132.0
+        ],
+        [
+          150.8,
+          155.8
+        ]
+      ],
+      "openingPassiveSettlingMs": 3200,
+      "allySwitchDelayMs": 220,
+      "enemyTargetTapDelayMs": 200,
+      "potionModalOpenDelayMs": 320,
+      "maxSubPanelOpenDelayMs": 350,
+      "playerNormalMoveTapGapMs": 550,
+      "normalMoveExecAnimMs": 1350,
+      "statusOrTrainerMoveAnimMs": 1150,
+      "enemyNormalMoveAnimMs": 1450,
+      "roundQueueToNextRoundMs": 4200,
+      "syncCutscenePlayerMs": 3250,
+      "syncCutsceneRangeMs": [3000,3500],
+      "syncCutsceneEnemyMs": 3250,
+      "maxMoveCutsceneMs": 5000,
+      "exSunDeployExtraMs": 800,
+      "flinchOrPassiveBannerExtraMs": 450,
+      "observedSyncTimestampsSec": {
+        "silverS1": [
+          35.25,
+          38.25
+        ],
+        "leafS2_withBriefPause": [
+          93.0,
+          97.5
+        ],
+        "leonS3": [
+          135.0,
+          138.25
+        ],
+        "enemySync1": [
+          196.0,
+          199.25
+        ],
+        "enemySync2AndMax": [
+          236.0,
+          241.0
+        ]
+      },
+      "recommendedScriptDefaults": {
+        "waitBeforeSyncMs": 450,
+        "waitAfterSyncMs": 3800,
+        "waitAfterMaxMs": 5200,
+        "waitAfterSlot1NormalMs": 450,
+        "waitAfterSlot2NormalMs": 450,
+        "waitAfterSlot3RoundEndMs": 4000,
+        "waitAfterEnemySyncRoundMs": 4200
+      }
+    }
+  },
+  "steps": [
+    {
+      "step": 1,
+      "round": 1,
+      "slotInRound": 1,
+      "label": "雕「暴風・聖嵐」",
+      "actorSlot": 2,
+      "moveName": "暴風・聖嵐",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 6500,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 1,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「暴風・聖嵐」"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "round": 1,
+      "slotInRound": 2,
+      "label": "木「味道很夠對吧」",
+      "actorSlot": 0,
+      "moveName": "味道很夠對吧",
+      "moveType": "normal",
+      "moveSlot": 4,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 1,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到木(right)"
+        },
+        {
+          "action": "tap",
+          "x": 1042,
+          "y": 2394,
+          "x2": 1042,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点木「味道很夠對吧」"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "round": 1,
+      "slotInRound": 3,
+      "label": "洛「展現靈魂的光輝！」",
+      "actorSlot": 1,
+      "moveName": "展現靈魂的光輝！",
+      "moveType": "normal",
+      "moveSlot": 4,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 1,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛(center)"
+        },
+        {
+          "action": "tap",
+          "x": 788,
+          "y": 2394,
+          "x2": 788,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「展現靈魂的光輝！」"
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "round": 2,
+      "slotInRound": 1,
+      "label": "[S1] 木拍组招式",
+      "actorSlot": 0,
+      "moveName": "滋味獨特強烈之飛行光線",
+      "moveType": "sync",
+      "moveSlot": 0,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 3800,
+      "gaugeCost": 0,
+      "waitCondition": "sync_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到木(right)"
+        },
+        {
+          "action": "tap",
+          "x": 854,
+          "y": 2266,
+          "x2": 854,
+          "y2": 2266,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点[S1] 木拍组招式"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "round": 2,
+      "slotInRound": 2,
+      "label": "洛「電磁波」",
+      "actorSlot": 1,
+      "moveName": "電磁波",
+      "moveType": "normal",
+      "moveSlot": 2,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛(center)"
+        },
+        {
+          "action": "tap",
+          "x": 788,
+          "y": 2175,
+          "x2": 788,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「電磁波」"
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "round": 2,
+      "slotInRound": 3,
+      "label": "雕「暴風・聖嵐」",
+      "actorSlot": 2,
+      "moveName": "暴風・聖嵐",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「暴風・聖嵐」"
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "round": 3,
+      "slotInRound": 1,
+      "label": "洛「氣旋攻擊・聖海」",
+      "actorSlot": 1,
+      "moveName": "氣旋攻擊・聖海",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「氣旋攻擊・聖海」"
+        }
+      ]
+    },
+    {
+      "step": 8,
+      "round": 3,
+      "slotInRound": 2,
+      "label": "木「夏日晴空羽毛舞」",
+      "actorSlot": 0,
+      "moveName": "夏日晴空羽毛舞",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到木(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2394,
+          "x2": 666,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点木「夏日晴空羽毛舞」"
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "round": 3,
+      "slotInRound": 3,
+      "label": "雕「暴風・聖嵐」",
+      "actorSlot": 2,
+      "moveName": "暴風・聖嵐",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「暴風・聖嵐」"
+        }
+      ]
+    },
+    {
+      "step": 10,
+      "round": 4,
+      "slotInRound": 1,
+      "label": "木「夏日晴空羽毛舞」",
+      "actorSlot": 0,
+      "moveName": "夏日晴空羽毛舞",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到木(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2394,
+          "x2": 666,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点木「夏日晴空羽毛舞」"
+        }
+      ]
+    },
+    {
+      "step": 11,
+      "round": 4,
+      "slotInRound": 2,
+      "label": "洛「氣旋攻擊」",
+      "actorSlot": 1,
+      "moveName": "氣旋攻擊",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「氣旋攻擊」"
+        }
+      ]
+    },
+    {
+      "step": 12,
+      "round": 4,
+      "slotInRound": 3,
+      "label": "雕「暴風・聖嵐」",
+      "actorSlot": 2,
+      "moveName": "暴風・聖嵐",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「暴風・聖嵐」"
+        }
+      ]
+    },
+    {
+      "step": 13,
+      "round": 5,
+      "slotInRound": 1,
+      "label": "洛「氣旋攻擊」",
+      "actorSlot": 1,
+      "moveName": "氣旋攻擊",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「氣旋攻擊」"
+        }
+      ]
+    },
+    {
+      "step": 14,
+      "round": 5,
+      "slotInRound": 2,
+      "label": "[S2] 雕拍组招式",
+      "actorSlot": 2,
+      "moveName": "雲散天開的神招之暴風",
+      "moveType": "sync",
+      "moveSlot": 0,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 3800,
+      "gaugeCost": 0,
+      "waitCondition": "sync_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕(left)"
+        },
+        {
+          "action": "tap",
+          "x": 346,
+          "y": 2266,
+          "x2": 346,
+          "y2": 2266,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点[S2] 雕拍组招式"
+        }
+      ]
+    },
+    {
+      "step": 15,
+      "round": 5,
+      "slotInRound": 3,
+      "label": "木「傷藥」→青木缠红鹤",
+      "actorSlot": 0,
+      "moveName": "傷藥",
+      "moveType": "potion",
+      "moveSlot": 2,
+      "target": "ally_0",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到木(right)"
+        },
+        {
+          "action": "tap",
+          "x": 1042,
+          "y": 2175,
+          "x2": 1042,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 320,
+          "comment": "点伤药，等待选人弹窗"
+        },
+        {
+          "action": "tap",
+          "x": 885,
+          "y": 2304,
+          "x2": 885,
+          "y2": 2304,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "选择治疗对象：青木缠红鹤(right)"
+        }
+      ]
+    },
+    {
+      "step": 16,
+      "round": 6,
+      "slotInRound": 1,
+      "label": "雕「就讓你見識見識吧！」",
+      "actorSlot": 2,
+      "moveName": "就讓你見識見識吧！",
+      "moveType": "normal",
+      "moveSlot": 4,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕(left)"
+        },
+        {
+          "action": "tap",
+          "x": 534,
+          "y": 2394,
+          "x2": 534,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「就讓你見識見識吧！」"
+        }
+      ]
+    },
+    {
+      "step": 17,
+      "round": 6,
+      "slotInRound": 2,
+      "label": "洛「氣旋攻擊」",
+      "actorSlot": 1,
+      "moveName": "氣旋攻擊",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「氣旋攻擊」"
+        }
+      ]
+    },
+    {
+      "step": 18,
+      "round": 6,
+      "slotInRound": 3,
+      "label": "木「空氣斬」",
+      "actorSlot": 0,
+      "moveName": "空氣斬",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到木(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点木「空氣斬」"
+        }
+      ]
+    },
+    {
+      "step": 19,
+      "round": 7,
+      "slotInRound": 1,
+      "label": "雕「暴風・聖嵐」",
+      "actorSlot": 2,
+      "moveName": "暴風・聖嵐",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「暴風・聖嵐」"
+        }
+      ]
+    },
+    {
+      "step": 20,
+      "round": 7,
+      "slotInRound": 2,
+      "label": "洛「氣旋攻擊」",
+      "actorSlot": 1,
+      "moveName": "氣旋攻擊",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「氣旋攻擊」"
+        }
+      ]
+    },
+    {
+      "step": 21,
+      "round": 7,
+      "slotInRound": 3,
+      "label": "木「空氣斬」",
+      "actorSlot": 0,
+      "moveName": "空氣斬",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到木(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点木「空氣斬」"
+        }
+      ]
+    },
+    {
+      "step": 22,
+      "round": 8,
+      "slotInRound": 1,
+      "label": "雕「暴風・聖嵐」",
+      "actorSlot": 2,
+      "moveName": "暴風・聖嵐",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「暴風・聖嵐」"
+        }
+      ]
+    },
+    {
+      "step": 23,
+      "round": 8,
+      "slotInRound": 2,
+      "label": "[S3] 洛拍组招式",
+      "actorSlot": 1,
+      "moveName": "銀河落九天的神招之氣旋攻擊",
+      "moveType": "sync",
+      "moveSlot": 0,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 3800,
+      "gaugeCost": 0,
+      "waitCondition": "sync_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛(center)"
+        },
+        {
+          "action": "tap",
+          "x": 600,
+          "y": 2266,
+          "x2": 600,
+          "y2": 2266,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点[S3] 洛拍组招式"
+        }
+      ]
+    },
+    {
+      "step": 24,
+      "round": 8,
+      "slotInRound": 3,
+      "label": "木「傷藥」→青木缠红鹤",
+      "actorSlot": 0,
+      "moveName": "傷藥",
+      "moveType": "potion",
+      "moveSlot": 2,
+      "target": "ally_0",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到木(right)"
+        },
+        {
+          "action": "tap",
+          "x": 1042,
+          "y": 2175,
+          "x2": 1042,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 320,
+          "comment": "点伤药，等待选人弹窗"
+        },
+        {
+          "action": "tap",
+          "x": 885,
+          "y": 2304,
+          "x2": 885,
+          "y2": 2304,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "选择治疗对象：青木缠红鹤(right)"
+        }
+      ]
+    },
+    {
+      "step": 25,
+      "round": 9,
+      "slotInRound": 1,
+      "label": "洛「氣旋攻擊・聖海」",
+      "actorSlot": 1,
+      "moveName": "氣旋攻擊・聖海",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「氣旋攻擊・聖海」"
+        }
+      ]
+    },
+    {
+      "step": 26,
+      "round": 9,
+      "slotInRound": 2,
+      "label": "雕「暴風・聖嵐」",
+      "actorSlot": 2,
+      "moveName": "暴風・聖嵐",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「暴風・聖嵐」"
+        }
+      ]
+    },
+    {
+      "step": 27,
+      "round": 9,
+      "slotInRound": 3,
+      "label": "木「空氣斬」",
+      "actorSlot": 0,
+      "moveName": "空氣斬",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到木(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点木「空氣斬」"
+        }
+      ]
+    },
+    {
+      "step": 28,
+      "round": 10,
+      "slotInRound": 1,
+      "label": "洛「氣旋攻擊」",
+      "actorSlot": 1,
+      "moveName": "氣旋攻擊",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「氣旋攻擊」"
+        }
+      ]
+    },
+    {
+      "step": 29,
+      "round": 10,
+      "slotInRound": 2,
+      "label": "雕「暴風・聖嵐」",
+      "actorSlot": 2,
+      "moveName": "暴風・聖嵐",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「暴風・聖嵐」"
+        }
+      ]
+    },
+    {
+      "step": 30,
+      "round": 10,
+      "slotInRound": 3,
+      "label": "木「空氣斬」",
+      "actorSlot": 0,
+      "moveName": "空氣斬",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到木(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点木「空氣斬」"
+        }
+      ]
+    },
+    {
+      "step": 31,
+      "round": 11,
+      "slotInRound": 1,
+      "label": "雕「暴風・聖嵐」",
+      "actorSlot": 2,
+      "moveName": "暴風・聖嵐",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「暴風・聖嵐」"
+        }
+      ]
+    },
+    {
+      "step": 32,
+      "round": 11,
+      "slotInRound": 2,
+      "label": "洛「氣旋攻擊」",
+      "actorSlot": 1,
+      "moveName": "氣旋攻擊",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「氣旋攻擊」"
+        }
+      ]
+    },
+    {
+      "step": 33,
+      "round": 11,
+      "slotInRound": 3,
+      "label": "[S4] 雕拍组招式",
+      "actorSlot": 2,
+      "moveName": "雲散天開的神招之暴風",
+      "moveType": "sync",
+      "moveSlot": 0,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 3800,
+      "gaugeCost": 0,
+      "waitCondition": "sync_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕(left)"
+        },
+        {
+          "action": "tap",
+          "x": 346,
+          "y": 2266,
+          "x2": 346,
+          "y2": 2266,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点[S4] 雕拍组招式"
+        }
+      ]
+    },
+    {
+      "step": 34,
+      "round": 12,
+      "slotInRound": 1,
+      "label": "木「空氣斬」",
+      "actorSlot": 0,
+      "moveName": "空氣斬",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": true,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到木(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点木「空氣斬」"
+        }
+      ]
+    },
+    {
+      "step": 35,
+      "round": 12,
+      "slotInRound": 2,
+      "label": "洛「氣旋攻擊」",
+      "actorSlot": 1,
+      "moveName": "氣旋攻擊",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「氣旋攻擊」"
+        }
+      ]
+    },
+    {
+      "step": 36,
+      "round": 12,
+      "slotInRound": 3,
+      "label": "雕「暴風・聖嵐」",
+      "actorSlot": 2,
+      "moveName": "暴風・聖嵐",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「暴風・聖嵐」"
+        }
+      ]
+    },
+    {
+      "step": 37,
+      "round": 13,
+      "slotInRound": 1,
+      "label": "木「空氣斬」",
+      "actorSlot": 0,
+      "moveName": "空氣斬",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": true,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到木(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点木「空氣斬」"
+        }
+      ]
+    },
+    {
+      "step": 38,
+      "round": 13,
+      "slotInRound": 2,
+      "label": "洛「氣旋攻擊」",
+      "actorSlot": 1,
+      "moveName": "氣旋攻擊",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「氣旋攻擊」"
+        }
+      ]
+    },
+    {
+      "step": 39,
+      "round": 13,
+      "slotInRound": 3,
+      "label": "雕「空氣斬・天刃」",
+      "actorSlot": 2,
+      "moveName": "空氣斬・天刃",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2394,
+          "x2": 158,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「空氣斬・天刃」"
+        }
+      ]
+    },
+    {
+      "step": 40,
+      "round": 14,
+      "slotInRound": 1,
+      "label": "木「空氣斬」",
+      "actorSlot": 0,
+      "moveName": "空氣斬",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": true,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到木(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点木「空氣斬」"
+        }
+      ]
+    },
+    {
+      "step": 41,
+      "round": 14,
+      "slotInRound": 2,
+      "label": "洛「氣旋攻擊」",
+      "actorSlot": 1,
+      "moveName": "氣旋攻擊",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到洛(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点洛「氣旋攻擊」"
+        }
+      ]
+    },
+    {
+      "step": 42,
+      "round": 14,
+      "slotInRound": 3,
+      "label": "雕「暴風・聖嵐」",
+      "actorSlot": 2,
+      "moveName": "暴風・聖嵐",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到雕(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点雕「暴風・聖嵐」"
+        }
+      ]
+    }
+  ]
+}

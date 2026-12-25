@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-25T21:26:47+08:00",
+  "updatedAt": "2026-12-25T22:34:13+08:00",
   "scripts": [
     {
       "id": "dc_grass_3v3_guoweicha",
@@ -150,28 +150,40 @@
       "updatedAt": "2026-12-25T20:37:37+08:00"
     },
     {
-      "id": "fly_f23_f30_spec",
-      "name": "飞行塔 F23/25/26/28/29/30 三神特攻通杀（雕+洛+龙）",
-      "stage": "帕希欧高塔 · 飞行属性 F23 / F25 / F26 / F28 / F29 / F30",
-      "file": "fly_f23_f30_spec.json",
-      "steps": 24,
-      "taps": 48,
+      "id": "fly_f23_f29_spec",
+      "name": "飞行塔 F23/25/26/28/29 特攻通杀（比雕+洛+青木）",
+      "stage": "帕希欧高塔 · 飞行属性 F23 / F25 / F26 / F28 / F29",
+      "file": "fly_f23_f29_spec.json",
+      "steps": 42,
+      "taps": 86,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "bdeb0b5c1fcc7cb105897e8a056c23ecb9679712f3a1b70bb1fc01bffb306fd6",
-      "updatedAt": "2026-12-25T21:14:42+08:00"
+      "sha256": "fc1d4cdce7e01f8c231551bc1efcc96f50b8f735813f10b2b78bc51b42702edf",
+      "updatedAt": "2026-12-25T22:34:13+08:00"
     },
     {
       "id": "fly_f24_f27_phys",
-      "name": "飞行塔 F24/27 特殊无效 快龙物理通杀（龙+洛+雕）",
+      "name": "飞行塔 F24/27 特殊无效 物理通杀（快龙+洛+青木）",
       "stage": "帕希欧高塔 · 飞行属性 F24 / F27（特殊无效）",
       "file": "fly_f24_f27_phys.json",
-      "steps": 26,
-      "taps": 49,
+      "steps": 60,
+      "taps": 122,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "ed6ac4c79e9a978f1fed9d4d785f512f0d4a59c9fe2227ce9fd177233a52f18e",
-      "updatedAt": "2026-12-25T21:26:47+08:00"
+      "sha256": "bee835172240d5bb93dc5e2e076399b38accfe2e5f7156c21bfd0943057a030e",
+      "updatedAt": "2026-12-25T22:34:13+08:00"
+    },
+    {
+      "id": "fly_f30_boss",
+      "name": "飞行塔 F30 水君Boss 稳轴（快龙+洛+青木）",
+      "stage": "帕希欧高塔 · 飞行属性 F30（水君 Boss）",
+      "file": "fly_f30_boss.json",
+      "steps": 45,
+      "taps": 92,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "d8166c954ae682aa7278d7a7e26e90e1367e9729fe6f0c942dbc049c35a0175d",
+      "updatedAt": "2026-12-25T22:34:13+08:00"
     },
     {
       "id": "water_tower_f33_amm",
