@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-25T22:41:31+08:00",
+  "updatedAt": "2026-12-25T22:42:14+08:00",
   "scripts": [
     {
       "id": "dc_grass_3v3_guoweicha",
@@ -14,8 +14,8 @@
       "taps": 31,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "d0a19edf1fac1c0f24c42d567ba5b03cb70a1724431fe701cd4cbbb753c009dc",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "31f44f95490be3bfd647092df4cb879e8c1e9034a22b752257e042bee8440c6c",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "dc_grass_3v3_guoweicha_gloria",
@@ -26,8 +26,8 @@
       "taps": 31,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "a3bd15d0d1450e7617275fb893fb2069f7f32fc9af01e5e36dbccebc3558570b",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "1d69b99ac87d1f2f4dd01221630045a8135aeb3c18562da40fbba1e9f328c40e",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "dc_grass_3v3_haru_ball_adaman",
@@ -38,8 +38,8 @@
       "taps": 38,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "04d36ab5bffaf6cc8de4004da9f184c9b70d7f146f3e886dd228b18b51e51d10",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "ca97a4452fb45ffd82cc9ced546aad858be11f705104b9ea6995b9b616d93b8d",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "dc_grass_3v3_haru_ball_adaman_safe",
@@ -50,8 +50,8 @@
       "taps": 38,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "a19ac358eb674d6e774367494728766704e574072cb515e1cdf22e92fe6921bd",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "73cc38925dd0edb5cd10f1be67e7e998771d32b30e50e85d0f3d2859e4d2f914",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "dc_steel_3v1_elio_poppy_gloria",
@@ -62,8 +62,8 @@
       "taps": 41,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "c2ba04f97ee99f850ea341460260be5b29f0cf526a9c34578bbbd295dac21147",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "96639e8d32cdf69b517fc09209b0078b5b348dfb700dc31bc8ac44228637e6cd",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "electric_tower_f33_b96i",
@@ -74,8 +74,8 @@
       "taps": 70,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "fe88e020554820a10f59149041c95c921665089bbe7a8db790516909797c191b",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "1ef0958e9a103a276342478aae425cdabfe5cab0fd1752aad81db4e82e42dfb5",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "electric_tower_f35_b96i",
@@ -86,8 +86,8 @@
       "taps": 70,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "3d8b39576c86aa6e0eace63e344e31438e02958012f4f343788c00e66c9cbc23",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "9c438eef71a277ecc7399dd3036a5c3213f4b51439871a7f543caf62b2acca32",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "electric_tower_f37_b96i",
@@ -98,8 +98,8 @@
       "taps": 70,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "a1541bb80149f1fd0d416d31b6cb98edb44f936b2796fbf4ea04a8cc968b7b4c",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "678f2e46e9cfe14e9d640f2924aebbdf92ebb89293012a03263cb0e0fe1d04a3",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "electric_tower_f39_b96i",
@@ -110,8 +110,8 @@
       "taps": 70,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "b4c9c04089d197792cff5d873ba3fa7a5eff512bcaaf8677d8ed4a4a1a35ae91",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "addaeeaf278bdcd45b2866611ae2b2794df88323429bb98328e3da8627df9b08",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "electric_tower_f40_b96i",
@@ -122,8 +122,8 @@
       "taps": 90,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "4d391ed61f87a313180d2f4f696db7162807d5e255350a030fd59d014093732d",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "d7eb1bfc0df3c7ab14c79e47ba304d84ab579dfc50b2d32ff0bb3de368e62923",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "fire_tower_f39_double_mga",
@@ -134,8 +134,8 @@
       "taps": 141,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "c59d561b2b05d0f29bc2ad36e660ef9c71d8d393ccf58db15660909687b6f90e",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "90cb90076b44e6c4b1c4903a719f0bcce5c0819ed9826c0782a2ac501d4ea33f",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "fire_tower_f40_sll_all_alive",
@@ -146,8 +146,8 @@
       "taps": 81,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "dcf89dfcac902096f92b2afb02247942887fca64895f8af04757be72863b6a4c",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "ac41befd8df13a3f5f5f4cabb782ab041980cf949e76b61183a3bfb827acf5a1",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "fly_f23_f29_spec",
@@ -158,8 +158,8 @@
       "taps": 86,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "970bbd8f3a33c9dc5c6097b939736c55db7fd85613752380b89ec57c9d7c72a4",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "3ec2260c8ea00e97de8d01b29967880959cb5f82aa1bbc509e8b6e4b097ecdaa",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "fly_f24_f27_phys",
@@ -170,8 +170,8 @@
       "taps": 122,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "00a19d6369a1814fd06b1634655afc4e59734c9c348790824bd2b93214216407",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "e34f3bc9052bac0606425965619ad5a5e608a84dd683f9de1c9d46fc5808d94b",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "fly_f30_boss",
@@ -182,8 +182,8 @@
       "taps": 92,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "3f8fcb1ce4592f3cead5e187ad64a9b460f9e82dc8ade5eea63d7ff513564dc1",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "c401d784706b4e8595ca7f73d4c974b81b9f791ef481ec085bb7affacf4877ee",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "water_tower_f33_amm",
@@ -194,8 +194,8 @@
       "taps": 64,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "f5f08e2bc08ffa380036728e970f2ee640d4f49bb994e65c98cf49a83f11d80e",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "75cc3e1e866a82c14086b3d0a2405afba330157829f7f79ed8da37e153acdff4",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "water_tower_f35_amm",
@@ -206,8 +206,8 @@
       "taps": 72,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "9ea9c81aaf5f73fa35c693c1a92b19f0993a509786c1c17bee59678cdb26cd8a",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "5da27b88635b5a6a018ae0f62f8ba194bc0d9a09e4e6dd5ca271af8f38259200",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "water_tower_f37_amm",
@@ -218,8 +218,8 @@
       "taps": 72,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "3a6e31806ffd8eccd9fb2825b60e3880ffe8ba08770725a4ee5d1176c8b89497",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "414245adcdbc89bf606dd9ae25e9bf45ac3a3abb50caf02921b0e7f6e688ebc3",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     },
     {
       "id": "water_tower_f39_amm",
@@ -230,8 +230,8 @@
       "taps": 76,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "1630e1eff244372c501dc0f0f9f716a60c75851923f6658c6b3871b41a6813ac",
-      "updatedAt": "2026-12-25T22:41:31+08:00"
+      "sha256": "9820864b13d3a3a8711fbcbf8fe318925c0de8ae4277abd8d5a5ec847e653b3d",
+      "updatedAt": "2026-12-25T22:42:14+08:00"
     }
   ]
 }
