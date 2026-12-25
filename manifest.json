@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-25T20:37:38+08:00",
+  "updatedAt": "2026-12-25T20:48:58+08:00",
   "scripts": [
     {
       "id": "dc_grass_3v3_guoweicha",
@@ -154,12 +154,12 @@
       "name": "飞行塔 F23/25/26/28/29/30 三神特攻通杀（雕+洛+龙）",
       "stage": "帕希欧高塔 · 飞行属性 F23 / F25 / F26 / F28 / F29 / F30",
       "file": "fly_f23_f30_spec.json",
-      "steps": 23,
-      "taps": 46,
+      "steps": 24,
+      "taps": 48,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "d8191d1d78f653b81648fe8549e485e009c538e718eea0572ba4f6ff4a8aa1af",
-      "updatedAt": "2026-12-25T20:37:37+08:00"
+      "sha256": "30a90c78bfef0630c0620f8a4ebc879b62455c8dc50657886a819bd0b18511b2",
+      "updatedAt": "2026-12-25T20:48:58+08:00"
     },
     {
       "id": "fly_f24_f27_phys",
