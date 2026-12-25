@@ -1,10 +1,10 @@
 {
-    "versionCode":  88,
-    "versionName":  "2.3.9",
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/sonic700/clicker-scripts@main/app/PMEXAxisClicker-latest.apk",
-    "fallbackApkUrl":  "https://raw.githubusercontent.com/sonic700/clicker-scripts/main/app/PMEXAxisClicker-latest.apk",
-    "sha256":  "47483E7A2814261E2CDE2EFF7CA77751772CD5652C8831624514DDC0BC9C62DE",
-    "sizeBytes":  433923,
-    "releasedAt":  "2026-12-26T00:51:00+08:00",
-    "changelog":  "1) 修复飞塔特攻通杀(fly_f23_f29_spec)与飞30(fly_f30_boss)第9步(R3.3)在比雕未Mega前误写0气「空氣斬・天刃」导致的缺气漏招与BC卡1问题（已改为合法2气「空氣斬」，并在飞30后置Mega天刃+提前R14.3开S5，全F23-F30 0装备/3星装备9/9角点+200次MC 100% 0违规）；2) 强化Signal V3入队校验：当NEXT已有我方队列时必须伴随白圈/按键变暗/扣气才确认，杜绝行移误判跳过；3) 清理NEXT队列冗余彩虹分支，消除绿紫背景误报。"
+  "versionCode": 89,
+  "versionName": "2.3.10",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/sonic700/clicker-scripts@main/app/PMEXAxisClicker-latest.apk",
+  "fallbackApkUrl": "https://raw.githubusercontent.com/sonic700/clicker-scripts/main/app/PMEXAxisClicker-latest.apk",
+  "sha256": "2DA3DA75A44A0D1DF49811E98DB0DA51E3E90050269DB0BD287C9509DAADD661",
+  "sizeBytes": 433923,
+  "releasedAt": "2026-12-26T02:06:00+08:00",
+  "changelog": "1) 修复 Signal V3 对 2G/3G/4G 耗气招式仅凭 VFX 闪烁变暗误确认入队导致漏招卡 BC=1 的问题（F30 R10.2 白翼之燕返等高耗气招式现在必须有真实扣气或白圈>=0.18 才确认入队）；2) F30 水君脚本(fly_f30_boss) 为 R11.3/R12.3 青木补充 skipIfDead 保险，确保残局绝不因切人暂停。"
 }
