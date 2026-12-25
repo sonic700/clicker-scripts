@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-25T21:10:16+08:00",
+  "updatedAt": "2026-12-25T21:14:42+08:00",
   "scripts": [
     {
       "id": "dc_grass_3v3_guoweicha",
@@ -158,20 +158,20 @@
       "taps": 48,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "30a90c78bfef0630c0620f8a4ebc879b62455c8dc50657886a819bd0b18511b2",
-      "updatedAt": "2026-12-25T20:48:58+08:00"
+      "sha256": "bdeb0b5c1fcc7cb105897e8a056c23ecb9679712f3a1b70bb1fc01bffb306fd6",
+      "updatedAt": "2026-12-25T21:14:42+08:00"
     },
     {
       "id": "fly_f24_f27_phys",
       "name": "飞行塔 F24/27 特殊无效 快龙物理通杀（龙+洛+雕）",
       "stage": "帕希欧高塔 · 飞行属性 F24 / F27（特殊无效）",
       "file": "fly_f24_f27_phys.json",
-      "steps": 23,
-      "taps": 44,
+      "steps": 26,
+      "taps": 49,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "b00fb27adc15a1925ff4e3e7c3b94ea27f73b5eb244b1c80c72ff7a03a757991",
-      "updatedAt": "2026-12-25T20:37:37+08:00"
+      "sha256": "c9e5ee164ca2a2d223e957a2d1be7a1471feafaa3b9a44d33c852c5c2c286906",
+      "updatedAt": "2026-12-25T21:14:42+08:00"
     },
     {
       "id": "water_tower_f33_amm",
