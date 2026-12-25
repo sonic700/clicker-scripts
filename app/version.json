@@ -1,9 +1,9 @@
 {
-  "versionCode": 75,
-  "versionName": "2.1.0",
+  "versionCode": 76,
+  "versionName": "2.1.1",
   "apkFile": "app/PMEXAxisClicker-latest.apk",
   "sizeBytes": 364134,
-  "sha256": "50f68af991612992cff75c7770a34f22196252997a18b84de615d9b6ec36fecf",
-  "updatedAt": "2026-12-25T19:59:32+08:00",
-  "changelog": "• 新增 App 在线自动更新（启动自动检测 + 一键下载安装）\n• 脚本库支持折叠收纳与按属性筛选\n• 脚本介绍精简为：左中右、宝数、潜能"
+  "sha256": "f890e09bbec470e73eeaf08bed56d73df39e70689a7677ef400e5a8cf70ae555",
+  "updatedAt": "2026-12-25T20:19:34+08:00",
+  "changelog": "• 脚本库支持删除任意脚本（内置/云端/自定义均可一键删除）\n• 删后不会自动复活，点「同步云端脚本」可随时找回"
 }
