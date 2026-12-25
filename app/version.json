@@ -1,10 +1,10 @@
 {
-    "versionCode":  85,
-    "versionName":  "2.3.6",
+    "versionCode":  86,
+    "versionName":  "2.3.7",
     "apkUrl":  "https://cdn.jsdelivr.net/gh/sonic700/clicker-scripts@main/app/PMEXAxisClicker-latest.apk",
     "fallbackApkUrl":  "https://raw.githubusercontent.com/sonic700/clicker-scripts/main/app/PMEXAxisClicker-latest.apk",
-    "sha256":  "F1255F02E8B2E4826A39C5C7067E6ED4B77EF99C2B31FEA75E97CACE8E2E0FCA",
+    "sha256":  "D0DBF5B5EE81907C2C89EA49A6E3E1828971342F241C217D43CD20C0DD38784A",
     "sizeBytes":  433923,
-    "releasedAt":  "2026-12-25T23:38:53+08:00",
-    "changelog":  "修复 v2.3.5 闲时跳帧导致进战斗首帧超时误判投屏卡帧、回退 1Hz 截图不动作的问题；保持两段式挂载 Surface（MuMu 12 0 冻屏）并持续 20Hz 刷帧，同时为静态画面重建补齐 650ms 宽限窗口。"
+    "releasedAt":  "2026-12-26T00:10:17+08:00",
+    "changelog":  "1) 修复拍招预排队：等拍招亮起瞬间点下，入队后约 80ms 直接切人预排下两动，不再等拍招过场动画结束；2) 恢复 BC_RECOVER 0A/0E 6.5s 防误触门禁；3) 飞塔 F23-F30 全 3 套脚本已在补齐同步招式开放/再封印 + 6 格回气物理的新引擎下重编并全过 9/9 角点 + 200 次双随机 MC 0 违规。"
 }

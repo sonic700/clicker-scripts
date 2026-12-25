@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-25T22:58:51+08:00",
+  "updatedAt": "2026-12-26T00:10:17+08:00",
   "scripts": [
     {
       "id": "dc_grass_3v3_guoweicha",
@@ -158,32 +158,32 @@
       "taps": 86,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "3ec2260c8ea00e97de8d01b29967880959cb5f82aa1bbc509e8b6e4b097ecdaa",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "sha256": "0fcbfc07b51efb866b5ba05fd80486c39d32ead12d189042c42ef66b866fee8e",
+      "updatedAt": "2026-12-26T00:10:17+08:00"
     },
     {
       "id": "fly_f24_f27_phys",
       "name": "飞行塔 F24/27 特殊无效 物理通杀（快龙+洛+青木）",
       "stage": "帕希欧高塔 · 飞行属性 F24 / F27（特殊无效）",
       "file": "fly_f24_f27_phys.json",
-      "steps": 60,
-      "taps": 122,
+      "steps": 57,
+      "taps": 116,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "e34f3bc9052bac0606425965619ad5a5e608a84dd683f9de1c9d46fc5808d94b",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "sha256": "97a7a46200f91bfa903ed0c9a652897a4b528f9f6190189b84993691b6cb6d1c",
+      "updatedAt": "2026-12-26T00:10:17+08:00"
     },
     {
       "id": "fly_f30_boss",
-      "name": "飞行塔 F30 水君Boss 稳轴（快龙+洛+青木）",
+      "name": "飞行塔 F30 水君Boss 稳轴（比雕+洛+青木）",
       "stage": "帕希欧高塔 · 飞行属性 F30（水君 Boss）",
       "file": "fly_f30_boss.json",
-      "steps": 45,
-      "taps": 92,
+      "steps": 48,
+      "taps": 98,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "c401d784706b4e8595ca7f73d4c974b81b9f791ef481ec085bb7affacf4877ee",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "sha256": "c31b304e8817d72b254d14db251561311f0252471a1a8ab059baff87e252b482",
+      "updatedAt": "2026-12-26T00:10:17+08:00"
     },
     {
       "id": "water_tower_f33_amm",
