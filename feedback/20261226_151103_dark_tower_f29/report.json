@@ -1,0 +1,23 @@
+{
+  "reportId": "20261226_151103_dark_tower_f29",
+  "folder": "feedback\/20261226_151103_dark_tower_f29",
+  "createdAt": "2026-12-26T15:11:03+08:00",
+  "appVersion": "v2.3.12 (91)",
+  "device": "Xiaomi 23127PN0CC (Android 17)",
+  "screen": "1200x2670",
+  "runMode": "SMART_VISION",
+  "offset": "(0,0)",
+  "scriptId": "dark_tower_f29",
+  "scriptName": "恶塔 F29 非异常妨害无效（恶忍+巨魔+风妖精）",
+  "scriptStage": "帕希欧高塔 · 恶属性 F29（非异常妨害无效）",
+  "scriptFileName": "dark_tower_f29.json",
+  "logFileName": "run_20261226_150800.log",
+  "userNote": "",
+  "files": [
+    "report.json",
+    "battle.log",
+    "script.json",
+    "snap_20261226_151036_s26_sync_fire.jpg",
+    "snap_20261226_150958_s18_cutscene_end.jpg"
+  ]
+}
