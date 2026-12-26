@@ -1,22 +1,23 @@
 {
-  "reportId": "20261226_220846_steel_f15_f29_phys_status",
-  "folder": "feedback\/20261226_220846_steel_f15_f29_phys_status",
-  "createdAt": "2026-12-26T22:08:46+08:00",
-  "appVersion": "v2.3.15 (94)",
+  "reportId": "20261226_233636_steel_f15_f29_phys_status",
+  "folder": "feedback\/20261226_233636_steel_f15_f29_phys_status",
+  "createdAt": "2026-12-26T23:36:36+08:00",
+  "appVersion": "v2.3.16 (95)",
   "device": "Xiaomi 23127PN0CC (Android 17)",
   "screen": "1200x2670",
   "runMode": "SMART_VISION",
   "offset": "(0,0)",
   "scriptId": "steel_f15_f29_phys_status",
-  "scriptName": "钢塔 F15–F29 物攻\/状态\/首领通用轴（10层）",
+  "scriptName": "钢塔 F15–F29 物攻\/状态\/首领通用轴（10层·v1.1）",
   "scriptStage": "帕希欧高塔 钢系 F15\/17\/18\/20\/21\/23\/24\/26\/27\/29",
   "scriptFileName": "steel_f15_f29_phys_status.json",
-  "logFileName": "run_20261226_220811.log",
+  "logFileName": "run_20261226_233427.log",
   "userNote": "",
   "files": [
     "report.json",
     "battle.log",
     "script.json",
-    "snap_20261226_220819_s1_cutscene_end.jpg"
+    "snap_20261226_233621_s19_cutscene_end.jpg",
+    "snap_20261226_233610_s17_sync_fire.jpg"
   ]
 }
