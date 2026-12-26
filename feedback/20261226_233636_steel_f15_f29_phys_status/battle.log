@@ -1,0 +1,199 @@
+=== PMEX 拍轴助手 运行日志 ===
+Time   : 2026-12-26 23:34:27.320
+Device : Xiaomi 23127PN0CC | Android 17 (API 37)
+Build  : CP2A.260605.016
+App    : v2.3.16 (versionCode=95) | trigger=startFromCurrent
+Screen : 1200x2670 @ 480dpi cutoutTop=134px
+Script : steel_f15_f29_phys_status | 钢塔 F15–F29 物攻/状态/首领通用轴（10层·v1.1） (steps=54, res=1200×2670)
+Config : mode=SMART_VISION strictOrder=true speed=1.0 offset=(0,0) jitter=false countdown=1s
+Capture: 1200x2670@480
+--- 启动前事件 ---
+23:33:30.544 [CAPTURE] VirtualDisplay.onResumed frameSeq=0
+23:33:30.556 [CAPTURE] MediaProjection active 1200x2670@480
+23:33:30.778 [CAPTURE] Deferred surface attached 1200x2670
+---------------------------------
++0000000ms [RUN_START] startIdx=0 total=54 mode=SMART_VISION strict=true speed=1.0 cd=1s single=false
++0001010ms [STEP_START] 1/54 R1.1 actor=0 move=誰叫我們是最強的呢 type=normal mSlot=4 target=none cond=move_ready cost=0.0 branch=
++0001018ms [CUTSCENE] START step=1 move=誰叫我們是最強的呢 taps=0
++0001610ms [CUTSCENE] END step=1 dur=592ms
++0001862ms [SWITCH_TAP] step=1 attempt=1/4 from=1 toActor=0 tap=(1058,2390)
++0002100ms [READY_TAP] step=1 #1 (1042,2394) G=4 nq=0A/0E V=0.63 wr=0.00
++0002399ms [CONFIRM] READY_OK step=1 taps=1 瞬发入队(V0.63→0.37)✓
++0002473ms [STEP_START] 2/54 R1.2 actor=1 move=觸及太陽的榮耀 type=normal mSlot=4 target=none cond=move_ready cost=0.0 branch=
++0002476ms [SWITCH_TAP] step=2 attempt=1/4 from=2 toActor=1 tap=(394,2390)
++0002703ms [READY_TAP] step=2 #1 (788,2394) G=2 nq=1A/0E V=0.62 wr=0.00
++0002877ms [CUTSCENE] START step=2 move=觸及太陽的榮耀 taps=1
++0002932ms [CUTSCENE] END step=2 dur=54ms
++0002989ms [CONFIRM] READY_OK step=2 taps=1 右边入队(1→2A)✓
++0003065ms [STEP_START] 3/54 R1.3 actor=2 move=鐵蹄光線 type=normal mSlot=1 target=enemy_C cond=move_ready cost=4.0 branch=
++0003069ms [SWITCH_TAP] step=3 attempt=1/4 from=1 toActor=2 tap=(141,2390)
++0003244ms [WAIT_READY] step=3 G=2 nq=2A/0E V=0.30 S=0.49 wr=0.00
++0004770ms [WAIT_READY] step=3 G=2 nq=1A/1E V=0.35 S=0.44 wr=0.00
++0006274ms [WAIT_READY] step=3 G=3 nq=1A/1E V=0.35 S=0.44 wr=0.00
++0006963ms [CUTSCENE] START step=3 move=鐵蹄光線 taps=0
++0007068ms [CUTSCENE] END step=3 dur=105ms
++0007123ms [READY_TAP] step=3 #1 (158,2175) G=4 nq=1A/1E V=0.69 wr=0.00
++0007460ms [CONFIRM] READY_OK step=3 taps=1 白圈入队✓
++0007535ms [STEP_START] 4/54 R2.1 actor=0 move=鐵頭 type=normal mSlot=1 target=enemy_C cond=move_ready cost=0.0 branch=
++0007538ms [SWITCH_TAP] step=4 attempt=1/4 from=0 toActor=0 tap=(1060,2390)
++0007708ms [WAIT_READY] step=4 G=0 nq=1A/1E V=0.29 S=0.51 wr=0.00
++0009210ms [WAIT_READY] step=4 G=1 nq=1A/1E V=0.29 S=0.50 wr=0.00
++0010758ms [WAIT_READY] step=4 G=1 nq=1A/1E V=0.30 S=0.50 wr=0.00
++0012304ms [WAIT_READY] step=4 G=2 nq=1A/0E V=0.35 S=0.44 wr=0.00
++0013476ms [READY_TAP] step=4 #1 (666,2175) G=3 nq=1A/0E V=0.83 wr=0.00
++0013757ms [CONFIRM] READY_OK step=4 taps=1 右边入队(1→3A)✓
++0013831ms [STEP_START] 5/54 R2.2 actor=1 move=流星閃衝 type=normal mSlot=1 target=enemy_C cond=move_ready cost=3.0 branch=
++0013836ms [SWITCH_TAP] step=5 attempt=1/4 from=2 toActor=1 tap=(394,2390)
++0014062ms [WAIT_READY] step=5 G=0 nq=2A/2E V=0.29 S=0.50 wr=0.00
++0015601ms [WAIT_READY] step=5 G=1 nq=2A/1E V=0.29 S=0.50 wr=0.00
++0017153ms [WAIT_READY] step=5 G=1 nq=2A/1E V=0.29 S=0.50 wr=0.00
++0018698ms [WAIT_READY] step=5 G=2 nq=0A/1E V=0.31 S=0.48 wr=0.00
++0020243ms [WAIT_READY] step=5 G=3 nq=0A/1E V=0.35 S=0.44 wr=0.00
++0021791ms [WAIT_READY] step=5 G=3 nq=0A/0E V=0.35 S=0.44 wr=0.00
++0022058ms [CUTSCENE] START step=5 move=流星閃衝 taps=0
++0022110ms [CUTSCENE] END step=5 dur=52ms
++0022164ms [READY_TAP] step=5 #1 (412,2175) G=4 nq=0A/0E V=0.72 wr=0.00
++0022439ms [CONFIRM] READY_OK step=5 taps=1 白圈入队✓
++0022516ms [STEP_START] 6/54 R2.3 actor=2 move=轉轉之鐵頭 type=normal mSlot=3 target=enemy_C cond=move_ready cost=2.0 branch=
++0022518ms [SWITCH_TAP] step=6 attempt=1/4 from=1 toActor=2 tap=(141,2390)
++0022689ms [WAIT_READY] step=6 G=0 nq=1A/1E V=0.46 S=0.43 wr=0.00
++0024193ms [WAIT_READY] step=6 G=1 nq=1A/0E V=0.42 S=0.45 wr=0.00
++0025740ms [WAIT_READY] step=6 G=1 nq=1A/0E V=0.44 S=0.44 wr=0.00
++0026924ms [READY_TAP] step=6 #1 (158,2394) G=2 nq=0A/1E V=0.61 wr=0.00
++0027260ms [CONFIRM] READY_OK step=6 taps=1 白圈入队✓
++0027333ms [STEP_START] 7/54 R3.1 actor=0 move=百鍊成鋼的神招之彗星拳 type=sync mSlot=0 target=enemy_C cond=sync_ready cost=0.0 branch=
++0027336ms [SWITCH_TAP] step=7 attempt=1/4 from=0 toActor=0 tap=(1060,2390)
++0034938ms [CUTSCENE] START step=7 move=百鍊成鋼的神招之彗星拳 taps=0
++0035063ms [CUTSCENE] END step=7 dur=125ms
++0037472ms [SPAM_TAP] step=7 #1 (854,2266) G=5 nq=0A/1E V=0.64 wr=0.25
++0037639ms [CONFIRM] SPAM_OK step=7 taps=1 拍招入队(白圈0.78)✓
++0037689ms [SNAPSHOT] snap_20261226_233504_s7_sync_fire.jpg (450x1001, 53KB, sync_fire)
++0037767ms [STEP_START] 8/54 R3.2 actor=1 move=流星閃衝 type=normal mSlot=1 target=enemy_C cond=move_ready cost=3.0 branch=
++0037771ms [SWITCH_TAP] step=8 attempt=1/4 from=2 toActor=1 tap=(394,2390)
++0038048ms [READY_TAP] step=8 #1 (412,2175) G=5 nq=2A/0E V=0.55 wr=0.00
++0038378ms [CONFIRM] READY_OK step=8 taps=1 白圈入队✓
++0038453ms [STEP_START] 9/54 R3.3 actor=2 move=轉轉之鐵頭 type=normal mSlot=3 target=enemy_C cond=move_ready cost=2.0 branch=
++0038457ms [SWITCH_TAP] step=9 attempt=1/4 from=1 toActor=2 tap=(141,2390)
++0038680ms [WAIT_READY] step=9 G=1 nq=3A/0E V=0.43 S=0.44 wr=0.00
++0039374ms [READY_TAP] step=9 #1 (158,2394) G=2 nq=3A/0E V=0.65 wr=0.00
++0039706ms [CONFIRM] READY_OK step=9 taps=1 白圈入队✓
++0039779ms [STEP_START] 10/54 R4.1 actor=0 move=子彈拳・瞬天 type=normal mSlot=3 target=enemy_C cond=move_ready cost=0.0 branch=
++0039782ms [SWITCH_TAP] step=10 attempt=1/4 from=0 toActor=0 tap=(1060,2390)
++0039952ms [WAIT_READY] step=10 G=0 nq=3A/1E V=0.46 S=0.44 wr=0.00
++0041452ms [WAIT_READY] step=10 G=0 nq=3A/1E V=0.44 S=0.44 wr=0.00
++0042201ms [CUTSCENE] START step=10 move=子彈拳・瞬天 taps=0
++0042201ms [SYNC_RESET] cleared on cutscene step=10
++0044970ms [CUTSCENE] END step=10 dur=2769ms
++0045254ms [SNAPSHOT] snap_20261226_233512_s10_cutscene_end.jpg (450x1001, 55KB, cutscene_end)
++0045235ms [WAIT_READY] step=10 G=0 nq=2A/2E V=0.42 S=0.43 wr=0.00
++0046720ms [WAIT_READY] step=10 G=0 nq=2A/1E V=0.42 S=0.43 wr=0.00
++0048266ms [WAIT_READY] step=10 G=0 nq=1A/2E V=0.30 S=0.50 wr=0.00
++0049818ms [WAIT_READY] step=10 G=1 nq=1A/1E V=0.30 S=0.50 wr=0.00
++0051324ms [WAIT_READY] step=10 G=2 nq=0A/1E V=0.30 S=0.50 wr=0.00
++0052860ms [WAIT_READY] step=10 G=3 nq=0A/1E V=0.30 S=0.50 wr=0.00
++0054391ms [WAIT_READY] step=10 G=3 nq=0A/1E V=0.30 S=0.50 wr=0.00
++0054763ms [CUTSCENE] START step=10 move=子彈拳・瞬天 taps=0
++0054817ms [CUTSCENE] END step=10 dur=54ms
++0055927ms [WAIT_READY] step=10 G=4 nq=0A/1E V=0.30 S=0.50 wr=0.03
++0057474ms [WAIT_READY] step=10 G=5 nq=2A/2E V=0.30 S=0.50 wr=0.00
++0057955ms [READY_TAP] step=10 #1 (666,2394) G=5 nq=0A/0E V=0.60 wr=0.00
++0058128ms [CONFIRM] READY_OK step=10 taps=1 瞬发入队(V0.60→0.30)✓
++0058201ms [STEP_START] 11/54 R4.2 actor=1 move=流星閃衝 type=normal mSlot=1 target=enemy_C cond=move_ready cost=3.0 branch=
++0058204ms [CUTSCENE] START step=11 move=流星閃衝 taps=0
++0058255ms [CUTSCENE] END step=11 dur=51ms
++0058256ms [SWITCH_TAP] step=11 attempt=1/4 from=2 toActor=1 tap=(394,2390)
++0058531ms [READY_TAP] step=11 #1 (412,2175) G=5 nq=2A/0E V=0.55 wr=0.00
++0058856ms [CONFIRM] READY_OK step=11 taps=1 白圈入队✓
++0058929ms [STEP_START] 12/54 R4.3 actor=2 move=鐵蹄光線 type=normal mSlot=1 target=enemy_L cond=move_ready cost=4.0 branch=
++0058932ms [SWITCH_TAP] step=12 attempt=1/4 from=1 toActor=2 tap=(141,2390)
++0059101ms [ACTION_TAP] step=12 enemyTarget=(376,755)
++0059255ms [WAIT_READY] step=12 G=2 nq=4A/0E V=0.29 S=0.50 wr=0.00
++0060791ms [WAIT_READY] step=12 G=2 nq=1A/1E V=0.35 S=0.44 wr=0.00
++0062329ms [WAIT_READY] step=12 G=3 nq=1A/1E V=0.35 S=0.44 wr=0.00
++0063272ms [CUTSCENE] START step=12 move=鐵蹄光線 taps=0
++0063378ms [CUTSCENE] END step=12 dur=106ms
++0063431ms [READY_TAP] step=12 #1 (158,2175) G=4 nq=0A/2E V=0.72 wr=0.00
++0063754ms [CONFIRM] READY_OK step=12 taps=1 白圈入队✓
++0063827ms [STEP_START] 13/54 R5.1 actor=0 move=鐵頭 type=normal mSlot=1 target=enemy_L cond=move_ready cost=3.0 branch=
++0063830ms [SWITCH_TAP] step=13 attempt=1/4 from=0 toActor=0 tap=(1060,2390)
++0064051ms [WAIT_READY] step=13 G=0 nq=3A/1E V=0.46 S=0.37 wr=0.00
++0065591ms [WAIT_READY] step=13 G=1 nq=1A/1E V=0.47 S=0.38 wr=0.00
++0067136ms [WAIT_READY] step=13 G=1 nq=2A/1E V=0.47 S=0.38 wr=0.00
++0068685ms [WAIT_READY] step=13 G=1 nq=1A/0E V=0.47 S=0.38 wr=0.00
++0069373ms [CUTSCENE] START step=13 move=鐵頭 taps=0
++0071314ms [CUTSCENE] END step=13 dur=1941ms
++0071603ms [SNAPSHOT] snap_20261226_233538_s13_cutscene_end.jpg (450x1001, 54KB, cutscene_end)
++0071578ms [WAIT_READY] step=13 G=1 nq=1A/0E V=0.47 S=0.38 wr=0.00
++0073061ms [WAIT_READY] step=13 G=1 nq=1A/0E V=0.47 S=0.38 wr=0.00
++0074598ms [WAIT_READY] step=13 G=2 nq=0A/1E V=0.56 S=0.29 wr=0.00
++0076126ms [WAIT_READY] step=13 G=2 nq=0A/1E V=0.56 S=0.29 wr=0.00
++0076500ms [READY_TAP] step=13 #1 (666,2175) G=3 nq=0A/1E V=0.91 wr=0.00
++0076981ms [CONFIRM] READY_OK step=13 taps=1 白圈入队✓
++0077053ms [STEP_START] 14/54 R5.2 actor=1 move=日輪流星閃衝 type=normal mSlot=3 target=enemy_C cond=move_ready cost=1.0 branch=
++0077057ms [SWITCH_TAP] step=14 attempt=1/4 from=2 toActor=1 tap=(394,2390)
++0077224ms [CUTSCENE] START step=14 move=日輪流星閃衝 taps=0
++0077277ms [CUTSCENE] END step=14 dur=53ms
++0077332ms [READY_TAP] step=14 #1 (412,2394) G=4 nq=2A/1E V=0.62 wr=0.00
++0077608ms [CONFIRM] READY_OK step=14 taps=1 右边入队(2→3A)✓
++0077682ms [STEP_START] 15/54 R5.3 actor=2 move=鐵蹄光線 type=normal mSlot=1 target=enemy_R cond=move_ready cost=4.0 branch=
++0077686ms [SWITCH_TAP] step=15 attempt=1/4 from=1 toActor=2 tap=(141,2390)
++0077909ms [ACTION_TAP] step=15 enemyTarget=(856,752)
++0078063ms [WAIT_READY] step=15 G=2 nq=4A/0E V=0.35 S=0.44 wr=0.00
++0079606ms [WAIT_READY] step=15 G=3 nq=1A/1E V=0.35 S=0.44 wr=0.00
++0080665ms [CUTSCENE] START step=15 move=鐵蹄光線 taps=0
++0080718ms [CUTSCENE] END step=15 dur=53ms
++0080770ms [READY_TAP] step=15 #1 (158,2175) G=4 nq=1A/1E V=0.76 wr=0.00
++0081093ms [CONFIRM] READY_OK step=15 taps=1 白圈入队✓
++0081168ms [STEP_START] 16/54 R6.1 actor=0 move=子彈拳・瞬天 type=normal mSlot=3 target=enemy_C cond=move_ready cost=0.0 branch=
++0081172ms [SWITCH_TAP] step=16 attempt=1/4 from=0 toActor=0 tap=(1060,2390)
++0081396ms [WAIT_READY] step=16 G=0 nq=3A/1E V=0.30 S=0.50 wr=0.00
++0082348ms [READY_TAP] step=16 #1 (666,2394) G=0 nq=3A/1E V=0.63 wr=0.06
++0082784ms [CONFIRM] READY_OK step=16 taps=1 白圈入队✓
++0082856ms [STEP_START] 17/54 R6.2 actor=1 move=耀亮黃昏天空的日蝕之流星閃衝 type=sync mSlot=0 target=enemy_C cond=sync_ready cost=0.0 branch=
++0082858ms [SWITCH_TAP] step=17 attempt=1/4 from=2 toActor=1 tap=(394,2390)
++0089219ms [CUTSCENE] START step=17 move=耀亮黃昏天空的日蝕之流星閃衝 taps=0
++0089281ms [CUTSCENE] END step=17 dur=62ms
++0103117ms [SPAM_TAP] step=17 #1 (600,2266) G=6 nq=1A/1E V=0.55 wr=0.03
++0103286ms [CONFIRM] SPAM_OK step=17 taps=1 拍招入队(0→1A)✓
++0103324ms [SNAPSHOT] snap_20261226_233610_s17_sync_fire.jpg (450x1001, 54KB, sync_fire)
++0103408ms [STEP_START] 18/54 R6.3 actor=2 move=鐵蹄光線 type=normal mSlot=1 target=enemy_C cond=move_ready cost=4.0 branch=
++0103410ms [SWITCH_TAP] step=18 attempt=1/4 from=1 toActor=2 tap=(141,2390)
++0103580ms [ACTION_TAP] step=18 enemyTarget=(618,718)
++0103791ms [READY_TAP] step=18 #1 (158,2175) G=6 nq=1A/1E V=0.55 wr=0.00
++0104119ms [CONFIRM] READY_OK step=18 taps=1 白圈入队✓
++0104193ms [STEP_START] 19/54 R7.1 actor=1 move=日輪流星閃衝 type=normal mSlot=3 target=enemy_C cond=move_ready cost=1.0 branch=
++0104197ms [SWITCH_TAP] step=19 attempt=1/4 from=0 toActor=1 tap=(806,2390)
++0104421ms [WAIT_READY] step=19 G=2 nq=3A/1E V=0.30 S=0.50 wr=0.00
++0105922ms [WAIT_READY] step=19 G=2 nq=3A/1E V=0.30 S=0.50 wr=0.00
++0107466ms [WAIT_READY] step=19 G=3 nq=2A/0E V=0.30 S=0.50 wr=0.00
++0108260ms [CUTSCENE] START step=19 move=日輪流星閃衝 taps=0
++0108260ms [SYNC_RESET] cleared on cutscene step=19
++0108313ms [CUTSCENE] END step=19 dur=54ms
++0109010ms [WAIT_READY] step=19 G=4 nq=2A/1E V=0.30 S=0.50 wr=0.00
++0110551ms [WAIT_READY] step=19 G=4 nq=2A/2E V=0.30 S=0.50 wr=0.00
++0111613ms [CUTSCENE] START step=19 move=日輪流星閃衝 taps=0
++0113551ms [CUTSCENE] END step=19 dur=1938ms
++0113837ms [SNAPSHOT] snap_20261226_233621_s19_cutscene_end.jpg (450x1001, 52KB, cutscene_end)
++0113815ms [WAIT_READY] step=19 G=4 nq=1A/1E V=0.30 S=0.50 wr=0.00
++0115297ms [WAIT_READY] step=19 G=4 nq=1A/1E V=0.30 S=0.50 wr=0.00
++0115831ms [READY_TAP] step=19 #1 (412,2394) G=4 nq=1A/1E V=0.60 wr=0.00
++0116106ms [CONFIRM] READY_OK step=19 taps=1 右边入队(1→3A)✓
++0116179ms [STEP_START] 20/54 R7.2 actor=2 move=哎呀呀～！！ type=potion mSlot=4 target=ally_1 cond=move_ready cost=0.0 branch=
++0116181ms [WAIT_TICK] step=20 cy=1.00 br=0.97 exp=1(tgt=0) G=-1 nq=3A/1E seq=2330 age=20ms swap=false vdP=false | wrong_slot
++0116181ms [SWITCH_TAP] step=20 attempt=1/4 from=1 toActor=2 tap=(141,2390)
++0116405ms [WAIT_TICK] step=20 cy=1.00 br=0.97 exp=0(tgt=0) G=2 nq=3A/1E seq=2333 age=42ms swap=false vdP=false | 按钮暗(V0.38S0.52)
++0116567ms [WAIT_TICK] step=20 cy=0.00 br=1.00 exp=-1(tgt=-1) G=-1 nq=0A/0E seq=2336 age=16ms swap=false vdP=false | white_flash
++0116567ms [CUTSCENE] START_READY step=20 move=哎呀呀～！！
++0117172ms [WAIT_TICK] step=20 cy=0.00 br=0.94 exp=-1(tgt=-1) G=-1 nq=0A/0E seq=2345 age=33ms swap=false vdP=false | not_live
++0118201ms [WAIT_TICK] step=20 cy=0.00 br=0.94 exp=-1(tgt=-1) G=-1 nq=0A/0E seq=2361 age=35ms swap=false vdP=false | not_live
++0119214ms [WAIT_TICK] step=20 cy=0.00 br=0.94 exp=-1(tgt=-1) G=-1 nq=0A/0E seq=2375 age=14ms swap=false vdP=false | not_live
++0120227ms [WAIT_TICK] step=20 cy=0.00 br=0.94 exp=-1(tgt=-1) G=-1 nq=0A/0E seq=2385 age=77ms swap=false vdP=false | not_live
++0120438ms [WAIT_TICK] step=20 cy=1.00 br=1.00 exp=-1(tgt=-1) G=-1 nq=0A/0E seq=2388 age=20ms swap=false vdP=false | white_flash
++0121439ms [WAIT_TICK] step=20 cy=1.00 br=1.00 exp=-1(tgt=-1) G=-1 nq=0A/0E seq=2403 age=28ms swap=false vdP=false | white_flash
++0122404ms [WAIT_TICK] step=20 cy=0.06 br=0.60 exp=-1(tgt=-1) G=-1 nq=0A/0E seq=2418 age=35ms swap=false vdP=false | not_live
++0123416ms [WAIT_TICK] step=20 cy=0.06 br=0.63 exp=-1(tgt=-1) G=-1 nq=0A/0E seq=2434 age=18ms swap=false vdP=false | not_live
++0123682ms [WAIT_TICK] step=20 cy=1.00 br=1.00 exp=-1(tgt=-1) G=-1 nq=0A/0E seq=2438 age=18ms swap=false vdP=false | white_flash
++0124691ms [WAIT_TICK] step=20 cy=1.00 br=1.00 exp=-1(tgt=-1) G=-1 nq=0A/0E seq=2450 age=53ms swap=false vdP=false | white_flash
++0125704ms [WAIT_TICK] step=20 cy=1.00 br=1.00 exp=-1(tgt=-1) G=-1 nq=0A/0E seq=2466 age=19ms swap=false vdP=false | white_flash
++0126208ms [PAUSE] manual/interrupt at idx=19
++0126208ms [STATE] PAUSED 已暂停
