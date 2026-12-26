@@ -1,23 +1,23 @@
 {
-  "reportId": "20261226_233636_steel_f15_f29_phys_status",
-  "folder": "feedback\/20261226_233636_steel_f15_f29_phys_status",
-  "createdAt": "2026-12-26T23:36:36+08:00",
-  "appVersion": "v2.3.16 (95)",
+  "reportId": "20261227_000850_steel_f16_f28_spec",
+  "folder": "feedback\/20261227_000850_steel_f16_f28_spec",
+  "createdAt": "2026-12-27T00:08:50+08:00",
+  "appVersion": "v2.3.17 (96)",
   "device": "Xiaomi 23127PN0CC (Android 17)",
   "screen": "1200x2670",
   "runMode": "SMART_VISION",
   "offset": "(0,0)",
-  "scriptId": "steel_f15_f29_phys_status",
-  "scriptName": "钢塔 F15–F29 物攻\/状态\/首领通用轴（10层·v1.1）",
-  "scriptStage": "帕希欧高塔 钢系 F15\/17\/18\/20\/21\/23\/24\/26\/27\/29",
-  "scriptFileName": "steel_f15_f29_phys_status.json",
-  "logFileName": "run_20261226_233427.log",
+  "scriptId": "steel_f16_f28_spec",
+  "scriptName": "钢塔 F16–F28 特殊层通用轴（5层全员存活·v1.2省气版）",
+  "scriptStage": "帕希欧高塔 钢系 F16\/19\/22\/25\/28",
+  "scriptFileName": "steel_f16_f28_spec.json",
+  "logFileName": "run_20261227_000746.log",
   "userNote": "",
   "files": [
     "report.json",
     "battle.log",
     "script.json",
-    "snap_20261226_233621_s19_cutscene_end.jpg",
-    "snap_20261226_233610_s17_sync_fire.jpg"
+    "snap_20261227_000834_s10_cutscene_end.jpg",
+    "snap_20261227_000829_s8_sync_fire.jpg"
   ]
 }
