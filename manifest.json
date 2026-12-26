@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-26T14:04:30+08:00",
+  "updatedAt": "2026-12-26T20:53:57+08:00",
   "scripts": [
     {
       "id": "dark_tower_f28",
@@ -15,7 +15,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "c6baaf35da3d7356e773fb0f258918cd54c7c5f88565989cda21fd8ed3ddd52a",
-      "updatedAt": "2026-12-26T11:49:55+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "dark_tower_f29",
@@ -27,7 +27,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "a71853be0ccac1e41231426bc14b09e5edf8fcfa969624cc9be496ce1b7473a1",
-      "updatedAt": "2026-12-26T14:02:51+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "dark_tower_f30",
@@ -39,7 +39,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "a004f0e49bef3b40f4daa3e0dd88b755d00adfa43e8f5d51cb9595fa3ac30624",
-      "updatedAt": "2026-12-26T11:50:08+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "dc_grass_3v3_guoweicha",
@@ -51,7 +51,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "31f44f95490be3bfd647092df4cb879e8c1e9034a22b752257e042bee8440c6c",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "dc_grass_3v3_guoweicha_gloria",
@@ -63,7 +63,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "1d69b99ac87d1f2f4dd01221630045a8135aeb3c18562da40fbba1e9f328c40e",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "dc_grass_3v3_haru_ball_adaman",
@@ -75,7 +75,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "ca97a4452fb45ffd82cc9ced546aad858be11f705104b9ea6995b9b616d93b8d",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "dc_grass_3v3_haru_ball_adaman_safe",
@@ -87,7 +87,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "73cc38925dd0edb5cd10f1be67e7e998771d32b30e50e85d0f3d2859e4d2f914",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "dc_steel_3v1_elio_poppy_gloria",
@@ -99,7 +99,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "96639e8d32cdf69b517fc09209b0078b5b348dfb700dc31bc8ac44228637e6cd",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "electric_tower_f33_b96i",
@@ -111,7 +111,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "1ef0958e9a103a276342478aae425cdabfe5cab0fd1752aad81db4e82e42dfb5",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "electric_tower_f35_b96i",
@@ -123,7 +123,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "9c438eef71a277ecc7399dd3036a5c3213f4b51439871a7f543caf62b2acca32",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "electric_tower_f37_b96i",
@@ -135,7 +135,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "678f2e46e9cfe14e9d640f2924aebbdf92ebb89293012a03263cb0e0fe1d04a3",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "electric_tower_f39_b96i",
@@ -147,7 +147,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "addaeeaf278bdcd45b2866611ae2b2794df88323429bb98328e3da8627df9b08",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "electric_tower_f40_b96i",
@@ -159,7 +159,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "d7eb1bfc0df3c7ab14c79e47ba304d84ab579dfc50b2d32ff0bb3de368e62923",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "fire_tower_f39_double_mga",
@@ -171,7 +171,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "90cb90076b44e6c4b1c4903a719f0bcce5c0819ed9826c0782a2ac501d4ea33f",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "fire_tower_f40_sll_all_alive",
@@ -183,7 +183,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "ac41befd8df13a3f5f5f4cabb782ab041980cf949e76b61183a3bfb827acf5a1",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "fly_f23_f29_spec",
@@ -195,7 +195,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "5daff367c26c154feed092a6e7baa580a9ebc7e63a938904ad22e2d813f4119d",
-      "updatedAt": "2026-12-26T01:24:35+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "fly_f24_f27_phys",
@@ -207,7 +207,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "116f117b203e68cc913c9ceca3ecf03c40380fb4b6ebee89ab78a979e3c8121e",
-      "updatedAt": "2026-12-26T01:24:35+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "fly_f30_boss",
@@ -219,7 +219,43 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "7fc529c5b6645609e4917591cd1aeaf7b71d1e5270755b48f0571381cfa43e53",
-      "updatedAt": "2026-12-26T08:56:26+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
+    },
+    {
+      "id": "steel_f15_f29_phys_status",
+      "name": "钢塔 F15–F29 物攻/状态/首领通用轴（10层）",
+      "stage": "帕希欧高塔 钢系 F15/17/18/20/21/23/24/26/27/29",
+      "file": "steel_f15_f29_phys_status.json",
+      "steps": 54,
+      "taps": 115,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "6bf7aeb54a4ac778aa71513ddf1e4dc43f1f7fc146ce0997ff08fa01793e09da",
+      "updatedAt": "2026-12-26T20:49:01+08:00"
+    },
+    {
+      "id": "steel_f16_f28_spec",
+      "name": "钢塔 F16–F28 特殊层通用轴（5层全员存活）",
+      "stage": "帕希欧高塔 钢系 F16/19/22/25/28",
+      "file": "steel_f16_f28_spec.json",
+      "steps": 42,
+      "taps": 87,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "0b15c6a306d4229a064fc5b949bc2b8ee3f29c175e8a5c4244e71f308466c347",
+      "updatedAt": "2026-12-26T20:49:01+08:00"
+    },
+    {
+      "id": "steel_f30_boss",
+      "name": "钢塔 F30 Boss 水君 稳轴版（Lv200+3★钢装）",
+      "stage": "帕希欧高塔 钢系 30F Boss (水君 195.8万HP)",
+      "file": "steel_f30_boss.json",
+      "steps": 51,
+      "taps": 105,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "7ae720b5822171f0b235c7cd7a12b12c6baae342fd10b79593a86737a8dc35e7",
+      "updatedAt": "2026-12-26T20:49:01+08:00"
     },
     {
       "id": "water_tower_f33_amm",
@@ -231,7 +267,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "75cc3e1e866a82c14086b3d0a2405afba330157829f7f79ed8da37e153acdff4",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "water_tower_f35_amm",
@@ -243,7 +279,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "5da27b88635b5a6a018ae0f62f8ba194bc0d9a09e4e6dd5ca271af8f38259200",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "water_tower_f37_amm",
@@ -255,7 +291,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "414245adcdbc89bf606dd9ae25e9bf45ac3a3abb50caf02921b0e7f6e688ebc3",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     },
     {
       "id": "water_tower_f39_amm",
@@ -267,7 +303,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "9820864b13d3a3a8711fbcbf8fe318925c0de8ae4277abd8d5a5ec847e653b3d",
-      "updatedAt": "2026-12-25T22:42:14+08:00"
+      "updatedAt": "2026-12-26T20:53:46+08:00"
     }
   ]
 }
