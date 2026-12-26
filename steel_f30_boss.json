@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "steel_f30_boss",
-  "name": "钢塔 F30 Boss 水君 稳轴版（Lv200+3★钢装·v1.1）",
+  "name": "钢塔 F30 Boss 水君 稳轴版（Lv200+3★钢装·v1.2省气版）",
   "stage": "帕希欧高塔 钢系 30F Boss (水君 195.8万HP)",
   "resolution": {
     "width": 1200,
@@ -13,7 +13,7 @@
     2,
     1
   ],
-  "notes": "左(2号位)：3宝波琵&铁辙迹(击中要害时威力提升2, 64/66E, 盘内(2,-6)击中要害无效) | 中(3号位)：3宝小阳&奈克洛兹玛(击中要害无效, 66/66E, 全程同盘) | 右(1号位)：4宝阿尔大吾&巨金怪(击中要害时威力提升2, 67/68E, 全程同盘)\n【v1.1 实机修复】R1.3改铁蹄光线消除转转之铁头开局锁链，R2.1改铁头(FMN·0G)合法解锁子弹拳·瞬天，R4/R6/R8三发子弹拳全程亮灯。\n【门槛说明】F30 水君血量195.8万且敌2拍后全招式3.0×，需全队 Lv200 + 3★ 钢技能装备（实测 ≥100HP / 80攻特攻 / 50双防 / 15%招拍增伤 即可9/9+100% MC稳过）。\n【验证门槛】Lv200 + 3★ 15%钢装 9/9角点 + 200/200双随机MC(never/random) + 0.6~1.6延迟压测 100%通关、0违规。",
+  "notes": "左(2号位)：3宝波琵&铁辙迹(击中要害时威力提升2, 64/66E, 盘内(2,-6)击中要害无效) | 中(3号位)：3宝小阳&奈克洛兹玛(击中要害无效, 66/66E, 全程同盘) | 右(1号位)：4宝阿尔大吾&巨金怪(击中要害时威力提升2, 67/68E, 全程同盘)\n【v1.2 省气+FMN修正】R2.1直接0G子弹拳激活大吾全战0G铁头(FMN·实际0G)，R4.2改1G日轮流星闪冲，敌1拍前拉满双防+6，且门槛回落至常规3★12%钢装(≥100HP/70攻特攻/50双防/12%招拍)，需配合点击器v2.3.17。\n【验证门槛】Lv200 + 3★ 12%钢装 9/9角点 + 200/200双随机MC(never/random) + 0.6~1.6延迟压测 100%通关、0违规。",
   "team": [
     {
       "slot": 0,
@@ -1791,12 +1791,12 @@
       "step": 4,
       "round": 2,
       "slotInRound": 1,
-      "label": "吾「鐵頭」(FMN·实际0G)",
+      "label": "吾「子彈拳・瞬天」",
       "actorSlot": 0,
-      "moveId": 442,
-      "moveName": "鐵頭",
+      "moveId": 6077,
+      "moveName": "子彈拳・瞬天",
       "moveType": "normal",
-      "moveSlot": 1,
+      "moveSlot": 3,
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
@@ -1821,12 +1821,12 @@
         {
           "action": "tap",
           "x": 666,
-          "y": 2175,
+          "y": 2394,
           "x2": 666,
-          "y2": 2175,
+          "y2": 2394,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」(FMN·实际0G)"
+          "comment": "点吾「子彈拳・瞬天」"
         }
       ]
     },
@@ -2092,16 +2092,16 @@
       "step": 11,
       "round": 4,
       "slotInRound": 2,
-      "label": "阳「流星閃衝」",
+      "label": "阳「日輪流星閃衝」",
       "actorSlot": 1,
-      "moveId": 665,
-      "moveName": "流星閃衝",
+      "moveId": 6126,
+      "moveName": "日輪流星閃衝",
       "moveType": "normal",
-      "moveSlot": 1,
+      "moveSlot": 3,
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 3,
+      "gaugeCost": 1,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -2122,12 +2122,12 @@
         {
           "action": "tap",
           "x": 412,
-          "y": 2175,
+          "y": 2394,
           "x2": 412,
-          "y2": 2175,
+          "y2": 2394,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点阳「流星閃衝」"
+          "comment": "点阳「日輪流星閃衝」"
         }
       ]
     },
@@ -2178,7 +2178,7 @@
       "step": 13,
       "round": 5,
       "slotInRound": 1,
-      "label": "吾「鐵頭」",
+      "label": "吾「鐵頭」(FMN·实际0G)",
       "actorSlot": 0,
       "moveId": 442,
       "moveName": "鐵頭",
@@ -2187,7 +2187,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 3,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -2213,7 +2213,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」"
+          "comment": "点吾「鐵頭」(FMN·实际0G)"
         }
       ]
     },
@@ -2221,16 +2221,16 @@
       "step": 14,
       "round": 5,
       "slotInRound": 2,
-      "label": "阳「日輪流星閃衝」",
+      "label": "阳「流星閃衝」",
       "actorSlot": 1,
-      "moveId": 6126,
-      "moveName": "日輪流星閃衝",
+      "moveId": 665,
+      "moveName": "流星閃衝",
       "moveType": "normal",
-      "moveSlot": 3,
+      "moveSlot": 1,
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 1,
+      "gaugeCost": 3,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -2251,12 +2251,12 @@
         {
           "action": "tap",
           "x": 412,
-          "y": 2394,
+          "y": 2175,
           "x2": 412,
-          "y2": 2394,
+          "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点阳「日輪流星閃衝」"
+          "comment": "点阳「流星閃衝」"
         }
       ]
     },
@@ -2479,7 +2479,7 @@
       "step": 20,
       "round": 7,
       "slotInRound": 2,
-      "label": "吾「鐵頭」",
+      "label": "吾「鐵頭」(FMN·实际0G)",
       "actorSlot": 0,
       "moveId": 442,
       "moveName": "鐵頭",
@@ -2488,7 +2488,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 3,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -2514,7 +2514,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」"
+          "comment": "点吾「鐵頭」(FMN·实际0G)"
         }
       ]
     },
@@ -2565,13 +2565,13 @@
       "step": 22,
       "round": 8,
       "slotInRound": 1,
-      "label": "吾「子彈拳・瞬天」",
+      "label": "吾「傷藥」→阿尔大吾(1号位)",
       "actorSlot": 0,
-      "moveId": 6077,
-      "moveName": "子彈拳・瞬天",
-      "moveType": "normal",
-      "moveSlot": 3,
-      "target": "enemy_C",
+      "moveId": 19000,
+      "moveName": "傷藥",
+      "moveType": "potion",
+      "moveSlot": 2,
+      "target": "ally_0",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
       "gaugeCost": 0,
@@ -2594,13 +2594,23 @@
         },
         {
           "action": "tap",
-          "x": 666,
-          "y": 2394,
-          "x2": 666,
-          "y2": 2394,
+          "x": 1042,
+          "y": 2175,
+          "x2": 1042,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 320,
+          "comment": "点傷藥，等待选人弹窗"
+        },
+        {
+          "action": "tap",
+          "x": 885,
+          "y": 2304,
+          "x2": 885,
+          "y2": 2304,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「子彈拳・瞬天」"
+          "comment": "选择目标：阿尔大吾(1号位)(right)"
         }
       ]
     },
@@ -2747,13 +2757,13 @@
       "step": 26,
       "round": 9,
       "slotInRound": 2,
-      "label": "吾「傷藥」→阿尔大吾(1号位)",
+      "label": "吾「鐵頭」(FMN·实际0G)",
       "actorSlot": 0,
-      "moveId": 19000,
-      "moveName": "傷藥",
-      "moveType": "potion",
-      "moveSlot": 2,
-      "target": "ally_0",
+      "moveId": 442,
+      "moveName": "鐵頭",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
       "gaugeCost": 0,
@@ -2776,23 +2786,13 @@
         },
         {
           "action": "tap",
-          "x": 1042,
+          "x": 666,
           "y": 2175,
-          "x2": 1042,
+          "x2": 666,
           "y2": 2175,
           "durationMs": 60,
-          "delayAfterMs": 320,
-          "comment": "点傷藥，等待选人弹窗"
-        },
-        {
-          "action": "tap",
-          "x": 885,
-          "y": 2304,
-          "x2": 885,
-          "y2": 2304,
-          "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "选择目标：阿尔大吾(1号位)(right)"
+          "comment": "点吾「鐵頭」(FMN·实际0G)"
         }
       ]
     },
@@ -2843,7 +2843,7 @@
       "step": 28,
       "round": 10,
       "slotInRound": 1,
-      "label": "吾「鐵頭」",
+      "label": "吾「鐵頭」(FMN·实际0G)",
       "actorSlot": 0,
       "moveId": 442,
       "moveName": "鐵頭",
@@ -2852,7 +2852,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 3,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -2878,7 +2878,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」"
+          "comment": "点吾「鐵頭」(FMN·实际0G)"
         }
       ]
     },
@@ -2972,7 +2972,7 @@
       "step": 31,
       "round": 11,
       "slotInRound": 1,
-      "label": "吾「鐵頭」",
+      "label": "吾「鐵頭」(FMN·实际0G)",
       "actorSlot": 0,
       "moveId": 442,
       "moveName": "鐵頭",
@@ -2981,7 +2981,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 3,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -3007,7 +3007,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」"
+          "comment": "点吾「鐵頭」(FMN·实际0G)"
         }
       ]
     },
@@ -3101,7 +3101,7 @@
       "step": 34,
       "round": 12,
       "slotInRound": 1,
-      "label": "吾「鐵頭」",
+      "label": "吾「鐵頭」(FMN·实际0G)",
       "actorSlot": 0,
       "moveId": 442,
       "moveName": "鐵頭",
@@ -3110,7 +3110,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 3,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -3136,7 +3136,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」"
+          "comment": "点吾「鐵頭」(FMN·实际0G)"
         }
       ]
     },
@@ -3369,7 +3369,7 @@
       "step": 40,
       "round": 14,
       "slotInRound": 1,
-      "label": "吾「鐵頭」",
+      "label": "吾「鐵頭」(FMN·实际0G)",
       "actorSlot": 0,
       "moveId": 442,
       "moveName": "鐵頭",
@@ -3378,7 +3378,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 3,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -3404,7 +3404,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」"
+          "comment": "点吾「鐵頭」(FMN·实际0G)"
         }
       ]
     },
@@ -3498,7 +3498,7 @@
       "step": 43,
       "round": 15,
       "slotInRound": 1,
-      "label": "吾「鐵頭」",
+      "label": "吾「鐵頭」(FMN·实际0G)",
       "actorSlot": 0,
       "moveId": 442,
       "moveName": "鐵頭",
@@ -3507,7 +3507,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 3,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -3533,7 +3533,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」"
+          "comment": "点吾「鐵頭」(FMN·实际0G)"
         }
       ]
     },
@@ -3627,7 +3627,7 @@
       "step": 46,
       "round": 16,
       "slotInRound": 1,
-      "label": "吾「鐵頭」",
+      "label": "吾「鐵頭」(FMN·实际0G)",
       "actorSlot": 0,
       "moveId": 442,
       "moveName": "鐵頭",
@@ -3636,7 +3636,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 3,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": true,
@@ -3662,7 +3662,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」"
+          "comment": "点吾「鐵頭」(FMN·实际0G)"
         }
       ]
     },
@@ -3756,7 +3756,7 @@
       "step": 49,
       "round": 17,
       "slotInRound": 1,
-      "label": "吾「鐵頭」",
+      "label": "吾「鐵頭」(FMN·实际0G)",
       "actorSlot": 0,
       "moveId": 442,
       "moveName": "鐵頭",
@@ -3765,7 +3765,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 3,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": true,
@@ -3791,7 +3791,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」"
+          "comment": "点吾「鐵頭」(FMN·实际0G)"
         }
       ]
     },
@@ -3811,7 +3811,7 @@
       "gaugeCost": 3,
       "waitCondition": "move_ready",
       "branchIf": "",
-      "skipIfDead": false,
+      "skipIfDead": true,
       "pipelineGroup": 6,
       "barrier": false,
       "targetSwitch": false,

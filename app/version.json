@@ -1,9 +1,9 @@
 {
-  "versionCode": 95,
-  "versionName": "2.3.16",
+  "versionCode": 96,
+  "versionName": "2.3.17",
   "apkFile": "app/PMEXAxisClicker-latest.apk",
   "sizeBytes": 512242,
-  "sha256": "402948e94dd6009827a4d622f43705126fec52c786f11af76eee36c73eb9be9b",
-  "updatedAt": "2026-12-26T22:31:17+08:00",
-  "changelog": "v2.3.16: 修复钢系/银灰同步招(如子弹拳·瞬天/日轮流星闪冲)解锁后仍被X锁链误判为V=0.30卡死的视觉Bug；同步钢塔F15-F30 v1.1脚本"
+  "sha256": "a12e632536083d6bf1d7c9f9ad284f8a5216fb7c64792ed63f4f73539d27a70c",
+  "updatedAt": "2026-12-26T23:49:59+08:00",
+  "changelog": "v2.3.17: 收紧钢系同步招X锁链本体亮度护栏(bodyV>=0.49即判解锁，彻底解决子弹拳·瞬天首次卡10秒)；同步钢塔F15-F30 v1.2省气版脚本(全战0G铁头FMN + 解决R1吃气卡槽)"
 }
