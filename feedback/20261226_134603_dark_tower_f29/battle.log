@@ -1,0 +1,53 @@
+=== PMEX 拍轴助手 运行日志 ===
+Time   : 2026-12-26 13:44:41.317
+Device : Xiaomi 23127PN0CC | Android 17 (API 37)
+Build  : CP2A.260605.016
+App    : v2.3.11 (versionCode=90) | trigger=startFromCurrent
+Screen : 1200x2670 @ 480dpi cutoutTop=134px
+Script : dark_tower_f29 | 恶塔 F29 非异常妨害无效（恶忍+巨魔+风妖精） (steps=34, res=1200×2670)
+Config : mode=SMART_VISION strictOrder=true speed=1.0 offset=(0,0) jitter=false countdown=1s
+Capture: 1200x2670@480
+--- 启动前事件 ---
+13:44:11.213 [CAPTURE] VirtualDisplay.onResumed frameSeq=0
+13:44:11.223 [CAPTURE] MediaProjection active 1200x2670@480
+13:44:11.446 [CAPTURE] Deferred surface attached 1200x2670
+---------------------------------
++0000001ms [RUN_START] startIdx=0 total=34 mode=SMART_VISION strict=true speed=1.0 cd=1s single=false
++0001006ms [STEP_START] 1/34 R1.1 actor=0 move=劇毒 type=normal mSlot=1 target=enemy_C cond=move_ready cost=2.0 branch=
++0001008ms [CUTSCENE] START step=1 move=劇毒 taps=0
++0008930ms [CUTSCENE] END step=1 dur=7922ms
++0009339ms [SNAPSHOT] snap_20261226_134450_s1_cutscene_end.jpg (450x1001, 48KB, cutscene_end)
++0009307ms [SWITCH_TAP] step=1 attempt=1/4 from=1 toActor=0 tap=(1058,2390)
++0009559ms [READY_TAP] step=1 #1 (666,2175) G=4 nq=0A/0E V=0.64 wr=0.00
++0009973ms [CONFIRM] READY_OK step=1 taps=1 白圈入队✓
++0010050ms [STEP_START] 2/34 R1.2 actor=1 move=我也是背負著很多的！ type=potion mSlot=4 target=ally_2 cond=move_ready cost=0.0 branch=
++0010056ms [WAIT_TICK] step=2 cy=1.00 br=0.97 exp=2(tgt=1) G=-1 nq=2A/0E seq=420 age=65ms swap=false vdP=false | wrong_slot
++0010056ms [SWITCH_TAP] step=2 attempt=1/4 from=2 toActor=1 tap=(394,2390)
++0010290ms [READY] step=2 slot=1 G=3 nq=2A/0E 招式亮(V0.64S0.41) seq=424 age=29ms
++0010368ms [READY] step=2 slot=1 G=3 nq=2A/0E 招式亮(V0.64S0.41) seq=425 age=37ms
++0010373ms [ACTION_TAP] step=2 idx=1 tap=(788,2394) cmt=点我也是背負著很多的！，等待选人弹窗 preG=3 preQ=2/2 preSync=false preMove=false
++0010566ms [MODAL] OPEN step=2 type=potion elapsed=122ms 伤药选人窗已开
++0010648ms [ACTION_TAP] step=2 idx=2 tap=(319,2304) cmt=选择目标：瑟琳娜甲贺忍蛙(3号位)(left) preG=3 preQ=2/2 preSync=false preMove=false
++0010869ms [CONFIRM] OK step=2 伤药入队(2→3)✓
++0011194ms [STEP_START] 3/34 R1.3 actor=2 move=我絕對會贏的！ type=normal mSlot=4 target=none cond=move_ready cost=0.0 branch=
++0011202ms [SWITCH_TAP] step=3 attempt=1/4 from=1 toActor=2 tap=(141,2390)
++0011546ms [READY_TAP] step=3 #1 (534,2394) G=3 nq=3A/0E V=0.64 wr=0.03
++0011889ms [CUTSCENE] START step=3 move=我絕對會贏的！ taps=1
++0011947ms [CUTSCENE] END step=3 dur=58ms
++0011947ms [CONFIRM] READY_OK step=3 taps=1 白圈入队✓
++0012026ms [STEP_START] 4/34 R2.1 actor=0 move=太晶爆發・尖晶 type=tera mSlot=0 target=enemy_C cond=move_ready cost=2.0 branch=
++0012040ms [SWITCH_TAP] step=4 attempt=1/4 from=0 toActor=0 tap=(1060,2390)
++0012229ms [SPAM_TAP] step=4 #1 (857,2443) G=4 nq=3A/0E V=-1.00 wr=0.00
++0014013ms [SPAM_TAP] step=4 #10 (857,2443) G=5 nq=3A/0E V=-1.00 wr=0.00
++0017046ms [SPAM_TAP] step=4 #20 (857,2443) G=6 nq=1A/1E V=-1.00 wr=0.00
++0027110ms [SPAM_TAP] step=4 #30 (857,2443) G=6 nq=0A/1E V=-1.00 wr=0.00
++0028985ms [SPAM_TAP] step=4 #40 (857,2443) G=6 nq=0A/1E V=-1.00 wr=0.00
++0032905ms [SPAM_TAP] step=4 #50 (857,2443) G=6 nq=0A/1E V=-1.00 wr=0.00
++0034808ms [SPAM_TAP] step=4 #60 (857,2443) G=6 nq=0A/1E V=-1.00 wr=0.00
++0041046ms [SPAM_TAP] step=4 #70 (857,2443) G=6 nq=0A/1E V=-1.00 wr=0.00
++0042991ms [SPAM_TAP] step=4 #80 (857,2443) G=6 nq=0A/1E V=-1.00 wr=0.00
++0047076ms [WAIT_TIMEOUT] SPAM step=4 taps=89 move_spam_timeout
++0047272ms [FAIL_SNAPSHOT] fail_20261226_134528_s4.jpg (600x1335, 93KB, move_spam_timeout)
++0047246ms [PAUSE] manual/interrupt at idx=3
++0047246ms [STATE] PAUSED 已暂停
++0047256ms [STATE] PAUSED ⚠ 超时未入队「太晶爆發・尖晶」(已按89次)，已暂停
