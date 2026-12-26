@@ -1,0 +1,23 @@
+{
+  "reportId": "20261226_160936_dark_tower_f30",
+  "folder": "feedback\/20261226_160936_dark_tower_f30",
+  "createdAt": "2026-12-26T16:09:36+08:00",
+  "appVersion": "v2.3.13 (92)",
+  "device": "Xiaomi 23127PN0CC (Android 17)",
+  "screen": "1200x2670",
+  "runMode": "SMART_VISION",
+  "offset": "(0,0)",
+  "scriptId": "dark_tower_f30",
+  "scriptName": "恶塔 F30 洛奇亚Boss（恶忍+巨魔+恶食王）",
+  "scriptStage": "帕希欧高塔 · 恶属性 F30 Boss（洛奇亚）",
+  "scriptFileName": "dark_tower_f30.json",
+  "logFileName": "run_20261226_160535.log",
+  "userNote": "",
+  "files": [
+    "report.json",
+    "battle.log",
+    "script.json",
+    "snap_20261226_160923_s40_sync_fire.jpg",
+    "snap_20261226_160833_s31_cutscene_end.jpg"
+  ]
+}
