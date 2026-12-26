@@ -1,0 +1,3460 @@
+{
+  "schemaVersion": 1,
+  "id": "dark_tower_f30",
+  "name": "恶塔 F30 洛奇亚Boss（恶忍+巨魔+恶食王）",
+  "stage": "帕希欧高塔 · 恶属性 F30 Boss（洛奇亚）",
+  "resolution": {
+    "width": 1200,
+    "height": 2670
+  },
+  "gameSpeed": 3,
+  "tankOrder": [
+    0,
+    1,
+    2
+  ],
+  "notes": "左(3号位)：4宝瑟琳娜甲贺忍蛙(要害2) | 中(2号位)：1宝玛俐长毛巨魔(要害无效) | 右(1号位)：4宝坂木恶食大王(要害无效)",
+  "team": [
+    {
+      "slot": 0,
+      "uid": 0,
+      "tankOrder": 1,
+      "pairId": "10140110000",
+      "screenSlot": 2,
+      "screenPosition": "right",
+      "name": "坂木恶食大王(1号位)",
+      "pair": "坂木（异装） & 恶食大王",
+      "role": "1号位主坦 / 首拍+2气魄 / 全体双防+6&引导暴风雪 / 双60%回血 / R13咬碎暴食核爆",
+      "moveLevel": 4,
+      "level": 180,
+      "luckySkill": "击中要害无效",
+      "luckySkillId": 21010101,
+      "gridEnergy": 66,
+      "gridMaxEnergy": 68,
+      "gridCoords": [
+        [-3,5],
+        [-2,4],
+        [-1,-2],
+        [-1,0],
+        [-1,1],
+        [-1,2],
+        [-1,3],
+        [-1,4],
+        [0,-2],
+        [0,-1],
+        [0,1],
+        [0,3],
+        [1,-1],
+        [1,0],
+        [1,1],
+        [1,2],
+        [1,3],
+        [1,4]
+      ],
+      "gridTiles": [
+        [-3,-2,"r",10,3,0,"蓄力：招式後賦予拍組招式增強(1)G9"],
+        [-3,-1,"y",7,2,0,"解除妨害狀態"],
+        [-3,0,"b",2,1,0,"防禦 + 5"],
+        [-3,3,"g",3,1,0,"咬碎・暴食：威力 + 4"],
+        [-3,4,"y",10,2,0,"上場時攻擊提升G2"],
+        [-3,5,"y",10,3,1,"擊中要害無效"],
+        [-2,-2,"r",7,2,0,"蓄力：招式後招式計量槽增加3"],
+        [-2,-1,"b",2,1,0,"速度 + 5"],
+        [-2,0,"b",2,1,0,"HP + 10"],
+        [-2,2,"b",2,1,0,"攻擊 + 5"],
+        [-2,3,"g",3,1,0,"咬碎・暴食：威力 + 4"],
+        [-2,4,"y",7,2,1,"解除異常狀態"],
+        [-1,-3,"y",10,3,0,"寶可夢使出變化招式時下次不消耗計量槽9"],
+        [-1,-2,"y",8,2,1,"拍組招式後附帶回復G"],
+        [-1,-1,"b",2,1,0,"特防 + 5"],
+        [-1,0,"b",0,1,1,"攻擊 + 5"],
+        [-1,1,"b",0,1,1,"特防 + 5"],
+        [-1,2,"b",2,1,1,"速度 + 5"],
+        [-1,3,"y",7,2,1,"訓練家出招後場地招式計量槽加速9"],
+        [-1,4,"y",10,3,1,"訓練家出招後賦予物理增強(1)G9"],
+        [0,-3,"p",5,3,0,"滿足無盡慾望之咬碎：威力 + 25"],
+        [0,-2,"y",0,4,1,"首次上場時變成惡顏領域"],
+        [0,-1,"b",0,1,1,"防禦 + 5"],
+        [0,1,"b",0,1,1,"速度 + 5"],
+        [0,2,"r",0,5,0,"蓄力：寶可夢使出變化招式時賦予物理/特殊增強(1)G9"],
+        [0,3,"p",5,3,1,"滿足無盡慾望之咬碎：威力 + 25"],
+        [1,-5,"y",10,3,0,"訓練家出招後賦予特殊增強(1)G9"],
+        [1,-4,"r",7,2,0,"吞下・暴飲：招式後招式計量槽增加3"],
+        [1,-3,"b",2,1,0,"防禦 + 5"],
+        [1,-2,"b",2,1,0,"速度 + 5"],
+        [1,-1,"b",0,1,1,"攻擊 + 5"],
+        [1,0,"b",0,1,1,"HP + 10"],
+        [1,1,"b",2,1,1,"速度 + 5"],
+        [1,2,"b",2,1,1,"特防 + 5"],
+        [1,3,"g",3,2,1,"咬碎・暴食：威力 + 4"],
+        [1,4,"y",10,3,1,"無傷上場時挺住"],
+        [2,-6,"y",10,3,0,"首次拍組招式後同步招式回復1"],
+        [2,-5,"r",7,2,0,"慾望無盡：招式後招式次數回復2"],
+        [2,-4,"y",5,1,0,"灼傷無效"],
+        [2,-3,"b",2,1,0,"攻擊 + 5"],
+        [2,1,"b",2,1,0,"防禦 + 5"],
+        [2,2,"g",3,1,0,"咬碎・暴食：威力 + 4"],
+        [2,3,"r",7,2,0,"咬碎・暴食：招式後招式計量槽增加3"],
+        [2,4,"y",10,3,0,"上場時防禦特防提升3"],
+        [3,-6,"y",10,2,0,"上場時特攻提升G2"],
+        [3,-5,"b",4,1,0,"速度 + 10"],
+        [3,-4,"b",2,1,0,"特防 + 5"],
+        [3,1,"b",2,1,0,"攻擊 + 5"],
+        [3,2,"g",3,1,0,"咬碎・暴食：威力 + 4"],
+        [3,3,"y",8,2,0,"寶可夢出招後速度↑G9"]
+      ]
+    },
+    {
+      "slot": 1,
+      "uid": 1,
+      "tankOrder": 2,
+      "pairId": "10245800000",
+      "screenSlot": 1,
+      "screenPosition": "center",
+      "name": "玛俐长毛巨魔(2号位)",
+      "pair": "玛俐 & 长毛巨魔",
+      "role": "2号位领域辅 / R7开EX恶领域(3.0×) / 超极巨睡魔+拍续EX领域 / 三段物增+2",
+      "moveLevel": 1,
+      "level": 180,
+      "luckySkill": "击中要害无效",
+      "luckySkillId": 21010101,
+      "gridEnergy": 54,
+      "gridMaxEnergy": 62,
+      "gridCoords": [
+        [-3,-1],
+        [-3,2],
+        [-2,-2],
+        [-2,-1],
+        [-2,1],
+        [-2,2],
+        [-1,-3],
+        [-1,-2],
+        [-1,-1],
+        [-1,0],
+        [-1,1],
+        [-1,2],
+        [0,-1],
+        [0,1],
+        [1,-4],
+        [1,-3],
+        [1,-2],
+        [1,-1],
+        [1,0],
+        [1,1],
+        [2,-4],
+        [2,-3],
+        [2,-1],
+        [2,0],
+        [3,-4],
+        [3,-1]
+      ],
+      "gridTiles": [
+        [-3,-3,"k",8,3,0,"超極巨睡魔降臨：威力 + 100"],
+        [-3,-2,"g",3,2,0,"惡鬼之假跪真撞：威力 + 3"],
+        [-3,-1,"b",2,1,1,"攻擊 + 5"],
+        [-3,2,"b",2,1,1,"攻擊 + 5"],
+        [-3,3,"g",3,2,0,"咬住：威力 + 3"],
+        [-3,4,"y",10,3,0,"首次拍組招式後計數加速1"],
+        [-2,-4,"y",10,3,0,"拍組極巨化招式後下次不消耗計量槽G"],
+        [-2,-3,"r",9,2,0,"我也是背負著很多的!：我方中招後賦予物理/特殊增強(1)9"],
+        [-2,-2,"g",3,1,1,"惡鬼之假跪真撞：威力 + 3"],
+        [-2,-1,"b",2,1,1,"特防 + 5"],
+        [-2,1,"b",2,1,1,"HP + 10"],
+        [-2,2,"g",3,1,1,"咬住：威力 + 3"],
+        [-2,3,"r",7,2,0,"絕佳強化：招式後招式次數回復3"],
+        [-2,4,"y",10,3,0,"惡顏領域時威力提升5"],
+        [-1,-4,"y",8,2,0,"攻擊時能力下降9"],
+        [-1,-3,"b",2,1,1,"速度 + 5"],
+        [-1,-2,"b",2,1,1,"防禦 + 5"],
+        [-1,-1,"b",2,1,1,"HP + 10"],
+        [-1,0,"b",0,1,1,"攻擊 + 5"],
+        [-1,1,"b",0,1,1,"特防 + 5"],
+        [-1,2,"g",3,1,1,"咬住：威力 + 3"],
+        [-1,3,"y",9,2,0,"惡顏領域時招式計量槽加速2"],
+        [-1,4,"y",10,4,0,"惡顏領域時拍組招式↑G3"],
+        [0,-5,"y",10,5,0,"寶可夢/拍組/拍組極巨化招式擊中要害化"],
+        [0,-4,"y",10,4,0,"拍組極巨化招式後物理/特殊增強G2"],
+        [0,-3,"p",5,3,0,"在大家的加油吶喊下獲勝之惡之衝擊：威力 + 25"],
+        [0,-2,"y",8,2,0,"惡顏領域時妨害狀態無效"],
+        [0,-1,"b",0,1,1,"防禦 + 5"],
+        [0,1,"b",0,1,1,"速度 + 5"],
+        [0,2,"y",8,2,0,"惡顏領域時HP回復1"],
+        [0,3,"p",5,3,0,"在大家的加油吶喊下獲勝之惡之衝擊：威力 + 25"],
+        [1,-5,"y",8,2,0,"訓練家出招後場地招式計量槽加速9"],
+        [1,-4,"r",7,1,1,"惡鬼之假跪真撞：招式後招式計量槽增加3"],
+        [1,-3,"b",2,1,1,"攻擊 + 5"],
+        [1,-2,"b",2,1,1,"特防 + 5"],
+        [1,-1,"b",0,1,1,"攻擊 + 5"],
+        [1,0,"b",0,1,1,"HP + 10"],
+        [1,1,"g",3,1,1,"咬住：威力 + 3"],
+        [1,2,"r",8,2,0,"咬住：招式後招式計量槽增加9"],
+        [1,3,"y",10,5,0,"首次拍組招式後絕佳強化次數回復1"],
+        [2,-6,"y",10,3,0,"上場時攻擊提升2"],
+        [2,-5,"g",3,2,0,"惡鬼之假跪真撞：威力 + 3"],
+        [2,-4,"g",3,1,1,"惡鬼之假跪真撞：威力 + 3"],
+        [2,-3,"b",2,1,1,"速度 + 5"],
+        [2,-1,"b",2,1,1,"防禦 + 5"],
+        [2,0,"g",3,1,1,"咬住：威力 + 3"],
+        [2,1,"r",7,2,0,"咬住：招式後招式計量槽增加3"],
+        [2,2,"r",10,3,0,"咬住：妨害機率提升1"],
+        [3,-6,"y",10,3,0,"依攻擊升幅拍組招式↑"],
+        [3,-5,"g",3,2,0,"惡鬼之假跪真撞：威力 + 3"],
+        [3,-4,"y",5,1,1,"攻擊下降無效"],
+        [3,-1,"b",2,1,1,"HP + 10"],
+        [3,0,"y",8,2,0,"對手睡眠時威力↑G2"],
+        [3,1,"r",10,3,0,"咬住：對手中招後賦予睡眠4"]
+      ]
+    },
+    {
+      "slot": 2,
+      "uid": 2,
+      "tankOrder": 3,
+      "pairId": "10130410000",
+      "screenSlot": 0,
+      "screenPosition": "left",
+      "name": "瑟琳娜甲贺忍蛙(3号位)",
+      "pair": "瑟琳娜（26周年） & 甲贺忍蛙",
+      "role": "3号位主C / 领域EX续时长 / 全体恶抵抗-1 / R8&R10光霞出奇一击百万AOE",
+      "moveLevel": 4,
+      "level": 180,
+      "luckySkill": "击中要害时威力提升2",
+      "luckySkillId": 13010602,
+      "gridEnergy": 66,
+      "gridMaxEnergy": 68,
+      "gridCoords": [
+        [-4,0],
+        [-4,1],
+        [-4,2],
+        [-3,2],
+        [-2,1],
+        [-1,0],
+        [-1,1],
+        [0,-2],
+        [0,-1],
+        [0,1],
+        [1,-3],
+        [1,-2],
+        [1,-1],
+        [1,0],
+        [1,1],
+        [1,4],
+        [2,-3],
+        [2,1],
+        [2,2],
+        [2,3],
+        [2,4],
+        [3,-4]
+      ],
+      "gridTiles": [
+        [-4,0,"p",0,1,1,"華麗地出其不意之暗襲要害：威力 + 30"],
+        [-4,1,"p",0,1,1,"華麗地出其不意之暗襲要害：威力 + 30"],
+        [-4,2,"p",0,1,1,"華麗地出其不意之暗襲要害：威力 + 30"],
+        [-3,-3,"r",7,2,0,"我絕對會贏的!：招式後招式次數回復2"],
+        [-3,-2,"g",5,1,0,"飛水手裡劍・疾風：威力 + 3"],
+        [-3,-1,"b",2,1,0,"速度 + 5"],
+        [-3,2,"b",2,1,1,"攻擊 + 5"],
+        [-3,3,"g",3,2,0,"光霞之出奇一擊：威力 + 3"],
+        [-3,4,"y",10,3,0,"依特攻升幅拍組招式↑"],
+        [-2,-4,"y",10,3,0,"水屬性攻擊時賦予1種妨害狀態9"],
+        [-2,-3,"y",9,2,0,"上場時拍組招式增強3"],
+        [-2,-2,"b",2,1,0,"HP + 10"],
+        [-2,-1,"b",2,1,0,"特防 + 5"],
+        [-2,1,"b",2,1,1,"HP + 10"],
+        [-2,2,"g",3,1,0,"光霞之出奇一擊：威力 + 3"],
+        [-2,3,"r",7,2,0,"光霞之出奇一擊：招式後招式計量槽增加3"],
+        [-2,4,"y",10,3,0,"首次HP減半時HP回復5"],
+        [-1,-4,"y",10,3,0,"攻擊時命中率下降9"],
+        [-1,-3,"r",8,2,0,"我絕對會贏的!：招式後下次效果絕佳威力提升9"],
+        [-1,-2,"b",2,1,0,"防禦 + 5"],
+        [-1,-1,"b",2,1,0,"速度 + 5"],
+        [-1,0,"b",0,1,1,"特攻 + 5"],
+        [-1,1,"b",0,1,1,"特防 + 5"],
+        [-1,2,"g",3,1,0,"光霞之出奇一擊：威力 + 3"],
+        [-1,3,"b",4,2,0,"攻擊 + 10"],
+        [0,-3,"p",5,3,0,"華麗地出其不意之暗襲要害：威力 + 25"],
+        [0,-2,"y",0,4,1,"首次拍組招式後惡屬性抵抗↓G1"],
+        [0,-1,"b",0,1,1,"防禦 + 5"],
+        [0,1,"b",0,1,1,"速度 + 5"],
+        [0,2,"y",0,5,0,"檢查儀容!"],
+        [0,3,"p",5,3,0,"華麗地出其不意之暗襲要害：威力 + 25"],
+        [1,-3,"y",8,2,1,"惡顏領域時攻擊招式威力↓2"],
+        [1,-2,"b",2,1,1,"防禦 + 5"],
+        [1,-1,"b",0,1,1,"攻擊 + 5"],
+        [1,0,"b",0,1,1,"HP + 10"],
+        [1,1,"b",2,1,1,"攻擊 + 5"],
+        [1,2,"b",2,1,0,"特防 + 5"],
+        [1,3,"g",3,2,0,"月光之暗襲要害：威力 + 3"],
+        [1,4,"y",10,3,1,"首次攻擊時變成惡顏領域"],
+        [2,-4,"y",10,3,0,"無傷上場時挺住"],
+        [2,-3,"y",8,2,1,"惡顏領域時HP回復1"],
+        [2,-2,"b",2,1,0,"特防 + 5"],
+        [2,-1,"b",2,1,0,"速度 + 5"],
+        [2,1,"b",2,1,1,"防禦 + 5"],
+        [2,2,"g",3,1,1,"月光之暗襲要害：威力 + 3"],
+        [2,3,"r",7,2,1,"月光之暗襲要害：招式後招式計量槽增加3"],
+        [2,4,"y",10,3,1,"惡顏領域時寶可夢/拍組招式↑5"],
+        [3,-4,"y",10,3,1,"上場時物理/特殊增強5"],
+        [3,-3,"b",4,2,0,"攻擊 + 10"],
+        [3,-2,"g",5,1,0,"飛水手裡劍・迅雷：威力 + 10"],
+        [3,1,"y",8,1,0,"超能力屬性防守"],
+        [3,2,"g",3,1,0,"月光之暗襲要害：威力 + 3"],
+        [3,3,"y",8,2,0,"惡顏領域時招式計量槽加速2"]
+      ]
+    }
+  ],
+  "hudCoords": {
+    "panelLayout": {
+      "mode": "expanded_bubble",
+      "defaultExpandedScreenSlot": 1,
+      "defaultExpandedActorSlot": 1,
+      "bubbleWidth": 660,
+      "bubbleHeight": 510,
+      "bubbleYRange": [2030,2540],
+      "horizontalStep": 254,
+      "bubbles": {
+        "left": {
+          "screenSlot": 0,
+          "actorSlot": 2,
+          "character": "瑟琳娜（26周年） & 甲贺忍蛙",
+          "x1": 18,
+          "x2": 674,
+          "centerX": 346,
+          "domeTip": [228,2036]
+        },
+        "center": {
+          "screenSlot": 1,
+          "actorSlot": 1,
+          "character": "玛俐 & 长毛巨魔",
+          "x1": 270,
+          "x2": 930,
+          "centerX": 600,
+          "domeTip": [600,2036]
+        },
+        "right": {
+          "screenSlot": 2,
+          "actorSlot": 0,
+          "character": "坂木（异装） & 恶食大王",
+          "x1": 522,
+          "x2": 1182,
+          "centerX": 854,
+          "domeTip": [972,2036]
+        }
+      }
+    },
+    "slotMap": {
+      "byActorSlot": {
+        "0": {
+          "actorSlot": 0,
+          "uid": 0,
+          "pairId": "10140110000",
+          "name": "坂木（异装） & 恶食大王",
+          "screenPosition": "right",
+          "screenSlot": 2
+        },
+        "1": {
+          "actorSlot": 1,
+          "uid": 1,
+          "pairId": "10245800000",
+          "name": "玛俐 & 长毛巨魔",
+          "screenPosition": "center",
+          "screenSlot": 1
+        },
+        "2": {
+          "actorSlot": 2,
+          "uid": 2,
+          "pairId": "10130410000",
+          "name": "瑟琳娜（26周年） & 甲贺忍蛙",
+          "screenPosition": "left",
+          "screenSlot": 0
+        }
+      },
+      "byScreenSlot": {
+        "0": {
+          "screenSlot": 0,
+          "screenPosition": "left",
+          "actorSlot": 2,
+          "name": "瑟琳娜（26周年） & 甲贺忍蛙"
+        },
+        "1": {
+          "screenSlot": 1,
+          "screenPosition": "center",
+          "actorSlot": 1,
+          "name": "玛俐 & 长毛巨魔"
+        },
+        "2": {
+          "screenSlot": 2,
+          "screenPosition": "right",
+          "actorSlot": 0,
+          "name": "坂木（异装） & 恶食大王"
+        }
+      }
+    },
+    "allySelect": {
+      "description": "Mini-card tap coordinates to expand target ally when another ally is currently expanded. Safe portrait area y=2390 (card spans y=2192..2465).",
+      "byCurrentScreenSlot": {
+        "0": {
+          "1": {
+            "x": 806,
+            "y": 2390,
+            "targetScreenSlot": 1,
+            "targetActorSlot": 1,
+            "name": "玛俐 & 长毛巨魔",
+            "cardBBox": [
+              692,
+              2193,
+              229,
+              272
+            ]
+          },
+          "2": {
+            "x": 1060,
+            "y": 2390,
+            "targetScreenSlot": 2,
+            "targetActorSlot": 0,
+            "name": "坂木（异装） & 恶食大王",
+            "cardBBox": [
+              944,
+              2192,
+              233,
+              273
+            ]
+          }
+        },
+        "1": {
+          "0": {
+            "x": 141,
+            "y": 2390,
+            "targetScreenSlot": 0,
+            "targetActorSlot": 2,
+            "name": "瑟琳娜（26周年） & 甲贺忍蛙",
+            "cardBBox": [
+              26,
+              2192,
+              231,
+              273
+            ]
+          },
+          "2": {
+            "x": 1058,
+            "y": 2390,
+            "targetScreenSlot": 2,
+            "targetActorSlot": 0,
+            "name": "坂木（异装） & 恶食大王",
+            "cardBBox": [
+              940,
+              2189,
+              237,
+              276
+            ]
+          }
+        },
+        "2": {
+          "0": {
+            "x": 140,
+            "y": 2390,
+            "targetScreenSlot": 0,
+            "targetActorSlot": 2,
+            "name": "瑟琳娜（26周年） & 甲贺忍蛙",
+            "cardBBox": [
+              26,
+              2194,
+              228,
+              271
+            ]
+          },
+          "1": {
+            "x": 394,
+            "y": 2390,
+            "targetScreenSlot": 1,
+            "targetActorSlot": 1,
+            "name": "玛俐 & 长毛巨魔",
+            "cardBBox": [
+              280,
+              2194,
+              228,
+              271
+            ]
+          }
+        }
+      },
+      "byCurrentActorSlot": {
+        "0": {
+          "1": {
+            "x": 394,
+            "y": 2390,
+            "note": "Silver(right) -> Leon(center)"
+          },
+          "2": {
+            "x": 140,
+            "y": 2390,
+            "note": "Silver(right) -> Leaf(left)"
+          }
+        },
+        "1": {
+          "0": {
+            "x": 1058,
+            "y": 2390,
+            "note": "Leon(center) -> Silver(right)"
+          },
+          "2": {
+            "x": 141,
+            "y": 2390,
+            "note": "Leon(center) -> Leaf(left)"
+          }
+        },
+        "2": {
+          "0": {
+            "x": 1060,
+            "y": 2390,
+            "note": "Leaf(left) -> Silver(right)"
+          },
+          "1": {
+            "x": 806,
+            "y": 2390,
+            "note": "Leaf(left) -> Leon(center)"
+          }
+        }
+      },
+      "expandedPositionHints": {
+        "0": {
+          "x": 1060,
+          "y": 2390,
+          "note": "阿尔小银 (screen right), valid when Leaf or Leon expanded"
+        },
+        "1": {
+          "x": 600,
+          "y": 2390,
+          "note": "阿尔丹帝 (screen center); when collapsed tap (806,2390) from Leaf or (394,2390) from Silver"
+        },
+        "2": {
+          "x": 140,
+          "y": 2390,
+          "note": "冠军叶子 (screen left), valid when Leon or Silver expanded"
+        }
+      }
+    },
+    "moveSlot": {
+      "buttonLayout": {
+        "1": "top-left (TL)",
+        "2": "top-right (TR)",
+        "3": "bottom-left (BL)",
+        "4": "bottom-right (BR)"
+      },
+      "buttonRadiusPx": 98,
+      "byScreenSlot": {
+        "0": {
+          "screenPosition": "left",
+          "actorSlot": 2,
+          "name": "瑟琳娜（26周年） & 甲贺忍蛙",
+          "1": {
+            "x": 158,
+            "y": 2175,
+            "pos": "TL"
+          },
+          "2": {
+            "x": 534,
+            "y": 2175,
+            "pos": "TR"
+          },
+          "3": {
+            "x": 158,
+            "y": 2394,
+            "pos": "BL"
+          },
+          "4": {
+            "x": 534,
+            "y": 2394,
+            "pos": "BR"
+          },
+          "sync": {
+            "x": 346,
+            "y": 2266
+          }
+        },
+        "1": {
+          "screenPosition": "center",
+          "actorSlot": 1,
+          "name": "玛俐 & 长毛巨魔",
+          "1": {
+            "x": 412,
+            "y": 2175,
+            "pos": "TL"
+          },
+          "2": {
+            "x": 788,
+            "y": 2175,
+            "pos": "TR"
+          },
+          "3": {
+            "x": 412,
+            "y": 2394,
+            "pos": "BL"
+          },
+          "4": {
+            "x": 788,
+            "y": 2394,
+            "pos": "BR"
+          },
+          "sync": {
+            "x": 600,
+            "y": 2266
+          },
+          "maxToggle": {
+            "x": 600,
+            "y": 2436
+          }
+        },
+        "2": {
+          "screenPosition": "right",
+          "actorSlot": 0,
+          "name": "坂木（异装） & 恶食大王",
+          "1": {
+            "x": 666,
+            "y": 2175,
+            "pos": "TL"
+          },
+          "2": {
+            "x": 1042,
+            "y": 2175,
+            "pos": "TR"
+          },
+          "3": {
+            "x": 666,
+            "y": 2394,
+            "pos": "BL"
+          },
+          "4": {
+            "x": 1042,
+            "y": 2394,
+            "pos": "BR"
+          },
+          "sync": {
+            "x": 854,
+            "y": 2266
+          }
+        }
+      },
+      "byActorSlot": {
+        "0": {
+          "name": "坂木（异装） & 恶食大王",
+          "screenPosition": "right",
+          "screenSlot": 2,
+          "1": {
+            "x": 666,
+            "y": 2175,
+            "pos": "TL",
+            "moveId": 254,
+            "moveName": "蓄力",
+            "gaugeBars": 2
+          },
+          "2": {
+            "x": 1042,
+            "y": 2175,
+            "pos": "TR",
+            "moveId": 6094,
+            "moveName": "吞下・暴飲",
+            "gaugeBars": 2
+          },
+          "3": {
+            "x": 666,
+            "y": 2394,
+            "pos": "BL",
+            "moveId": 6095,
+            "moveName": "咬碎・暴食",
+            "gaugeBars": 2
+          },
+          "4": {
+            "x": 1042,
+            "y": 2394,
+            "pos": "BR",
+            "moveId": 11406,
+            "moveName": "慾望無盡",
+            "gaugeBars": 0
+          },
+          "sync": {
+            "x": 854,
+            "y": 2266,
+            "moveId": 108500,
+            "moveName": "滿足無盡慾望之咬碎"
+          }
+        },
+        "1": {
+          "name": "玛俐 & 长毛巨魔",
+          "screenPosition": "center",
+          "screenSlot": 1,
+          "1": {
+            "x": 412,
+            "y": 2175,
+            "pos": "TL",
+            "moveId": 44,
+            "moveName": "咬住",
+            "gaugeBars": 2
+          },
+          "2": {
+            "x": 788,
+            "y": 2175,
+            "pos": "TR",
+            "moveId": 19160,
+            "moveName": "絕佳強化",
+            "gaugeBars": 0
+          },
+          "3": {
+            "x": 412,
+            "y": 2394,
+            "pos": "BL",
+            "moveId": 6181,
+            "moveName": "惡鬼之假跪真撞",
+            "gaugeBars": 2
+          },
+          "4": {
+            "x": 788,
+            "y": 2394,
+            "pos": "BR",
+            "moveId": 12451,
+            "moveName": "我也是背負著很多的！",
+            "gaugeBars": 0
+          },
+          "sync": {
+            "x": 600,
+            "y": 2266,
+            "moveId": 125400,
+            "moveName": "在大家的加油吶喊下獲勝之惡之衝擊"
+          }
+        },
+        "2": {
+          "name": "瑟琳娜（26周年） & 甲贺忍蛙",
+          "screenPosition": "left",
+          "screenSlot": 0,
+          "1": {
+            "x": 158,
+            "y": 2175,
+            "pos": "TL",
+            "moveId": 6225,
+            "moveName": "月光之暗襲要害",
+            "gaugeBars": 4
+          },
+          "2": {
+            "x": 534,
+            "y": 2175,
+            "pos": "TR",
+            "moveId": 6226,
+            "moveName": "飛水手裡劍・疾風",
+            "gaugeBars": 0
+          },
+          "3": {
+            "x": 158,
+            "y": 2394,
+            "pos": "BL",
+            "moveId": 6227,
+            "moveName": "光霞之出奇一擊",
+            "gaugeBars": 1
+          },
+          "4": {
+            "x": 534,
+            "y": 2394,
+            "pos": "BR",
+            "moveId": 11305,
+            "moveName": "我絕對會贏的！",
+            "gaugeBars": 0
+          },
+          "sync": {
+            "x": 346,
+            "y": 2266,
+            "moveId": 65500,
+            "moveName": "華麗地出其不意之暗襲要害"
+          }
+        }
+      }
+    },
+    "syncMove": {
+      "0": {
+        "x": 854,
+        "y": 2266,
+        "screenPosition": "right",
+        "name": "坂木（异装） & 恶食大王"
+      },
+      "1": {
+        "x": 600,
+        "y": 2266,
+        "screenPosition": "center",
+        "name": "玛俐 & 长毛巨魔"
+      },
+      "2": {
+        "x": 346,
+        "y": 2266,
+        "screenPosition": "left",
+        "name": "瑟琳娜（26周年） & 甲贺忍蛙"
+      }
+    },
+    "maxMove": {
+      "ownerActorSlot": 1,
+      "ownerScreenSlot": 1,
+      "ownerName": "阿尔丹帝 & 喷火龙",
+      "requiresTwoTaps": true,
+      "toggleBtn": {
+        "x": 600,
+        "y": 2436,
+        "label": "拍组极巨化",
+        "bbox": [
+          508,
+          2365,
+          184,
+          133
+        ]
+      },
+      "subPanelWaitMs": 350,
+      "subMoves": {
+        "1": {
+          "x": 412,
+          "y": 2175,
+          "pos": "TL",
+          "moveId": 7047,
+          "moveName": "超极巨地狱灭焰",
+          "sourceMove": "炼狱",
+          "note": "Verified on m_238.5s.png (recommended tap target)"
+        },
+        "2": {
+          "x": 788,
+          "y": 2175,
+          "pos": "TR",
+          "moveId": 7039,
+          "moveName": "极巨防壁",
+          "sourceMove": "守住",
+          "target": "ally_single"
+        },
+        "3": {
+          "x": 412,
+          "y": 2394,
+          "pos": "BL",
+          "moveId": 7047,
+          "moveName": "超极巨地狱灭焰",
+          "sourceMove": "大字爆炎・神火"
+        },
+        "4": {
+          "x": 788,
+          "y": 2394,
+          "pos": "BR",
+          "moveName": null,
+          "note": "Empty slot"
+        }
+      },
+      "backBtn": {
+        "x": 600,
+        "y": 2436,
+        "label": "返回"
+      }
+    },
+    "enemyTarget": {
+      "L": {
+        "x": 376,
+        "y": 755,
+        "label": "左敌 (肋骨海龟)",
+        "bodyBBox": [
+          325,
+          715,
+          103,
+          97
+        ]
+      },
+      "C": {
+        "x": 618,
+        "y": 718,
+        "label": "中敌 (始祖大鸟)",
+        "bodyBBox": [
+          530,
+          660,
+          170,
+          115
+        ]
+      },
+      "R": {
+        "x": 856,
+        "y": 752,
+        "label": "右敌 (庞岩怪)",
+        "bodyBBox": [
+          790,
+          700,
+          130,
+          115
+        ]
+      },
+      "enemy_L": {
+        "x": 376,
+        "y": 755
+      },
+      "enemy_C": {
+        "x": 618,
+        "y": 718
+      },
+      "enemy_R": {
+        "x": 856,
+        "y": 752
+      }
+    },
+    "allyHealTarget": {
+      "opensModal": true,
+      "modalTitle": "要用在哪對拍組上？",
+      "modalWaitMs": 320,
+      "byScreenSlot": {
+        "0": {
+          "x": 319,
+          "y": 2304,
+          "label": "左翼 (瑟琳娜（26周年） & 甲贺忍蛙)",
+          "cardBBox": [
+            196,
+            2162,
+            246,
+            284
+          ]
+        },
+        "1": {
+          "x": 602,
+          "y": 2304,
+          "label": "中锋 (玛俐 & 长毛巨魔)",
+          "cardBBox": [
+            480,
+            2162,
+            244,
+            284
+          ]
+        },
+        "2": {
+          "x": 885,
+          "y": 2304,
+          "label": "右翼 (坂木（异装） & 恶食大王)",
+          "cardBBox": [
+            762,
+            2162,
+            246,
+            284
+          ]
+        }
+      },
+      "byActorSlot": {
+        "0": {
+          "x": 885,
+          "y": 2304,
+          "label": "右翼 (坂木（异装） & 恶食大王)",
+          "screenPosition": "right"
+        },
+        "1": {
+          "x": 602,
+          "y": 2304,
+          "label": "中锋 (玛俐 & 长毛巨魔)",
+          "screenPosition": "center"
+        },
+        "2": {
+          "x": 319,
+          "y": 2304,
+          "label": "左翼 (瑟琳娜（26周年） & 甲贺忍蛙)",
+          "screenPosition": "left"
+        }
+      },
+      "ally_0": {
+        "x": 885,
+        "y": 2304,
+        "note": "坂木（异装） & 恶食大王"
+      },
+      "ally_1": {
+        "x": 602,
+        "y": 2304,
+        "note": "玛俐 & 长毛巨魔"
+      },
+      "ally_2": {
+        "x": 319,
+        "y": 2304,
+        "note": "瑟琳娜（26周年） & 甲贺忍蛙"
+      },
+      "cancelBtn": {
+        "x": 81,
+        "y": 2576,
+        "label": "返回"
+      }
+    },
+    "topBar": {
+      "pauseBtn": {
+        "x": 73,
+        "y": 208,
+        "bbox": [
+          25,
+          158,
+          96,
+          81
+        ],
+        "rgbLive": [
+          122,
+          167,
+          180
+        ],
+        "rgbPaused": [
+          26,
+          61,
+          85
+        ]
+      },
+      "speedBtn": {
+        "x": 882,
+        "y": 184,
+        "bbox": [
+          780,
+          120,
+          184,
+          97
+        ],
+        "rgb3x": [
+          123,
+          176,
+          174
+        ]
+      },
+      "autoBtn": {
+        "x": 1096,
+        "y": 190,
+        "bbox": [
+          1016,
+          156,
+          159,
+          67
+        ],
+        "rgbOff": [
+          144,
+          198,
+          201
+        ]
+      }
+    },
+    "timing3xMs": {
+      "comment": "Measured directly from Screenrecorder-2026-12-20-23-00-34-35.mp4 (3x speed, pause spans excluded: 49.9-59.8s, 93.5-94.0s, 104.3-104.8s, 130.1-132.0s, 150.8-155.8s).",
+      "pauseSpansExcludedSec": [
+        [
+          49.9,
+          59.8
+        ],
+        [
+          93.5,
+          94.0
+        ],
+        [
+          104.3,
+          104.8
+        ],
+        [
+          130.1,
+          132.0
+        ],
+        [
+          150.8,
+          155.8
+        ]
+      ],
+      "openingPassiveSettlingMs": 3200,
+      "allySwitchDelayMs": 220,
+      "enemyTargetTapDelayMs": 200,
+      "potionModalOpenDelayMs": 320,
+      "maxSubPanelOpenDelayMs": 350,
+      "playerNormalMoveTapGapMs": 550,
+      "normalMoveExecAnimMs": 1350,
+      "statusOrTrainerMoveAnimMs": 1150,
+      "enemyNormalMoveAnimMs": 1450,
+      "roundQueueToNextRoundMs": 4200,
+      "syncCutscenePlayerMs": 3250,
+      "syncCutsceneRangeMs": [3000,3500],
+      "syncCutsceneEnemyMs": 3250,
+      "maxMoveCutsceneMs": 5000,
+      "exSunDeployExtraMs": 800,
+      "flinchOrPassiveBannerExtraMs": 450,
+      "observedSyncTimestampsSec": {
+        "silverS1": [
+          35.25,
+          38.25
+        ],
+        "leafS2_withBriefPause": [
+          93.0,
+          97.5
+        ],
+        "leonS3": [
+          135.0,
+          138.25
+        ],
+        "enemySync1": [
+          196.0,
+          199.25
+        ],
+        "enemySync2AndMax": [
+          236.0,
+          241.0
+        ]
+      },
+      "recommendedScriptDefaults": {
+        "waitBeforeSyncMs": 450,
+        "waitAfterSyncMs": 3800,
+        "waitAfterMaxMs": 5200,
+        "waitAfterSlot1NormalMs": 450,
+        "waitAfterSlot2NormalMs": 450,
+        "waitAfterSlot3RoundEndMs": 4000,
+        "waitAfterEnemySyncRoundMs": 4200
+      }
+    }
+  },
+  "visionRois": {
+    "battleActive": {
+      "description": "True when bottom gauge bezel/cyan bar is visible AND top-left pause button is not darkened by pause modal. Verified 15/15.",
+      "pauseBtnProbe": {
+        "x": 60,
+        "y": 195,
+        "w": 26,
+        "h": 25,
+        "liveRgb": [
+          122,
+          167,
+          180
+        ],
+        "pausedRgb": [
+          26,
+          61,
+          85
+        ],
+        "minMean": 95
+      },
+      "gaugeBarRegion": {
+        "x": 186,
+        "y": 2576,
+        "w": 824,
+        "h": 63,
+        "cyanRatioMin": 0.3,
+        "liveRatioRange": [
+          0.85,
+          0.88
+        ],
+        "animRatio": 0.0
+      }
+    },
+    "expandedSlot": {
+      "description": "Chroma-agnostic dome top probes (works on Fire/pink AND Ice/cyan bubbles). Check selectAllyModal first, then maxSubPanel, then these 3 strips: L&!R -> 0, R&!L -> 2, C&!L&!R -> 1. Verified 15/15.",
+      "left": {
+        "x": 120,
+        "y": 2062,
+        "w": 50,
+        "h": 14
+      },
+      "center": {
+        "x": 575,
+        "y": 2055,
+        "w": 50,
+        "h": 14
+      },
+      "right": {
+        "x": 1030,
+        "y": 2062,
+        "w": 50,
+        "h": 14
+      },
+      "rule": "max(r,g,b) > 175 && (max(r,g,b) - min(r,g,b)) > 38"
+    },
+    "selectAllyModal": {
+      "description": "Teal header bar of '要用在哪對拍組上？' Potion modal. Check BEFORE battleActive gaugeBar because modal dims the gauge behind it.",
+      "x": 350,
+      "y": 2050,
+      "w": 500,
+      "h": 30,
+      "sampleRgb": [
+        62,
+        118,
+        130
+      ],
+      "rule": "b > 100 && g > 90 && r < 90 && (b - r) > 40"
+    },
+    "maxSubPanel": {
+      "description": "Dark interior of 拍组极巨化 sub-move panel (where Sync hex normally sits).",
+      "x": 520,
+      "y": 2150,
+      "w": 160,
+      "h": 200,
+      "sampleRgb": [
+        51,
+        51,
+        51
+      ],
+      "rule": "max(r,g,b) < 85 && gaugeBar.cyanRatio >= 0.30"
+    },
+    "syncReady": {
+      "description": "Rainbow interior hue detector inside [cx-62, 2234, 124, 78] (strictly below top Physical/Special badge y<=2233 and above Leaf dark-blue hat y>=2330). Replaces 12-pt ring which false-triggered Silver at BC=6/2 via Physical red/yellow icon at k=8,9,10. Verified 19/19 (250x gap): BC=0 ready lime=0.232..0.260, viol=0.120..0.152 vs all 16 BC=1..9 wait frames lime=0.000..0.001, viol=0.000..0.001.",
+      "interiorOffset": {
+        "dx": -62,
+        "y": 2234,
+        "w": 124,
+        "h": 78
+      },
+      "limeRule": "g >= r - 6 && (g - b) >= 28 && g >= 135",
+      "limeMinFrac": 0.06,
+      "violetRule": "(b - g) >= 22 && (r - g) >= 15 && b >= 130",
+      "violetMinFrac": 0.04,
+      "byScreenSlot": {
+        "0": {
+          "cx": 346,
+          "cy": 2266,
+          "interiorBox": {
+            "x": 284,
+            "y": 2234,
+            "w": 124,
+            "h": 78
+          },
+          "digitBox": {
+            "x": 332,
+            "y": 2334,
+            "w": 28,
+            "h": 34,
+            "note": "Leaf dark-blue hat poisons darkBlueFrac=0.294; do NOT use!"
+          }
+        },
+        "1": {
+          "cx": 600,
+          "cy": 2266,
+          "interiorBox": {
+            "x": 538,
+            "y": 2234,
+            "w": 124,
+            "h": 78
+          },
+          "digitBox": {
+            "x": 586,
+            "y": 2334,
+            "w": 28,
+            "h": 34
+          }
+        },
+        "2": {
+          "cx": 854,
+          "cy": 2266,
+          "interiorBox": {
+            "x": 792,
+            "y": 2234,
+            "w": 124,
+            "h": 78
+          },
+          "digitBox": {
+            "x": 840,
+            "y": 2334,
+            "w": 28,
+            "h": 34
+          }
+        }
+      },
+      "miniCardStarburst": {
+        "description": "Collapsed mini-card BC=0 golden-white burst (70x70 box around (cx, 2260)): ready white=0.185..0.244 & gold=0.427..0.431 vs BC>=1 white=0.000..0.069 & gold=0.000..0.091.",
+        "halfPx": 35,
+        "cy": 2260,
+        "whiteMinFrac": 0.12,
+        "goldMinFrac": 0.25
+      },
+      "rule": "Inside interiorBox (cx-62, 2234, 124x78): limeFrac >= 0.06 && violetFrac >= 0.04. NEVER confirm Sync from !syncReady unless syncReady was true before tap (or cutscene appeared)."
+    },
+    "gaugeBars": {
+      "description": "6 gauge segments sampled at right-inner quarter (cx+42, y=2607) so charging segments stay dark until ~80%+ filled. Separators at x=181,320,459,598,737,875,1015.",
+      "y": 2607,
+      "segmentHeightRange": [2576,2639],
+      "litRgb": [
+        53,
+        214,
+        244
+      ],
+      "darkRgb": [
+        45,
+        109,
+        129
+      ],
+      "chargingMidRgb": [
+        46,
+        165,
+        159
+      ],
+      "litRule": "g >= 180 && b >= 200 (equivalently V >= 0.78)",
+      "bars": [
+        {
+          "bar": 1,
+          "x": 292,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 250
+        },
+        {
+          "bar": 2,
+          "x": 432,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 390
+        },
+        {
+          "bar": 3,
+          "x": 570,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 528
+        },
+        {
+          "bar": 4,
+          "x": 709,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 667
+        },
+        {
+          "bar": 5,
+          "x": 848,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 806
+        },
+        {
+          "bar": 6,
+          "x": 987,
+          "y": 2607,
+          "w": 10,
+          "h": 10,
+          "centerX": 945
+        }
+      ]
+    },
+    "enemyBcBadge": {
+      "x": 410,
+      "y": 580,
+      "w": 72,
+      "h": 92,
+      "digitBox": {
+        "x": 434,
+        "y": 636,
+        "w": 30,
+        "h": 38
+      }
+    },
+    "enemyBcZero": {
+      "x": 434,
+      "y": 636,
+      "w": 30,
+      "h": 38,
+      "sampleRgb": [
+        249,
+        234,
+        181
+      ],
+      "darkTealFrac": 0.0,
+      "brightGoldFrac": 0.779,
+      "rule": "brightGoldFrac (r>235 && g>220) >= 0.55 && darkTealFrac (b>95 && g>70 && r<70) <= 0.02"
+    },
+    "enemyBcOne": {
+      "x": 434,
+      "y": 636,
+      "w": 30,
+      "h": 38,
+      "sampleRgb": [
+        186,
+        202,
+        183
+      ],
+      "darkTealFrac": 0.089,
+      "brightGoldFrac": 0.372,
+      "limitation": "BC=1/2/3 all share the golden aura rays under EX Sun (brightGoldFrac 0.34-0.37, darkTealFrac 0.09-0.12). Color-only matching cannot separate BC=1 from BC=2/3 reliably; VisionGate should combine template/stroke width (narrow '1' centered at x=444..456) OR prompt/track enemy BC turn count / graceful timeout fallback.",
+      "samplesByBc": {
+        "6": {
+          "digRgb": [
+            134,
+            153,
+            160
+          ],
+          "darkTealFrac": 0.139,
+          "brightGoldFrac": 0.034
+        },
+        "5": {
+          "digRgb": [
+            128,
+            150,
+            159
+          ],
+          "darkTealFrac": 0.145,
+          "brightGoldFrac": 0.016
+        },
+        "3": {
+          "digRgb": [
+            179,
+            198,
+            181
+          ],
+          "darkTealFrac": 0.111,
+          "brightGoldFrac": 0.338
+        },
+        "2": {
+          "digRgb": [
+            178,
+            199,
+            181
+          ],
+          "darkTealFrac": 0.119,
+          "brightGoldFrac": 0.363
+        },
+        "1": {
+          "digRgb": [
+            186,
+            202,
+            183
+          ],
+          "darkTealFrac": 0.089,
+          "brightGoldFrac": 0.372
+        },
+        "0": {
+          "digRgb": [
+            249,
+            234,
+            181
+          ],
+          "darkTealFrac": 0.0,
+          "brightGoldFrac": 0.779
+        }
+      }
+    },
+    "moveUsable": {
+      "description": "Lower-left inner patch (mx-58..mx-26, my+32..my+52) safely clear of move titles and X/Y MP counters. Zero overlap between ready (V>=0.49) and dim/0-MP (V<=0.38). Caveat: X-chain locked Buddy moves (moveSlot 3) reflect bright silver chains (~V=0.55, S=0.10), so also check saturation S >= 0.25 or inner-corner low-V for locked Buddy moves.",
+      "probeOffset": {
+        "dx1": -58,
+        "dy1": 32,
+        "dx2": -26,
+        "dy2": 52,
+        "w": 32,
+        "h": 20
+      },
+      "readyMinV": 0.45,
+      "dimMaxV": 0.4,
+      "observedReadyV": {
+        "leaf_leer_normal": {
+          "V": 0.49,
+          "S": 0.05
+        },
+        "leaf_potion": {
+          "V": 0.63,
+          "S": 0.41
+        },
+        "leaf_b_flare_blitz": {
+          "V": 0.77,
+          "S": 0.66
+        },
+        "leaf_tm": {
+          "V": 0.62,
+          "S": 0.42
+        },
+        "leon_inferno": {
+          "V": 0.7,
+          "S": 0.69
+        },
+        "leon_protect_normal": {
+          "V": 0.54,
+          "S": 0.04
+        },
+        "leon_b_fire_blast_unlocked": {
+          "V": 0.64,
+          "S": 0.53
+        }
+      },
+      "observedDimOrSpentV": {
+        "queued_or_waiting_moves": [
+          0.29,
+          0.38
+        ],
+        "leon_tm_spent_0_1": {
+          "V": 0.37,
+          "S": 0.55
+        }
+      },
+      "observedBuddyXChainLock": {
+        "leon_6091_locked_r01": {
+          "V": 0.55,
+          "S": 0.1,
+          "note": "Bright silver X-chain elevates V above 0.45; require S >= 0.25 on Buddy slots!"
+        }
+      },
+      "byScreenSlot": {
+        "0": {
+          "1": {
+            "x": 100,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "2": {
+            "x": 476,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "3": {
+            "x": 100,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          },
+          "4": {
+            "x": 476,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          }
+        },
+        "1": {
+          "1": {
+            "x": 354,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "2": {
+            "x": 730,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "3": {
+            "x": 354,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          },
+          "4": {
+            "x": 730,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          }
+        },
+        "2": {
+          "1": {
+            "x": 608,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "2": {
+            "x": 984,
+            "y": 2207,
+            "w": 32,
+            "h": 20
+          },
+          "3": {
+            "x": 608,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          },
+          "4": {
+            "x": 984,
+            "y": 2426,
+            "w": 32,
+            "h": 20
+          }
+        }
+      }
+    },
+    "targetRing": {
+      "description": "Curved bracket under selected enemy (cycles white/cyan animation). Sample bottom-left arc around Center enemy feet.",
+      "center": {
+        "x": 540,
+        "y": 755,
+        "w": 45,
+        "h": 35,
+        "whiteFracActive": 0.175,
+        "cyanFracActive": 0.158,
+        "inactiveFrac": 0.0
+      },
+      "left": {
+        "x": 300,
+        "y": 775,
+        "w": 45,
+        "h": 35
+      },
+      "right": {
+        "x": 780,
+        "y": 775,
+        "w": 45,
+        "h": 35
+      },
+      "rule": "whiteFrac (r,g,b>220) >= 0.08 || cyanFrac (b>180 && g>160 && r<140) >= 0.08"
+    },
+    "nextQueue": {
+      "description": "Right-side NEXT action queue (verified 10/10 exact totalQueued 0..4 on nq_u2/f15/m193/f30/e3s/f18/f180/f210/m34/u1). Starts at x=920..1176 (skips category icon x=868..914 & Ho-Oh crest). Row pitch=40px. baseTeal>=0.25 blocks Ho-Oh red wings.",
+      "headerBox": {
+        "x": 852,
+        "y": 1046,
+        "w": 84,
+        "h": 28
+      },
+      "baseTealRule": "(b-r)>=28 && (g-r)>=20 && r<=115 && b>=80 && b<=165",
+      "cyanAllyRule": "r<=105 && g>=150 && b>=180 && (b-r)>=85",
+      "redEnemyRule": "r>=175 && (r-b)>=85 && (r-g)>=85",
+      "minBaseTealFrac": 0.25,
+      "minOccupiedFrac": 0.38,
+      "enemyRedMinFrac": 0.022,
+      "rows": [
+        {
+          "row": 0,
+          "x": 920,
+          "y": 1076,
+          "w": 256,
+          "h": 32
+        },
+        {
+          "row": 1,
+          "x": 920,
+          "y": 1116,
+          "w": 256,
+          "h": 32
+        },
+        {
+          "row": 2,
+          "x": 920,
+          "y": 1156,
+          "w": 256,
+          "h": 32
+        },
+        {
+          "row": 3,
+          "x": 920,
+          "y": 1196,
+          "w": 256,
+          "h": 32
+        }
+      ],
+      "rule": "Row occupied iff baseTeal>=0.25 && (baseTeal+cyan+red)>=0.38; ENEMY if (red>=0.022 && red>cyan) else ALLY. Verified 19/19 rows (incl. short enemy status 力量強化G rc=0.024,cc=0.00)."
+    }
+  },
+  "steps": [
+    {
+      "step": 1,
+      "round": 1,
+      "slotInRound": 1,
+      "label": "王「蓄力」(双防+3&加速)",
+      "actorSlot": 0,
+      "moveId": 254,
+      "moveName": "蓄力",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 6500,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 1,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到王(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点王「蓄力」(双防+3&加速)"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "round": 1,
+      "slotInRound": 2,
+      "label": "巨「咬住」(留假跪真撞物增!)",
+      "actorSlot": 1,
+      "moveId": 44,
+      "moveName": "咬住",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 1,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到巨(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点巨「咬住」(留假跪真撞物增!)"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "round": 1,
+      "slotInRound": 3,
+      "label": "瑟「我絕對會贏的！」",
+      "actorSlot": 2,
+      "moveId": 11305,
+      "moveName": "我絕對會贏的！",
+      "moveType": "normal",
+      "moveSlot": 4,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 1,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到瑟(left)"
+        },
+        {
+          "action": "tap",
+          "x": 534,
+          "y": 2394,
+          "x2": 534,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点瑟「我絕對會贏的！」"
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "round": 2,
+      "slotInRound": 1,
+      "label": "王「蓄力」(双防+6)",
+      "actorSlot": 0,
+      "moveId": 254,
+      "moveName": "蓄力",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 1,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到王(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点王「蓄力」(双防+6)"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "round": 2,
+      "slotInRound": 2,
+      "label": "瑟「月光之暗襲要害」",
+      "actorSlot": 2,
+      "moveId": 6225,
+      "moveName": "月光之暗襲要害",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 1,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到瑟(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点瑟「月光之暗襲要害」"
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "round": 2,
+      "slotInRound": 3,
+      "label": "[S1] 王拍组招式(+2气魄&补回血)",
+      "actorSlot": 0,
+      "moveId": 108500,
+      "moveName": "滿足無盡慾望之咬碎",
+      "moveType": "sync",
+      "moveSlot": 0,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 3800,
+      "gaugeCost": 0,
+      "waitCondition": "sync_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到王(right)"
+        },
+        {
+          "action": "tap",
+          "x": 854,
+          "y": 2266,
+          "x2": 854,
+          "y2": 2266,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点[S1] 王拍组招式(+2气魄&补回血)"
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "round": 3,
+      "slotInRound": 1,
+      "label": "瑟「月光之暗襲要害」(留6227续EX!)",
+      "actorSlot": 2,
+      "moveId": 6225,
+      "moveName": "月光之暗襲要害",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到瑟(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点瑟「月光之暗襲要害」(留6227续EX!)"
+        }
+      ]
+    },
+    {
+      "step": 8,
+      "round": 3,
+      "slotInRound": 2,
+      "label": "巨「咬住」",
+      "actorSlot": 1,
+      "moveId": 44,
+      "moveName": "咬住",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到巨(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点巨「咬住」"
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "round": 3,
+      "slotInRound": 3,
+      "label": "王「蓄力」",
+      "actorSlot": 0,
+      "moveId": 254,
+      "moveName": "蓄力",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到王(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点王「蓄力」"
+        }
+      ]
+    },
+    {
+      "step": 10,
+      "round": 4,
+      "slotInRound": 1,
+      "label": "瑟「月光之暗襲要害」",
+      "actorSlot": 2,
+      "moveId": 6225,
+      "moveName": "月光之暗襲要害",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到瑟(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点瑟「月光之暗襲要害」"
+        }
+      ]
+    },
+    {
+      "step": 11,
+      "round": 4,
+      "slotInRound": 2,
+      "label": "巨「咬住」",
+      "actorSlot": 1,
+      "moveId": 44,
+      "moveName": "咬住",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到巨(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点巨「咬住」"
+        }
+      ]
+    },
+    {
+      "step": 12,
+      "round": 4,
+      "slotInRound": 3,
+      "label": "王「慾望無盡」(0G&附带回复)",
+      "actorSlot": 0,
+      "moveId": 11406,
+      "moveName": "慾望無盡",
+      "moveType": "normal",
+      "moveSlot": 4,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到王(right)"
+        },
+        {
+          "action": "tap",
+          "x": 1042,
+          "y": 2394,
+          "x2": 1042,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点王「慾望無盡」(0G&附带回复)"
+        }
+      ]
+    },
+    {
+      "step": 13,
+      "round": 5,
+      "slotInRound": 1,
+      "label": "瑟「月光之暗襲要害」",
+      "actorSlot": 2,
+      "moveId": 6225,
+      "moveName": "月光之暗襲要害",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到瑟(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点瑟「月光之暗襲要害」"
+        }
+      ]
+    },
+    {
+      "step": 14,
+      "round": 5,
+      "slotInRound": 2,
+      "label": "巨「咬住」",
+      "actorSlot": 1,
+      "moveId": 44,
+      "moveName": "咬住",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到巨(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点巨「咬住」"
+        }
+      ]
+    },
+    {
+      "step": 15,
+      "round": 5,
+      "slotInRound": 3,
+      "label": "王「蓄力」",
+      "actorSlot": 0,
+      "moveId": 254,
+      "moveName": "蓄力",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到王(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点王「蓄力」"
+        }
+      ]
+    },
+    {
+      "step": 16,
+      "round": 6,
+      "slotInRound": 1,
+      "label": "瑟「飛水手裡劍・疾風」(叠物增)",
+      "actorSlot": 2,
+      "moveId": 6226,
+      "moveName": "飛水手裡劍・疾風",
+      "moveType": "normal",
+      "moveSlot": 2,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到瑟(left)"
+        },
+        {
+          "action": "tap",
+          "x": 534,
+          "y": 2175,
+          "x2": 534,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点瑟「飛水手裡劍・疾風」(叠物增)"
+        }
+      ]
+    },
+    {
+      "step": 17,
+      "round": 6,
+      "slotInRound": 2,
+      "label": "巨「惡鬼之假跪真撞」#1(物增+2&降防)",
+      "actorSlot": 1,
+      "moveId": 6181,
+      "moveName": "惡鬼之假跪真撞",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到巨(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点巨「惡鬼之假跪真撞」#1(物增+2&降防)"
+        }
+      ]
+    },
+    {
+      "step": 18,
+      "round": 6,
+      "slotInRound": 3,
+      "label": "王「蓄力」",
+      "actorSlot": 0,
+      "moveId": 254,
+      "moveName": "蓄力",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到王(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点王「蓄力」"
+        }
+      ]
+    },
+    {
+      "step": 19,
+      "round": 7,
+      "slotInRound": 1,
+      "label": "巨「我也是背負著很多的！」→瑟(EX恶领域!)",
+      "actorSlot": 1,
+      "moveId": 12451,
+      "moveName": "我也是背負著很多的！",
+      "moveType": "potion",
+      "moveSlot": 4,
+      "target": "ally_2",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到巨(center)"
+        },
+        {
+          "action": "tap",
+          "x": 788,
+          "y": 2394,
+          "x2": 788,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 320,
+          "comment": "点我也是背負著很多的！，等待选人弹窗"
+        },
+        {
+          "action": "tap",
+          "x": 319,
+          "y": 2304,
+          "x2": 319,
+          "y2": 2304,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "选择目标：瑟琳娜甲贺忍蛙(3号位)(left)"
+        }
+      ]
+    },
+    {
+      "step": 20,
+      "round": 7,
+      "slotInRound": 2,
+      "label": "[S2] 瑟拍组招式(Mega+恶抵抗-1+续EX)",
+      "actorSlot": 2,
+      "moveId": 65500,
+      "moveName": "華麗地出其不意之暗襲要害",
+      "moveType": "sync",
+      "moveSlot": 0,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 3800,
+      "gaugeCost": 0,
+      "waitCondition": "sync_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到瑟(left)"
+        },
+        {
+          "action": "tap",
+          "x": 346,
+          "y": 2266,
+          "x2": 346,
+          "y2": 2266,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点[S2] 瑟拍组招式(Mega+恶抵抗-1+续EX)"
+        }
+      ]
+    },
+    {
+      "step": 21,
+      "round": 7,
+      "slotInRound": 3,
+      "label": "王「蓄力」",
+      "actorSlot": 0,
+      "moveId": 254,
+      "moveName": "蓄力",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到王(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点王「蓄力」"
+        }
+      ]
+    },
+    {
+      "step": 22,
+      "round": 8,
+      "slotInRound": 1,
+      "label": "巨「超極巨睡魔降臨」(续EX恶&回绝佳PP!)",
+      "actorSlot": 1,
+      "moveId": 7054,
+      "moveName": "超極巨睡魔降臨",
+      "moveType": "max",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 4800,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到巨(center)"
+        },
+        {
+          "action": "tap",
+          "x": 600,
+          "y": 2436,
+          "x2": 600,
+          "y2": 2436,
+          "durationMs": 60,
+          "delayAfterMs": 350,
+          "comment": "展开拍组极巨化面板"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点巨「超極巨睡魔降臨」(续EX恶&回绝佳PP!)"
+        }
+      ]
+    },
+    {
+      "step": 23,
+      "round": 8,
+      "slotInRound": 2,
+      "label": "王「吞下・暴飲」#1(全队60%大回血!)",
+      "actorSlot": 0,
+      "moveId": 6094,
+      "moveName": "吞下・暴飲",
+      "moveType": "normal",
+      "moveSlot": 2,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到王(right)"
+        },
+        {
+          "action": "tap",
+          "x": 1042,
+          "y": 2175,
+          "x2": 1042,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点王「吞下・暴飲」#1(全队60%大回血!)"
+        }
+      ]
+    },
+    {
+      "step": 24,
+      "round": 8,
+      "slotInRound": 3,
+      "label": "瑟「光霞之出奇一擊」(续EX恶+78万AOE!)",
+      "actorSlot": 2,
+      "moveId": 6227,
+      "moveName": "光霞之出奇一擊",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 1,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到瑟(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2394,
+          "x2": 158,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点瑟「光霞之出奇一擊」(续EX恶+78万AOE!)"
+        }
+      ]
+    },
+    {
+      "step": 25,
+      "round": 8,
+      "slotInRound": 4,
+      "label": "巨「惡鬼之假跪真撞」#2(物增+2!)",
+      "actorSlot": 1,
+      "moveId": 6181,
+      "moveName": "惡鬼之假跪真撞",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到巨(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点巨「惡鬼之假跪真撞」#2(物增+2!)"
+        }
+      ]
+    },
+    {
+      "step": 26,
+      "round": 9,
+      "slotInRound": 1,
+      "label": "瑟「飛水手裡劍・迅雷」(0G保物增)",
+      "actorSlot": 2,
+      "moveId": 6231,
+      "moveName": "飛水手裡劍・迅雷",
+      "moveType": "normal",
+      "moveSlot": 2,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到瑟(left)"
+        },
+        {
+          "action": "tap",
+          "x": 534,
+          "y": 2175,
+          "x2": 534,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点瑟「飛水手裡劍・迅雷」(0G保物增)"
+        }
+      ]
+    },
+    {
+      "step": 27,
+      "round": 9,
+      "slotInRound": 2,
+      "label": "王「蓄力」",
+      "actorSlot": 0,
+      "moveId": 254,
+      "moveName": "蓄力",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到王(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点王「蓄力」"
+        }
+      ]
+    },
+    {
+      "step": 28,
+      "round": 9,
+      "slotInRound": 3,
+      "label": "巨「惡鬼之假跪真撞」#3(满Def-6&物增+4!)",
+      "actorSlot": 1,
+      "moveId": 6181,
+      "moveName": "惡鬼之假跪真撞",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到巨(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点巨「惡鬼之假跪真撞」#3(满Def-6&物增+4!)"
+        }
+      ]
+    },
+    {
+      "step": 29,
+      "round": 10,
+      "slotInRound": 1,
+      "label": "王「蓄力」(BC=0)",
+      "actorSlot": 0,
+      "moveId": 254,
+      "moveName": "蓄力",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到王(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点王「蓄力」(BC=0)"
+        }
+      ]
+    },
+    {
+      "step": 30,
+      "round": 10,
+      "slotInRound": 2,
+      "label": "[S3] 巨拍组招式(SB=6+续EX恶)",
+      "actorSlot": 1,
+      "moveId": 125400,
+      "moveName": "在大家的加油吶喊下獲勝之惡之衝擊",
+      "moveType": "sync",
+      "moveSlot": 0,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 3800,
+      "gaugeCost": 0,
+      "waitCondition": "sync_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到巨(center)"
+        },
+        {
+          "action": "tap",
+          "x": 600,
+          "y": 2266,
+          "x2": 600,
+          "y2": 2266,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点[S3] 巨拍组招式(SB=6+续EX恶)"
+        }
+      ]
+    },
+    {
+      "step": 31,
+      "round": 10,
+      "slotInRound": 3,
+      "label": "瑟「光霞之出奇一擊」(127万AOE核爆!)",
+      "actorSlot": 2,
+      "moveId": 6227,
+      "moveName": "光霞之出奇一擊",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 1,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到瑟(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2394,
+          "x2": 158,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点瑟「光霞之出奇一擊」(127万AOE核爆!)"
+        }
+      ]
+    },
+    {
+      "step": 32,
+      "round": 11,
+      "slotInRound": 1,
+      "label": "王「吞下・暴飲」#2(全队60%大回血!)",
+      "actorSlot": 0,
+      "moveId": 6094,
+      "moveName": "吞下・暴飲",
+      "moveType": "normal",
+      "moveSlot": 2,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到王(right)"
+        },
+        {
+          "action": "tap",
+          "x": 1042,
+          "y": 2175,
+          "x2": 1042,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点王「吞下・暴飲」#2(全队60%大回血!)"
+        }
+      ]
+    },
+    {
+      "step": 33,
+      "round": 11,
+      "slotInRound": 2,
+      "label": "瑟「月光之暗襲要害」",
+      "actorSlot": 2,
+      "moveId": 6225,
+      "moveName": "月光之暗襲要害",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到瑟(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点瑟「月光之暗襲要害」"
+        }
+      ]
+    },
+    {
+      "step": 34,
+      "round": 11,
+      "slotInRound": 3,
+      "label": "巨「咬住」(快动画保EX场!)",
+      "actorSlot": 1,
+      "moveId": 44,
+      "moveName": "咬住",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到巨(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点巨「咬住」(快动画保EX场!)"
+        }
+      ]
+    },
+    {
+      "step": 35,
+      "round": 12,
+      "slotInRound": 1,
+      "label": "瑟「月光之暗襲要害」",
+      "actorSlot": 2,
+      "moveId": 6225,
+      "moveName": "月光之暗襲要害",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到瑟(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点瑟「月光之暗襲要害」"
+        }
+      ]
+    },
+    {
+      "step": 36,
+      "round": 12,
+      "slotInRound": 2,
+      "label": "王「蓄力」",
+      "actorSlot": 0,
+      "moveId": 254,
+      "moveName": "蓄力",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到王(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点王「蓄力」"
+        }
+      ]
+    },
+    {
+      "step": 37,
+      "round": 12,
+      "slotInRound": 3,
+      "label": "巨「咬住」(快动画保EX场!)",
+      "actorSlot": 1,
+      "moveId": 44,
+      "moveName": "咬住",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到巨(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点巨「咬住」(快动画保EX场!)"
+        }
+      ]
+    },
+    {
+      "step": 38,
+      "round": 13,
+      "slotInRound": 1,
+      "label": "瑟「月光之暗襲要害」",
+      "actorSlot": 2,
+      "moveId": 6225,
+      "moveName": "月光之暗襲要害",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到瑟(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点瑟「月光之暗襲要害」"
+        }
+      ]
+    },
+    {
+      "step": 39,
+      "round": 13,
+      "slotInRound": 2,
+      "label": "王「咬碎・暴食」(满EX恶核爆!)",
+      "actorSlot": 0,
+      "moveId": 6095,
+      "moveName": "咬碎・暴食",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到王(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2394,
+          "x2": 666,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点王「咬碎・暴食」(满EX恶核爆!)"
+        }
+      ]
+    },
+    {
+      "step": 40,
+      "round": 13,
+      "slotInRound": 3,
+      "label": "[S4] 瑟拍组招式(满EX恶绝杀两翼!)",
+      "actorSlot": 2,
+      "moveId": 65500,
+      "moveName": "華麗地出其不意之暗襲要害",
+      "moveType": "sync",
+      "moveSlot": 0,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 3800,
+      "gaugeCost": 0,
+      "waitCondition": "sync_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 6,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到瑟(left)"
+        },
+        {
+          "action": "tap",
+          "x": 346,
+          "y": 2266,
+          "x2": 346,
+          "y2": 2266,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点[S4] 瑟拍组招式(满EX恶绝杀两翼!)"
+        }
+      ]
+    },
+    {
+      "step": 41,
+      "round": 14,
+      "slotInRound": 1,
+      "label": "巨「惡鬼之假跪真撞」(收尾)",
+      "actorSlot": 1,
+      "moveId": 6181,
+      "moveName": "惡鬼之假跪真撞",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 6,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到巨(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点巨「惡鬼之假跪真撞」(收尾)"
+        }
+      ]
+    },
+    {
+      "step": 42,
+      "round": 14,
+      "slotInRound": 2,
+      "label": "瑟「光霞之出奇一擊」(敌2拍前稳杀洛奇亚!)",
+      "actorSlot": 2,
+      "moveId": 6227,
+      "moveName": "光霞之出奇一擊",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 1,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 6,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到瑟(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2394,
+          "x2": 158,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点瑟「光霞之出奇一擊」(敌2拍前稳杀洛奇亚!)"
+        }
+      ]
+    }
+  ],
+  "branches": {}
+}
