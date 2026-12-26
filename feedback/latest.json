@@ -1,7 +1,7 @@
 {
-  "reportId": "20261226_112437_dark_tower_f28",
-  "folder": "feedback\/20261226_112437_dark_tower_f28",
-  "createdAt": "2026-12-26T11:24:37+08:00",
+  "reportId": "20261226_121614_dark_tower_f28",
+  "folder": "feedback\/20261226_121614_dark_tower_f28",
+  "createdAt": "2026-12-26T12:16:14+08:00",
   "appVersion": "v2.3.11 (90)",
   "device": "Xiaomi 23127PN0CC (Android 17)",
   "screen": "1200x2670",
@@ -11,13 +11,13 @@
   "scriptName": "恶塔 F28 物理无效（火鸟+阿尔N+恶食王）",
   "scriptStage": "帕希欧高塔 · 恶属性 F28（物理无效）",
   "scriptFileName": "dark_tower_f28.json",
-  "logFileName": "run_20261226_111859.log",
+  "logFileName": "run_20261226_121148.log",
   "userNote": "",
   "files": [
     "report.json",
     "battle.log",
     "script.json",
-    "snap_20261226_112010_s15_cutscene_end.jpg",
-    "snap_20261226_111932_s8_cutscene_end.jpg"
+    "snap_20261226_121436_s38_cutscene_end.jpg",
+    "snap_20261226_121430_s38_cutscene_end.jpg"
   ]
 }
