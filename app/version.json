@@ -1,10 +1,10 @@
 {
-  "versionCode": 93,
-  "versionName": "2.3.14",
+  "versionCode": 94,
+  "versionName": "2.3.15",
   "apkUrl": "https://cdn.jsdelivr.net/gh/sonic700/clicker-scripts@main/app/PMEXAxisClicker-latest.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/sonic700/clicker-scripts/main/app/PMEXAxisClicker-latest.apk",
-  "sha256": "C378253B7B9A1D56616DFFDF5E03D02017D863C1735D95E9A4CBAD4D9EAA4568",
+  "sha256": "FA8059455493DC65C41F13FB430912F1739526CA9597FDE28A29495E79578466",
   "sizeBytes": 471027,
-  "releasedAt": "2026-12-26T16:18:00+08:00",
-  "changelog": "1) 修复拍组招式入队但尚未播放过场时，紧接其后的拍组极巨化招式提前展开极巨面板导致无法点击卡死的Bug：极巨招式自动等待前拍过场结束再展开面板（并过滤52ms瞬时白闪）；2) 修复极巨面板仍未关闭且无白圈时，被右侧NEXT队列4→4波动误判为「极巨入队✓」跳到下一步的Bug。"
+  "releasedAt": "2026-12-26T16:25:00+08:00",
+  "changelog": "1) 修复长毛巨魔等右上角2号位为空圆圈的极巨面板打开期间（极巨招式已入队但尚未释放、界面未退出极巨面板），detectExpandedSlot 返回 -1 导致下一步卡在「等操作盘…」10~15秒不切队友预排队的Bug：新增全三位置极巨面板识别（暗灰中区+白色返回键），入队后立即点左右队友小卡切出并预排队；2) 取消v2.3.14对极巨等待前拍过场的误拦截，恢复极巨紧跟拍招入队能力，保留白圈优先确认与白闪过滤。"
 }
