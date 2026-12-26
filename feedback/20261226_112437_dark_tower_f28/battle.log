@@ -1,0 +1,130 @@
+=== PMEX 拍轴助手 运行日志 ===
+Time   : 2026-12-26 11:18:59.619
+Device : Xiaomi 23127PN0CC | Android 17 (API 37)
+Build  : CP2A.260605.016
+App    : v2.3.11 (versionCode=90) | trigger=startFromCurrent
+Screen : 1200x2670 @ 480dpi cutoutTop=134px
+Script : dark_tower_f28 | 恶塔 F28 物理无效（火鸟+阿尔N+恶食王） (steps=55, res=1200×2670)
+Config : mode=SMART_VISION strictOrder=true speed=1.0 offset=(0,0) jitter=false countdown=1s
+Capture: 1200x2670@480
+---------------------------------
++0000000ms [RUN_START] startIdx=0 total=55 mode=SMART_VISION strict=true speed=1.0 cd=1s single=false
++0001007ms [STEP_START] 1/55 R1.1 actor=0 move=蓄力 type=normal mSlot=1 target=none cond=move_ready cost=2.0 branch=
++0001012ms [CUTSCENE] START step=1 move=蓄力 taps=0
++0003939ms [CUTSCENE] END step=1 dur=2927ms
++0004342ms [SNAPSHOT] snap_20261226_111903_s1_cutscene_end.jpg (450x1001, 52KB, cutscene_end)
++0004303ms [SWITCH_TAP] step=1 attempt=1/4 from=1 toActor=0 tap=(1058,2390)
++0004600ms [READY_TAP] step=1 #1 (666,2175) G=4 nq=0A/0E V=0.49 wr=0.00
++0005003ms [CONFIRM] READY_OK step=1 taps=1 白圈入队✓
++0005076ms [STEP_START] 2/55 R1.2 actor=1 move=暗黑爆破 type=normal mSlot=1 target=enemy_C cond=move_ready cost=3.0 branch=
++0005087ms [SWITCH_TAP] step=2 attempt=1/4 from=2 toActor=1 tap=(394,2390)
++0005381ms [READY_TAP] step=2 #1 (412,2175) G=3 nq=2A/0E V=0.49 wr=0.00
++0005683ms [CONFIRM] READY_OK step=2 taps=1 白圈入队✓
++0005756ms [STEP_START] 3/55 R1.3 actor=2 move=爭奪榮耀的骨氣 type=normal mSlot=4 target=none cond=move_ready cost=0.0 branch=
++0005837ms [SWITCH_TAP] step=3 attempt=1/4 from=1 toActor=2 tap=(141,2390)
++0006124ms [READY_TAP] step=3 #1 (534,2394) G=1 nq=3A/0E V=0.64 wr=0.00
++0006408ms [CONFIRM] READY_OK step=3 taps=1 右边入队(3→4A)✓
++0006485ms [STEP_START] 4/55 R2.1 actor=0 move=蓄力 type=normal mSlot=1 target=none cond=move_ready cost=2.0 branch=
++0006488ms [SWITCH_TAP] step=4 attempt=1/4 from=0 toActor=0 tap=(1060,2390)
++0006715ms [WAIT_READY] step=4 G=1 nq=4A/0E V=0.29 S=0.16 wr=0.36
++0008219ms [WAIT_READY] step=4 G=2 nq=4A/0E V=0.29 S=0.17 wr=0.36
++0009772ms [WAIT_READY] step=4 G=3 nq=2A/1E V=0.29 S=0.17 wr=0.00
++0011293ms [WAIT_READY] step=4 G=3 nq=2A/1E V=0.29 S=0.17 wr=0.00
++0011976ms [CUTSCENE] START step=4 move=蓄力 taps=0
++0012029ms [CUTSCENE] END step=4 dur=53ms
++0012029ms [READY_TAP] step=4 #1 (666,2175) G=4 nq=1A/1E V=0.49 wr=0.00
++0012360ms [CONFIRM] READY_OK step=4 taps=1 白圈入队✓
++0012434ms [STEP_START] 5/55 R2.2 actor=1 move=讓你看看我的愛吧！ type=normal mSlot=4 target=none cond=move_ready cost=0.0 branch=
++0012440ms [SWITCH_TAP] step=5 attempt=1/4 from=2 toActor=1 tap=(394,2390)
++0012625ms [WAIT_READY] step=5 G=2 nq=3A/1E V=0.38 S=0.52 wr=0.00
++0014149ms [WAIT_READY] step=5 G=2 nq=3A/1E V=0.38 S=0.53 wr=0.00
++0015132ms [READY_TAP] step=5 #1 (788,2394) G=3 nq=1A/1E V=0.64 wr=0.00
++0015307ms [CUTSCENE] START step=5 move=讓你看看我的愛吧！ taps=1
++0015362ms [CUTSCENE] END step=5 dur=55ms
++0015416ms [CONFIRM] READY_OK step=5 taps=1 白圈入队✓
++0015497ms [STEP_START] 6/55 R2.3 actor=2 move=怒火中燒 type=normal mSlot=1 target=enemy_C cond=move_ready cost=4.0 branch=
++0015507ms [SWITCH_TAP] step=6 attempt=1/4 from=1 toActor=2 tap=(141,2390)
++0015742ms [WAIT_READY] step=6 G=3 nq=3A/1E V=0.33 S=0.43 wr=0.00
++0016195ms [CUTSCENE] START step=6 move=怒火中燒 taps=0
++0016306ms [CUTSCENE] END step=6 dur=111ms
++0017289ms [WAIT_READY] step=6 G=4 nq=3A/1E V=0.33 S=0.43 wr=0.00
++0018023ms [READY_TAP] step=6 #1 (158,2175) G=5 nq=3A/1E V=0.54 wr=0.00
++0018354ms [CONFIRM] READY_OK step=6 taps=1 白圈入队✓
++0018428ms [STEP_START] 7/55 R3.1 actor=0 move=滿足無盡慾望之咬碎 type=sync mSlot=0 target=enemy_C cond=sync_ready cost=0.0 branch=
++0018436ms [SWITCH_TAP] step=7 attempt=1/4 from=0 toActor=0 tap=(1060,2390)
++0023464ms [CUTSCENE] START step=7 move=滿足無盡慾望之咬碎 taps=0
++0023527ms [CUTSCENE] END step=7 dur=63ms
++0025991ms [SPAM_TAP] step=7 #1 (854,2266) G=5 nq=0A/1E V=0.63 wr=0.03
++0026293ms [CONFIRM] SPAM_OK step=7 taps=2 拍招入队(0→2A)✓
++0026399ms [SNAPSHOT] snap_20261226_111925_s7_sync_fire.jpg (450x1001, 52KB, sync_fire)
++0026472ms [STEP_START] 8/55 R3.2 actor=2 move=怒火中燒・烈 type=normal mSlot=3 target=enemy_C cond=move_ready cost=0.0 branch=
++0026480ms [SWITCH_TAP] step=8 attempt=1/4 from=2 toActor=2 tap=(140,2390)
++0026708ms [WAIT_READY] step=8 G=5 nq=2A/0E V=0.30 S=0.50 wr=0.00
++0028210ms [WAIT_READY] step=8 G=6 nq=1A/0E V=0.30 S=0.50 wr=0.00
++0029013ms [CUTSCENE] START step=8 move=怒火中燒・烈 taps=0
++0029013ms [SYNC_RESET] cleared on cutscene step=8
++0032393ms [CUTSCENE] END step=8 dur=3379ms
++0032737ms [SNAPSHOT] snap_20261226_111932_s8_cutscene_end.jpg (450x1001, 52KB, cutscene_end)
++0032707ms [WAIT_READY] step=8 G=6 nq=0A/0E V=0.30 S=0.50 wr=0.00
++0034106ms [READY_TAP] step=8 #1 (158,2394) G=6 nq=0A/1E V=0.59 wr=0.00
++0034402ms [CONFIRM] READY_OK step=8 taps=1 白圈入队✓
++0034481ms [STEP_START] 9/55 R3.3 actor=1 move=暗黑爆破 type=normal mSlot=1 target=enemy_C cond=move_ready cost=3.0 branch=
++0034483ms [SWITCH_TAP] step=9 attempt=1/4 from=0 toActor=1 tap=(806,2390)
++0034778ms [READY_TAP] step=9 #1 (412,2175) G=6 nq=1A/0E V=0.49 wr=0.00
++0035123ms [CONFIRM] READY_OK step=9 taps=1 白圈入队✓
++0035195ms [STEP_START] 10/55 R4.1 actor=2 move=怒火中燒 type=normal mSlot=1 target=enemy_C cond=move_ready cost=4.0 branch=
++0035202ms [SWITCH_TAP] step=10 attempt=1/4 from=1 toActor=2 tap=(141,2390)
++0035429ms [WAIT_READY] step=10 G=4 nq=1A/0E V=0.31 S=0.44 wr=0.00
++0036975ms [WAIT_READY] step=10 G=5 nq=1A/0E V=0.33 S=0.43 wr=0.00
++0038516ms [WAIT_READY] step=10 G=5 nq=1A/0E V=0.33 S=0.43 wr=0.00
++0039348ms [READY_TAP] step=10 #1 (158,2175) G=6 nq=0A/0E V=0.54 wr=0.00
++0039684ms [CONFIRM] READY_OK step=10 taps=1 白圈入队✓
++0039761ms [STEP_START] 11/55 R4.2 actor=1 move=暗黑爆破 type=normal mSlot=1 target=enemy_C cond=move_ready cost=3.0 branch=
++0039775ms [SWITCH_TAP] step=11 attempt=1/4 from=0 toActor=1 tap=(806,2390)
++0039954ms [WAIT_READY] step=11 G=2 nq=1A/0E V=0.30 S=0.43 wr=0.00
++0041466ms [WAIT_READY] step=11 G=3 nq=1A/0E V=0.31 S=0.43 wr=0.00
++0043021ms [WAIT_READY] step=11 G=3 nq=1A/1E V=0.31 S=0.43 wr=0.00
++0043132ms [CUTSCENE] START step=11 move=暗黑爆破 taps=0
++0043187ms [CUTSCENE] END step=11 dur=55ms
++0043402ms [READY_TAP] step=11 #1 (412,2175) G=4 nq=1A/1E V=0.49 wr=0.00
++0043680ms [CONFIRM] READY_OK step=11 taps=1 白圈入队✓
++0043751ms [STEP_START] 12/55 R4.3 actor=0 move=蓄力 type=normal mSlot=1 target=none cond=move_ready cost=2.0 branch=
++0043753ms [SWITCH_TAP] step=12 attempt=1/4 from=1 toActor=0 tap=(1058,2390)
++0044042ms [READY_TAP] step=12 #1 (666,2175) G=2 nq=1A/1E V=0.49 wr=0.00
++0044456ms [CONFIRM] READY_OK step=12 taps=1 白圈入队✓
++0044534ms [STEP_START] 13/55 R5.1 actor=1 move=暗黑爆破 type=normal mSlot=1 target=enemy_C cond=move_ready cost=3.0 branch=
++0044537ms [SWITCH_TAP] step=13 attempt=1/4 from=2 toActor=1 tap=(394,2390)
++0044709ms [WAIT_READY] step=13 G=0 nq=3A/1E V=0.25 S=0.48 wr=0.39
++0046220ms [WAIT_READY] step=13 G=1 nq=3A/1E V=0.31 S=0.43 wr=0.42
++0047752ms [WAIT_READY] step=13 G=2 nq=4A/0E V=0.31 S=0.43 wr=0.47
++0049289ms [WAIT_READY] step=13 G=3 nq=3A/0E V=0.31 S=0.43 wr=0.42
++0050336ms [CUTSCENE] START step=13 move=暗黑爆破 taps=0
++0050399ms [CUTSCENE] END step=13 dur=63ms
++0050791ms [WAIT_READY] step=13 G=4 nq=2A/1E V=0.31 S=0.43 wr=0.00
++0052311ms [WAIT_READY] step=13 G=5 nq=2A/1E V=0.31 S=0.43 wr=0.25
++0053907ms [READY_TAP] step=13 #1 (412,2175) G=6 nq=2A/2E V=0.49 wr=0.00
++0054258ms [CONFIRM] READY_OK step=13 taps=1 白圈入队✓
++0054334ms [STEP_START] 14/55 R5.2 actor=0 move=蓄力 type=normal mSlot=1 target=none cond=move_ready cost=2.0 branch=
++0054338ms [SWITCH_TAP] step=14 attempt=1/4 from=1 toActor=0 tap=(1058,2390)
++0054562ms [WAIT_READY] step=14 G=4 nq=1A/1E V=0.29 S=0.16 wr=0.00
++0055830ms [READY_TAP] step=14 #1 (666,2175) G=4 nq=1A/1E V=0.49 wr=0.00
++0056288ms [CONFIRM] READY_OK step=14 taps=1 白圈入队✓
++0056364ms [STEP_START] 15/55 R5.3 actor=2 move=好強不服輸之怒火中燒 type=sync mSlot=0 target=enemy_C cond=sync_ready cost=0.0 branch=
++0056367ms [SWITCH_TAP] step=15 attempt=1/4 from=2 toActor=2 tap=(140,2390)
++0057690ms [CUTSCENE] START step=15 move=好強不服輸之怒火中燒 taps=0
++0057754ms [CUTSCENE] END step=15 dur=65ms
++0068447ms [CUTSCENE] START step=15 move=好強不服輸之怒火中燒 taps=0
++0070425ms [CUTSCENE] END step=15 dur=1978ms
++0070760ms [SNAPSHOT] snap_20261226_112010_s15_cutscene_end.jpg (450x1001, 53KB, cutscene_end)
++0088340ms [CUTSCENE] START step=15 move=好強不服輸之怒火中燒 taps=0
++0088605ms [CUTSCENE] END step=15 dur=264ms
++0088693ms [BC_RECOVER] step=15 attempt=1/4 syncNotLit_0A0E_6.5s -> tap slot1 (158,2175) G=6
++0092536ms [CUTSCENE] START step=15 move=好強不服輸之怒火中燒 taps=0
++0092602ms [CUTSCENE] END step=15 dur=65ms
++0095204ms [SWITCH_TAP] step=15 attempt=1/4 from=1 toActor=2 tap=(141,2390)
++0097705ms [CUTSCENE] START step=15 move=好強不服輸之怒火中燒 taps=0
++0100133ms [STOP] 已急停
++0100136ms [RUN_STOP] 已急停
++0225850ms [CAPTURE] VirtualDisplay.onPaused frameSeq=1635
++0225877ms [CAPTURE] MediaProjection.onStop frameSeq=1635
++0225887ms [CAPTURE] VirtualDisplay.onStopped frameSeq=0
