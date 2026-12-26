@@ -1,10 +1,10 @@
 {
-  "versionCode": 91,
-  "versionName": "2.3.12",
+  "versionCode": 92,
+  "versionName": "2.3.13",
   "apkUrl": "https://cdn.jsdelivr.net/gh/sonic700/clicker-scripts@main/app/PMEXAxisClicker-latest.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/sonic700/clicker-scripts/main/app/PMEXAxisClicker-latest.apk",
-  "sha256": "B83906D1BE4005CC17621F19A5B70A61F8A06A41A5FE17F621841FAB985EAE66",
+  "sha256": "780D7AD6C57487870C2BE455DB0A35227A788E58A29C541B1DB32415FD147985",
   "sizeBytes": 471027,
-  "releasedAt": "2026-12-26T14:04:30+08:00",
-  "changelog": "1) 修复太晶爆发(type=tera)识图未采样面板亮度且误判耗气导致重复连点89次超时的Bug：新增太晶面板等亮起+亮转暗入队确认；2) 修正恶塔F29紫竽「太晶爆發・尖晶」耗气(2→1G)。"
+  "releasedAt": "2026-12-26T15:25:00+08:00",
+  "changelog": "1) 修复BC=0但拍手自身前招仍在队列(拍招键呈变暗态)时就开始盲点，且被右侧被动横幅(如「對手中毒時威力提升G2」)误识别为NEXT队列+1导致吞掉拍招的Bug：拍招就绪改用全18属性通用的彩虹高亮亮度门禁，且NEXT+1确认必须叠加拍招变暗/盘暗/白圈佐证；2) 优化水/冰系2号位同步招(如「飛水手裡劍」)锁链检测，消除未解锁时的无效重试。"
 }
