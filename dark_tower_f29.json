@@ -1782,7 +1782,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 2800,
-      "gaugeCost": 2,
+      "gaugeCost": 1,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,

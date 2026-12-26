@@ -1,10 +1,10 @@
 {
-  "versionCode": 90,
-  "versionName": "2.3.11",
+  "versionCode": 91,
+  "versionName": "2.3.12",
   "apkUrl": "https://cdn.jsdelivr.net/gh/sonic700/clicker-scripts@main/app/PMEXAxisClicker-latest.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/sonic700/clicker-scripts/main/app/PMEXAxisClicker-latest.apk",
-  "sha256": "7F9FB41C768C1D5DD63E4909EE7811C01626F3F42128F6E51F3F8F6A12C5C32F",
+  "sha256": "B83906D1BE4005CC17621F19A5B70A61F8A06A41A5FE17F621841FAB985EAE66",
   "sizeBytes": 471027,
-  "releasedAt": "2026-12-26T10:55:16+08:00",
-  "changelog": "1) 修复一般系(蓄力/守住)与恶系(暗黑爆破/咬住/月光之暗袭要害/怒火中烧等)低饱和度招式按钮被误判为未亮起导致的开局卡死；2) 同步支持 2 号格双同步招(吞下・暴饮 / 飞水手里剑・疾风)银色 X 锁链识别，防止未解锁时误判亮起。"
+  "releasedAt": "2026-12-26T14:04:30+08:00",
+  "changelog": "1) 修复太晶爆发(type=tera)识图未采样面板亮度且误判耗气导致重复连点89次超时的Bug：新增太晶面板等亮起+亮转暗入队确认；2) 修正恶塔F29紫竽「太晶爆發・尖晶」耗气(2→1G)。"
 }
