@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "steel_f16_f28_spec",
-  "name": "钢塔 F16–F28 特殊层通用轴（5层全员存活·v1.2省气版）",
+  "name": "钢塔 F16–F28 特殊层通用轴（5层全员存活·v1.3校准版）",
   "stage": "帕希欧高塔 钢系 F16/19/22/25/28",
   "resolution": {
     "width": 1200,
@@ -13,7 +13,7 @@
     2,
     1
   ],
-  "notes": "左(2号位)：3宝波琵&铁辙迹(击中要害时威力提升2, 66/66E) | 中(3号位)：1宝琅琊&赛富豪(击中要害时威力提升2, 47/62E) | 右(1号位)：4宝阿尔大吾&巨金怪(击中要害时威力提升2, 67/68E, 全程同盘)\n【v1.2 省气+FMN修正】R1.2赛富豪自带开局MGA，R2.1直接0G子弹拳激活大吾全战0G铁头(FMN·实际0G)，F16–F25全场卡气<2秒(0额外敌动)，需配合点击器v2.3.17。\n【覆盖层数】F16/F19/F22/F25/F28 全部5个物理无效(特殊)层，一轴全员存活通关。\n【验证门槛】Lv180 0技能装备全5层 9/9角点 + 200/200双随机MC(全员存活100%) + 0.6~1.6延迟压测 0违规。",
+  "notes": "左(2号位)：3宝波琵&铁辙迹(击中要害时威力提升2, 66/66E) | 中(3号位)：1宝琅琊&赛富豪(击中要害时威力提升2, 47/62E) | 右(1号位)：4宝阿尔大吾&巨金怪(击中要害时威力提升2, 67/68E, 全程同盘)\n【v1.3 修正拍招不解锁子弹拳 + 消除R3同人等待】① R2改0→2→1、R3改2(旋转碾压清BC)→0(大吾拍)→1，消除R2→R3赛富豪连动等10秒；② R3拍招不解锁子弹拳，故R4.1用0G铁头解锁R5.1子弹拳#2，R6.1用0G铁头解锁R7.1子弹拳#3拉满双防+6；③ R4/R7/R9/R12千金淘金潮后全队免气已全部自动标注0G(FMN·实际0G)，配合点击器v2.3.17。\n【覆盖层数】F16/F19/F22/F25/F28 全部5个物理无效(特殊)层，一轴全员存活通关。\n【验证门槛】Lv180 0技能装备全5层 9/9角点 + 200/200双随机MC(全员存活100%) + 0.6~1.6延迟压测 0违规。",
   "team": [
     {
       "slot": 0,
@@ -1840,49 +1840,6 @@
       "step": 5,
       "round": 2,
       "slotInRound": 2,
-      "label": "豪「淘金潮」",
-      "actorSlot": 1,
-      "moveId": 874,
-      "moveName": "淘金潮",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 4,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 1,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 394,
-          "y": 2390,
-          "x2": 394,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到豪(center)"
-        },
-        {
-          "action": "tap",
-          "x": 412,
-          "y": 2175,
-          "x2": 412,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点豪「淘金潮」"
-        }
-      ]
-    },
-    {
-      "step": 6,
-      "round": 2,
-      "slotInRound": 3,
       "label": "辙「轉轉之鐵頭」",
       "actorSlot": 2,
       "moveId": 6212,
@@ -1902,9 +1859,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 141,
+          "x": 140,
           "y": 2390,
-          "x2": 141,
+          "x2": 140,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -1923,9 +1880,9 @@
       ]
     },
     {
-      "step": 7,
-      "round": 3,
-      "slotInRound": 1,
+      "step": 6,
+      "round": 2,
+      "slotInRound": 3,
       "label": "豪「淘金潮」",
       "actorSlot": 1,
       "moveId": 874,
@@ -1966,6 +1923,49 @@
       ]
     },
     {
+      "step": 7,
+      "round": 3,
+      "slotInRound": 1,
+      "label": "辙「轉轉之鐵頭」",
+      "actorSlot": 2,
+      "moveId": 6212,
+      "moveName": "轉轉之鐵頭",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 1,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到辙(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2394,
+          "x2": 158,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点辙「轉轉之鐵頭」"
+        }
+      ]
+    },
+    {
       "step": 8,
       "round": 3,
       "slotInRound": 2,
@@ -1988,9 +1988,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 1058,
+          "x": 1060,
           "y": 2390,
-          "x2": 1058,
+          "x2": 1060,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -2012,16 +2012,16 @@
       "step": 9,
       "round": 3,
       "slotInRound": 3,
-      "label": "辙「轉轉之鐵頭」",
-      "actorSlot": 2,
-      "moveId": 6212,
-      "moveName": "轉轉之鐵頭",
+      "label": "豪「淘金潮」",
+      "actorSlot": 1,
+      "moveId": 874,
+      "moveName": "淘金潮",
       "moveType": "normal",
-      "moveSlot": 3,
+      "moveSlot": 1,
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 2,
+      "gaugeCost": 4,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -2031,23 +2031,23 @@
       "taps": [
         {
           "action": "tap",
-          "x": 140,
+          "x": 394,
           "y": 2390,
-          "x2": 140,
+          "x2": 394,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
-          "comment": "切到辙(left)"
+          "comment": "切到豪(center)"
         },
         {
           "action": "tap",
-          "x": 158,
-          "y": 2394,
-          "x2": 158,
-          "y2": 2394,
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点辙「轉轉之鐵頭」"
+          "comment": "点豪「淘金潮」"
         }
       ]
     },
@@ -2055,12 +2055,12 @@
       "step": 10,
       "round": 4,
       "slotInRound": 1,
-      "label": "吾「子彈拳・瞬天」",
+      "label": "吾「鐵頭」(FMN·实际0G)",
       "actorSlot": 0,
-      "moveId": 6077,
-      "moveName": "子彈拳・瞬天",
+      "moveId": 442,
+      "moveName": "鐵頭",
       "moveType": "normal",
-      "moveSlot": 3,
+      "moveSlot": 1,
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
@@ -2074,9 +2074,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 1060,
+          "x": 1058,
           "y": 2390,
-          "x2": 1060,
+          "x2": 1058,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -2085,12 +2085,12 @@
         {
           "action": "tap",
           "x": 666,
-          "y": 2394,
+          "y": 2175,
           "x2": 666,
-          "y2": 2394,
+          "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「子彈拳・瞬天」"
+          "comment": "点吾「鐵頭」(FMN·实际0G)"
         }
       ]
     },
@@ -2184,12 +2184,12 @@
       "step": 13,
       "round": 5,
       "slotInRound": 1,
-      "label": "吾「鐵頭」(FMN·实际0G)",
+      "label": "吾「子彈拳・瞬天」",
       "actorSlot": 0,
-      "moveId": 442,
-      "moveName": "鐵頭",
+      "moveId": 6077,
+      "moveName": "子彈拳・瞬天",
       "moveType": "normal",
-      "moveSlot": 1,
+      "moveSlot": 3,
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
@@ -2214,12 +2214,12 @@
         {
           "action": "tap",
           "x": 666,
-          "y": 2175,
+          "y": 2394,
           "x2": 666,
-          "y2": 2175,
+          "y2": 2394,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」(FMN·实际0G)"
+          "comment": "点吾「子彈拳・瞬天」"
         }
       ]
     },
@@ -2313,12 +2313,12 @@
       "step": 16,
       "round": 6,
       "slotInRound": 1,
-      "label": "吾「子彈拳・瞬天」",
+      "label": "吾「鐵頭」(FMN·实际0G)",
       "actorSlot": 0,
-      "moveId": 6077,
-      "moveName": "子彈拳・瞬天",
+      "moveId": 442,
+      "moveName": "鐵頭",
       "moveType": "normal",
-      "moveSlot": 3,
+      "moveSlot": 1,
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
@@ -2343,12 +2343,12 @@
         {
           "action": "tap",
           "x": 666,
-          "y": 2394,
+          "y": 2175,
           "x2": 666,
-          "y2": 2394,
+          "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「子彈拳・瞬天」"
+          "comment": "点吾「鐵頭」(FMN·实际0G)"
         }
       ]
     },
@@ -2442,12 +2442,12 @@
       "step": 19,
       "round": 7,
       "slotInRound": 1,
-      "label": "吾「鐵頭」(FMN·实际0G)",
+      "label": "吾「子彈拳・瞬天」",
       "actorSlot": 0,
-      "moveId": 442,
-      "moveName": "鐵頭",
+      "moveId": 6077,
+      "moveName": "子彈拳・瞬天",
       "moveType": "normal",
-      "moveSlot": 1,
+      "moveSlot": 3,
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
@@ -2472,12 +2472,12 @@
         {
           "action": "tap",
           "x": 666,
-          "y": 2175,
+          "y": 2394,
           "x2": 666,
-          "y2": 2175,
+          "y2": 2394,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」(FMN·实际0G)"
+          "comment": "点吾「子彈拳・瞬天」"
         }
       ]
     },

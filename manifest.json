@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-26T23:55:33+08:00",
+  "updatedAt": "2026-12-27T00:17:26+08:00",
   "scripts": [
     {
       "id": "dark_tower_f28",
@@ -223,39 +223,39 @@
     },
     {
       "id": "steel_f15_f29_phys_status",
-      "name": "钢塔 F15–F29 物攻/状态/首领通用轴（10层·v1.2省气版）",
+      "name": "钢塔 F15–F29 物攻/状态/首领通用轴（10层·v1.3校准版）",
       "stage": "帕希欧高塔 钢系 F15/17/18/20/21/23/24/26/27/29",
       "file": "steel_f15_f29_phys_status.json",
       "steps": 54,
       "taps": 114,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "c84fda6f1318b25d70e830e30e150d66ac5d712927c1916cc304f7b6448ae050",
-      "updatedAt": "2026-12-26T23:49:59+08:00"
+      "sha256": "2f5385b56a1d1ab38f227329b882548e2b8bcbbfcac118b4da8ee442a647f40f",
+      "updatedAt": "2026-12-27T00:17:24+08:00"
     },
     {
       "id": "steel_f16_f28_spec",
-      "name": "钢塔 F16–F28 特殊层通用轴（5层全员存活·v1.2省气版）",
+      "name": "钢塔 F16–F28 特殊层通用轴（5层全员存活·v1.3校准版）",
       "stage": "帕希欧高塔 钢系 F16/19/22/25/28",
       "file": "steel_f16_f28_spec.json",
       "steps": 45,
       "taps": 93,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "1fc97ef92ed9d716690c3987cdb635e94ad7bfbcdbd10fe7e8fb3c5c1358790f",
-      "updatedAt": "2026-12-26T23:55:29+08:00"
+      "sha256": "6ec1b4ee473ebc2172963ccb6a8f5cf007c4aac4d4ef3e7966049e0e4f25dba0",
+      "updatedAt": "2026-12-27T00:17:24+08:00"
     },
     {
       "id": "steel_f30_boss",
-      "name": "钢塔 F30 Boss 水君 稳轴版（Lv200+3★钢装·v1.2省气版）",
+      "name": "钢塔 F30 Boss 水君 稳轴版（Lv200+3★钢装·v1.3校准版）",
       "stage": "帕希欧高塔 钢系 30F Boss (水君 195.8万HP)",
       "file": "steel_f30_boss.json",
       "steps": 51,
       "taps": 105,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "6a7a00e2017d51c0a6aa79545653938800b513a3719f0fe256b0c9a518dd5c78",
-      "updatedAt": "2026-12-26T23:49:59+08:00"
+      "sha256": "fbef02b9bc7a915ce87d19a4bbf74d0a9852a2c71642bc8d5d3eb9ecb1bd338d",
+      "updatedAt": "2026-12-27T00:17:24+08:00"
     },
     {
       "id": "water_tower_f33_amm",
