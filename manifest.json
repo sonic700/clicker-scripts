@@ -3,8 +3,44 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-26T02:07:06+08:00",
+  "updatedAt": "2026-12-26T10:06:43+08:00",
   "scripts": [
+    {
+      "id": "dark_tower_f28",
+      "name": "恶塔 F28 物理无效（火鸟+阿尔N+恶食王）",
+      "stage": "帕希欧高塔 · 恶属性 F28（物理无效）",
+      "file": "dark_tower_f28.json",
+      "steps": 55,
+      "taps": 110,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "85a05204b8c6f87d3ffae7e8aac2f2546ad99250eee86e3d375bf3a9e6e70fe8",
+      "updatedAt": "2026-12-26T10:06:10+08:00"
+    },
+    {
+      "id": "dark_tower_f29",
+      "name": "恶塔 F29 非异常妨害无效（恶忍+巨魔+风妖精）",
+      "stage": "帕希欧高塔 · 恶属性 F29（非异常妨害无效）",
+      "file": "dark_tower_f29.json",
+      "steps": 34,
+      "taps": 72,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "d8b9478754522c7f13d007f8fc73d8c34d38d2fc8982522a09fbabf53f7b238b",
+      "updatedAt": "2026-12-26T10:06:18+08:00"
+    },
+    {
+      "id": "dark_tower_f30",
+      "name": "恶塔 F30 洛奇亚Boss（恶忍+巨魔+恶食王）",
+      "stage": "帕希欧高塔 · 恶属性 F30 Boss（洛奇亚）",
+      "file": "dark_tower_f30.json",
+      "steps": 42,
+      "taps": 86,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "a004f0e49bef3b40f4daa3e0dd88b755d00adfa43e8f5d51cb9595fa3ac30624",
+      "updatedAt": "2026-12-26T10:06:23+08:00"
+    },
     {
       "id": "dc_grass_3v3_guoweicha",
       "name": "果味茶·草3v3原队提速版（春/蜗/沙 · 16步剩18秒 · 590w+）",
@@ -183,7 +219,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "7fc529c5b6645609e4917591cd1aeaf7b71d1e5270755b48f0571381cfa43e53",
-      "updatedAt": "2026-12-26T02:06:04+08:00"
+      "updatedAt": "2026-12-26T08:56:26+08:00"
     },
     {
       "id": "water_tower_f33_amm",
