@@ -1,0 +1,54 @@
+=== PMEX 拍轴助手 运行日志 ===
+Time   : 2026-12-26 22:08:11.714
+Device : Xiaomi 23127PN0CC | Android 17 (API 37)
+Build  : CP2A.260605.016
+App    : v2.3.15 (versionCode=94) | trigger=startFromCurrent
+Screen : 1200x2670 @ 480dpi cutoutTop=134px
+Script : steel_f15_f29_phys_status | 钢塔 F15–F29 物攻/状态/首领通用轴（10层） (steps=54, res=1200×2670)
+Config : mode=SMART_VISION strictOrder=true speed=1.0 offset=(0,0) jitter=false countdown=1s
+Capture: 1200x2670@480
+--- 启动前事件 ---
+22:07:56.638 [CAPTURE] VirtualDisplay.onResumed frameSeq=0
+22:07:56.651 [CAPTURE] MediaProjection active 1200x2670@480
+22:07:56.871 [CAPTURE] Deferred surface attached 1200x2670
+---------------------------------
++0000000ms [RUN_START] startIdx=0 total=54 mode=SMART_VISION strict=true speed=1.0 cd=1s single=false
++0001006ms [STEP_START] 1/54 R1.1 actor=0 move=誰叫我們是最強的呢 type=normal mSlot=4 target=none cond=move_ready cost=0.0 branch=
++0001011ms [CUTSCENE] START step=1 move=誰叫我們是最強的呢 taps=0
++0007120ms [CUTSCENE] END step=1 dur=6108ms
++0007411ms [SNAPSHOT] snap_20261226_220819_s1_cutscene_end.jpg (450x1001, 50KB, cutscene_end)
++0007394ms [SWITCH_TAP] step=1 attempt=1/4 from=1 toActor=0 tap=(1058,2390)
++0007638ms [READY_TAP] step=1 #1 (1042,2394) G=4 nq=0A/0E V=0.63 wr=0.00
++0007926ms [CONFIRM] READY_OK step=1 taps=1 瞬发入队(V0.63→0.37)✓
++0008003ms [STEP_START] 2/54 R1.2 actor=1 move=觸及太陽的榮耀 type=normal mSlot=4 target=none cond=move_ready cost=0.0 branch=
++0008008ms [SWITCH_TAP] step=2 attempt=1/4 from=2 toActor=1 tap=(394,2390)
++0008242ms [READY_TAP] step=2 #1 (788,2394) G=2 nq=1A/0E V=0.62 wr=0.00
++0008525ms [CONFIRM] READY_OK step=2 taps=1 右边入队(1→2A)✓
++0008598ms [STEP_START] 3/54 R1.3 actor=2 move=轉轉之鐵頭 type=normal mSlot=3 target=enemy_C cond=move_ready cost=2.0 branch=
++0008600ms [SWITCH_TAP] step=3 attempt=1/4 from=1 toActor=2 tap=(141,2390)
++0008829ms [WAIT_READY] step=3 G=2 nq=2A/0E V=0.30 S=0.50 wr=0.00
++0010361ms [WAIT_READY] step=3 G=3 nq=1A/1E V=0.30 S=0.50 wr=0.00
++0011913ms [WAIT_READY] step=3 G=3 nq=1A/1E V=0.30 S=0.50 wr=0.00
++0012458ms [CUTSCENE] START step=3 move=轉轉之鐵頭 taps=0
++0012511ms [CUTSCENE] END step=3 dur=53ms
++0013416ms [WAIT_READY] step=3 G=4 nq=0A/1E V=0.30 S=0.50 wr=0.00
++0014966ms [WAIT_READY] step=3 G=5 nq=0A/1E V=0.30 S=0.50 wr=0.00
++0015873ms [READY_TAP] step=3 #1 (158,2394) G=5 nq=0A/1E V=0.62 wr=0.00
++0016151ms [CONFIRM] READY_OK step=3 taps=1 白圈入队✓
++0016227ms [STEP_START] 4/54 R2.1 actor=0 move=子彈拳・瞬天 type=normal mSlot=3 target=enemy_C cond=move_ready cost=0.0 branch=
++0016229ms [SWITCH_TAP] step=4 attempt=1/4 from=0 toActor=0 tap=(1060,2390)
++0016451ms [WAIT_READY] step=4 G=3 nq=1A/1E V=0.30 S=0.50 wr=0.00
++0016721ms [CUTSCENE] START step=4 move=子彈拳・瞬天 taps=0
++0016826ms [CUTSCENE] END step=4 dur=105ms
++0017955ms [WAIT_READY] step=4 G=4 nq=1A/0E V=0.30 S=0.50 wr=0.00
++0019503ms [WAIT_READY] step=4 G=5 nq=1A/0E V=0.30 S=0.50 wr=0.00
++0021055ms [WAIT_READY] step=4 G=6 nq=0A/1E V=0.30 S=0.50 wr=0.00
++0022600ms [WAIT_READY] step=4 G=6 nq=0A/1E V=0.30 S=0.50 wr=0.00
++0024111ms [WAIT_READY] step=4 G=6 nq=0A/1E V=0.30 S=0.50 wr=0.00
++0025646ms [WAIT_READY] step=4 G=6 nq=0A/1E V=0.30 S=0.50 wr=0.00
++0027190ms [WAIT_READY] step=4 G=6 nq=0A/0E V=0.30 S=0.50 wr=0.00
++0028727ms [WAIT_READY] step=4 G=6 nq=0A/0E V=0.30 S=0.50 wr=0.00
++0030259ms [WAIT_READY] step=4 G=6 nq=0A/0E V=0.30 S=0.50 wr=0.00
++0030365ms [CUTSCENE] START step=4 move=子彈拳・瞬天 taps=0
++0033664ms [PAUSE] manual/interrupt at idx=3
++0033664ms [STATE] PAUSED 已暂停
