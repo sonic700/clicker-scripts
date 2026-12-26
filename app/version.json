@@ -1,10 +1,9 @@
 {
-  "versionCode": 94,
-  "versionName": "2.3.15",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/sonic700/clicker-scripts@main/app/PMEXAxisClicker-latest.apk",
-  "fallbackApkUrl": "https://raw.githubusercontent.com/sonic700/clicker-scripts/main/app/PMEXAxisClicker-latest.apk",
-  "sha256": "FA8059455493DC65C41F13FB430912F1739526CA9597FDE28A29495E79578466",
-  "sizeBytes": 471027,
-  "releasedAt": "2026-12-26T16:25:00+08:00",
-  "changelog": "1) 修复长毛巨魔等右上角2号位为空圆圈的极巨面板打开期间（极巨招式已入队但尚未释放、界面未退出极巨面板），detectExpandedSlot 返回 -1 导致下一步卡在「等操作盘…」10~15秒不切队友预排队的Bug：新增全三位置极巨面板识别（暗灰中区+白色返回键），入队后立即点左右队友小卡切出并预排队；2) 取消v2.3.14对极巨等待前拍过场的误拦截，恢复极巨紧跟拍招入队能力，保留白圈优先确认与白闪过滤。"
+  "versionCode": 95,
+  "versionName": "2.3.16",
+  "apkFile": "app/PMEXAxisClicker-latest.apk",
+  "sizeBytes": 512242,
+  "sha256": "402948e94dd6009827a4d622f43705126fec52c786f11af76eee36c73eb9be9b",
+  "updatedAt": "2026-12-26T22:31:17+08:00",
+  "changelog": "v2.3.16: 修复钢系/银灰同步招(如子弹拳·瞬天/日轮流星闪冲)解锁后仍被X锁链误判为V=0.30卡死的视觉Bug；同步钢塔F15-F30 v1.1脚本"
 }
