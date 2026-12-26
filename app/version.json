@@ -1,10 +1,10 @@
 {
-  "versionCode": 89,
-  "versionName": "2.3.10",
+  "versionCode": 90,
+  "versionName": "2.3.11",
   "apkUrl": "https://cdn.jsdelivr.net/gh/sonic700/clicker-scripts@main/app/PMEXAxisClicker-latest.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/sonic700/clicker-scripts/main/app/PMEXAxisClicker-latest.apk",
-  "sha256": "2DA3DA75A44A0D1DF49811E98DB0DA51E3E90050269DB0BD287C9509DAADD661",
-  "sizeBytes": 433923,
-  "releasedAt": "2026-12-26T02:06:00+08:00",
-  "changelog": "1) 修复 Signal V3 对 2G/3G/4G 耗气招式仅凭 VFX 闪烁变暗误确认入队导致漏招卡 BC=1 的问题（F30 R10.2 白翼之燕返等高耗气招式现在必须有真实扣气或白圈>=0.18 才确认入队）；2) F30 水君脚本(fly_f30_boss) 为 R11.3/R12.3 青木补充 skipIfDead 保险，确保残局绝不因切人暂停。"
+  "sha256": "7F9FB41C768C1D5DD63E4909EE7811C01626F3F42128F6E51F3F8F6A12C5C32F",
+  "sizeBytes": 471027,
+  "releasedAt": "2026-12-26T10:55:16+08:00",
+  "changelog": "1) 修复一般系(蓄力/守住)与恶系(暗黑爆破/咬住/月光之暗袭要害/怒火中烧等)低饱和度招式按钮被误判为未亮起导致的开局卡死；2) 同步支持 2 号格双同步招(吞下・暴饮 / 飞水手里剑・疾风)银色 X 锁链识别，防止未解锁时误判亮起。"
 }
