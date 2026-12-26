@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-26T23:50:24+08:00",
+  "updatedAt": "2026-12-26T23:55:33+08:00",
   "scripts": [
     {
       "id": "dark_tower_f28",
@@ -242,8 +242,8 @@
       "taps": 93,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "0c059c63aa9b692a7e0629717fcbb5f5ae6d04a7fc6434b1ed033ff85033c99f",
-      "updatedAt": "2026-12-26T23:49:59+08:00"
+      "sha256": "1fc97ef92ed9d716690c3987cdb635e94ad7bfbcdbd10fe7e8fb3c5c1358790f",
+      "updatedAt": "2026-12-26T23:55:29+08:00"
     },
     {
       "id": "steel_f30_boss",

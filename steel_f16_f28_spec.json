@@ -2141,7 +2141,7 @@
       "step": 12,
       "round": 4,
       "slotInRound": 3,
-      "label": "辙「鐵蹄光線」",
+      "label": "辙「鐵蹄光線」(FMN·实际0G)",
       "actorSlot": 2,
       "moveId": 796,
       "moveName": "鐵蹄光線",
@@ -2150,7 +2150,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 4,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -2176,7 +2176,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点辙「鐵蹄光線」"
+          "comment": "点辙「鐵蹄光線」(FMN·实际0G)"
         }
       ]
     },
@@ -2227,7 +2227,7 @@
       "step": 14,
       "round": 5,
       "slotInRound": 2,
-      "label": "豪「淘金潮」",
+      "label": "豪「淘金潮」(FMN·实际0G)",
       "actorSlot": 1,
       "moveId": 874,
       "moveName": "淘金潮",
@@ -2236,7 +2236,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 4,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -2262,7 +2262,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点豪「淘金潮」"
+          "comment": "点豪「淘金潮」(FMN·实际0G)"
         }
       ]
     },
@@ -2528,7 +2528,7 @@
       "step": 21,
       "round": 7,
       "slotInRound": 3,
-      "label": "辙「鐵蹄光線」",
+      "label": "辙「鐵蹄光線」(FMN·实际0G)",
       "actorSlot": 2,
       "moveId": 796,
       "moveName": "鐵蹄光線",
@@ -2537,7 +2537,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 4,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -2563,7 +2563,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点辙「鐵蹄光線」"
+          "comment": "点辙「鐵蹄光線」(FMN·实际0G)"
         }
       ]
     },
@@ -2571,7 +2571,7 @@
       "step": 22,
       "round": 8,
       "slotInRound": 1,
-      "label": "豪「帕希歐的團結」",
+      "label": "豪「帕希歐的團結」(FMN·实际0G)",
       "actorSlot": 1,
       "moveId": 8229,
       "moveName": "帕希歐的團結",
@@ -2580,7 +2580,7 @@
       "target": "none",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 2,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -2606,7 +2606,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点豪「帕希歐的團結」"
+          "comment": "点豪「帕希歐的團結」(FMN·实际0G)"
         }
       ]
     },
@@ -2892,7 +2892,7 @@
       "step": 29,
       "round": 10,
       "slotInRound": 2,
-      "label": "豪「帕希歐的團結」",
+      "label": "豪「帕希歐的團結」(FMN·实际0G)",
       "actorSlot": 1,
       "moveId": 8229,
       "moveName": "帕希歐的團結",
@@ -2901,7 +2901,7 @@
       "target": "none",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 2,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -2927,7 +2927,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点豪「帕希歐的團結」"
+          "comment": "点豪「帕希歐的團結」(FMN·实际0G)"
         }
       ]
     },
@@ -3117,7 +3117,7 @@
       "step": 34,
       "round": 12,
       "slotInRound": 1,
-      "label": "辙「鐵蹄光線」",
+      "label": "辙「鐵蹄光線」(FMN·实际0G)",
       "actorSlot": 2,
       "moveId": 796,
       "moveName": "鐵蹄光線",
@@ -3126,7 +3126,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 4,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -3152,7 +3152,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点辙「鐵蹄光線」"
+          "comment": "点辙「鐵蹄光線」(FMN·实际0G)"
         }
       ]
     },
@@ -3246,7 +3246,7 @@
       "step": 37,
       "round": 13,
       "slotInRound": 1,
-      "label": "豪「淘金潮」",
+      "label": "豪「淘金潮」(FMN·实际0G)",
       "actorSlot": 1,
       "moveId": 874,
       "moveName": "淘金潮",
@@ -3255,7 +3255,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 4,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -3281,7 +3281,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点豪「淘金潮」"
+          "comment": "点豪「淘金潮」(FMN·实际0G)"
         }
       ]
     },
@@ -3289,7 +3289,7 @@
       "step": 38,
       "round": 13,
       "slotInRound": 2,
-      "label": "辙「鐵蹄光線」",
+      "label": "辙「鐵蹄光線」(FMN·实际0G)",
       "actorSlot": 2,
       "moveId": 796,
       "moveName": "鐵蹄光線",
@@ -3298,7 +3298,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 4,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -3324,7 +3324,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点辙「鐵蹄光線」"
+          "comment": "点辙「鐵蹄光線」(FMN·实际0G)"
         }
       ]
     },
@@ -3461,7 +3461,7 @@
       "step": 42,
       "round": 14,
       "slotInRound": 3,
-      "label": "吾「鐵頭」(FMN·实际0G)",
+      "label": "吾「鐵頭」",
       "actorSlot": 0,
       "moveId": 442,
       "moveName": "鐵頭",
@@ -3470,7 +3470,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 0,
+      "gaugeCost": 3,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -3496,7 +3496,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」(FMN·实际0G)"
+          "comment": "点吾「鐵頭」"
         }
       ]
     },
@@ -3590,7 +3590,7 @@
       "step": 45,
       "round": 15,
       "slotInRound": 3,
-      "label": "吾「鐵頭」(FMN·实际0G)",
+      "label": "吾「鐵頭」",
       "actorSlot": 0,
       "moveId": 442,
       "moveName": "鐵頭",
@@ -3599,7 +3599,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 0,
+      "gaugeCost": 3,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": true,
@@ -3625,7 +3625,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」(FMN·实际0G)"
+          "comment": "点吾「鐵頭」"
         }
       ]
     }
