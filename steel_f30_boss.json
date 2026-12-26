@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "steel_f30_boss",
-  "name": "钢塔 F30 Boss 水君 稳轴版（Lv200+3★钢装）",
+  "name": "钢塔 F30 Boss 水君 稳轴版（Lv200+3★钢装·v1.1）",
   "stage": "帕希欧高塔 钢系 30F Boss (水君 195.8万HP)",
   "resolution": {
     "width": 1200,
@@ -13,7 +13,7 @@
     2,
     1
   ],
-  "notes": "左(2号位)：3宝波琵&铁辙迹(击中要害时威力提升2, 64/66E, 盘内(2,-6)击中要害无效) | 中(3号位)：3宝小阳&奈克洛兹玛(击中要害无效, 66/66E, 全程同盘) | 右(1号位)：4宝阿尔大吾&巨金怪(击中要害时威力提升2, 67/68E, 全程同盘)\n【门槛说明】F30 水君血量195.8万且敌2拍后全招式3.0×，需全队 Lv200 + 常规 3★ 钢技能装备（实测 ≥100HP / 70攻特攻 / 50双防 / 12%招拍增伤 即可稳过）。\n【核心机制】大吾与小阳与F15–F29完全共用同一套石盘；R8延后开EX钢领域→R9波琵拍续+30bc→R11小阳4拍100万+与R12.3日轮流星闪冲55万+全吃EX钢领域；R13大吾伤药+小阳晨光双满血硬吃水君2拍；R15小阳5拍吃斗阵清双翼→R16日轮流星闪冲稳收水君。\n【验证门槛】Lv200 + 3★ 12%钢装 9/9角点 + 200/200双随机MC(never/random) + 0.6~1.6延迟压测 100%通关、0违规。",
+  "notes": "左(2号位)：3宝波琵&铁辙迹(击中要害时威力提升2, 64/66E, 盘内(2,-6)击中要害无效) | 中(3号位)：3宝小阳&奈克洛兹玛(击中要害无效, 66/66E, 全程同盘) | 右(1号位)：4宝阿尔大吾&巨金怪(击中要害时威力提升2, 67/68E, 全程同盘)\n【v1.1 实机修复】R1.3改铁蹄光线消除转转之铁头开局锁链，R2.1改铁头(FMN·0G)合法解锁子弹拳·瞬天，R4/R6/R8三发子弹拳全程亮灯。\n【门槛说明】F30 水君血量195.8万且敌2拍后全招式3.0×，需全队 Lv200 + 3★ 钢技能装备（实测 ≥100HP / 80攻特攻 / 50双防 / 15%招拍增伤 即可9/9+100% MC稳过）。\n【验证门槛】Lv200 + 3★ 15%钢装 9/9角点 + 200/200双随机MC(never/random) + 0.6~1.6延迟压测 100%通关、0违规。",
   "team": [
     {
       "slot": 0,
@@ -1748,16 +1748,16 @@
       "step": 3,
       "round": 1,
       "slotInRound": 3,
-      "label": "辙「轉轉之鐵頭」",
+      "label": "辙「鐵蹄光線」",
       "actorSlot": 2,
-      "moveId": 6212,
-      "moveName": "轉轉之鐵頭",
+      "moveId": 796,
+      "moveName": "鐵蹄光線",
       "moveType": "normal",
-      "moveSlot": 3,
+      "moveSlot": 1,
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 2,
+      "gaugeCost": 4,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -1778,12 +1778,12 @@
         {
           "action": "tap",
           "x": 158,
-          "y": 2394,
+          "y": 2175,
           "x2": 158,
-          "y2": 2394,
+          "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点辙「轉轉之鐵頭」"
+          "comment": "点辙「鐵蹄光線」"
         }
       ]
     },
@@ -1791,12 +1791,12 @@
       "step": 4,
       "round": 2,
       "slotInRound": 1,
-      "label": "吾「子彈拳・瞬天」",
+      "label": "吾「鐵頭」(FMN·实际0G)",
       "actorSlot": 0,
-      "moveId": 6077,
-      "moveName": "子彈拳・瞬天",
+      "moveId": 442,
+      "moveName": "鐵頭",
       "moveType": "normal",
-      "moveSlot": 3,
+      "moveSlot": 1,
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
@@ -1821,12 +1821,12 @@
         {
           "action": "tap",
           "x": 666,
-          "y": 2394,
+          "y": 2175,
           "x2": 666,
-          "y2": 2394,
+          "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「子彈拳・瞬天」"
+          "comment": "点吾「鐵頭」(FMN·实际0G)"
         }
       ]
     },
@@ -2006,16 +2006,16 @@
       "step": 9,
       "round": 3,
       "slotInRound": 3,
-      "label": "辙「鐵蹄光線」",
+      "label": "辙「轉轉之鐵頭」",
       "actorSlot": 2,
-      "moveId": 796,
-      "moveName": "鐵蹄光線",
+      "moveId": 6212,
+      "moveName": "轉轉之鐵頭",
       "moveType": "normal",
-      "moveSlot": 1,
+      "moveSlot": 3,
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 4,
+      "gaugeCost": 2,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -2036,12 +2036,12 @@
         {
           "action": "tap",
           "x": 158,
-          "y": 2175,
+          "y": 2394,
           "x2": 158,
-          "y2": 2175,
+          "y2": 2394,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点辙「鐵蹄光線」"
+          "comment": "点辙「轉轉之鐵頭」"
         }
       ]
     },
@@ -2565,13 +2565,13 @@
       "step": 22,
       "round": 8,
       "slotInRound": 1,
-      "label": "吾「傷藥」→阿尔大吾(1号位)",
+      "label": "吾「子彈拳・瞬天」",
       "actorSlot": 0,
-      "moveId": 19000,
-      "moveName": "傷藥",
-      "moveType": "potion",
-      "moveSlot": 2,
-      "target": "ally_0",
+      "moveId": 6077,
+      "moveName": "子彈拳・瞬天",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
       "gaugeCost": 0,
@@ -2594,23 +2594,13 @@
         },
         {
           "action": "tap",
-          "x": 1042,
-          "y": 2175,
-          "x2": 1042,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 320,
-          "comment": "点傷藥，等待选人弹窗"
-        },
-        {
-          "action": "tap",
-          "x": 885,
-          "y": 2304,
-          "x2": 885,
-          "y2": 2304,
+          "x": 666,
+          "y": 2394,
+          "x2": 666,
+          "y2": 2394,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "选择目标：阿尔大吾(1号位)(right)"
+          "comment": "点吾「子彈拳・瞬天」"
         }
       ]
     },
@@ -2757,16 +2747,16 @@
       "step": 26,
       "round": 9,
       "slotInRound": 2,
-      "label": "吾「鐵頭」",
+      "label": "吾「傷藥」→阿尔大吾(1号位)",
       "actorSlot": 0,
-      "moveId": 442,
-      "moveName": "鐵頭",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "enemy_C",
+      "moveId": 19000,
+      "moveName": "傷藥",
+      "moveType": "potion",
+      "moveSlot": 2,
+      "target": "ally_0",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 3,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -2786,13 +2776,23 @@
         },
         {
           "action": "tap",
-          "x": 666,
+          "x": 1042,
           "y": 2175,
-          "x2": 666,
+          "x2": 1042,
           "y2": 2175,
           "durationMs": 60,
+          "delayAfterMs": 320,
+          "comment": "点傷藥，等待选人弹窗"
+        },
+        {
+          "action": "tap",
+          "x": 885,
+          "y": 2304,
+          "x2": 885,
+          "y2": 2304,
+          "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」"
+          "comment": "选择目标：阿尔大吾(1号位)(right)"
         }
       ]
     },
