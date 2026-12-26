@@ -3,19 +3,19 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-26T10:06:43+08:00",
+  "updatedAt": "2026-12-26T11:50:30+08:00",
   "scripts": [
     {
       "id": "dark_tower_f28",
       "name": "恶塔 F28 物理无效（火鸟+阿尔N+恶食王）",
       "stage": "帕希欧高塔 · 恶属性 F28（物理无效）",
       "file": "dark_tower_f28.json",
-      "steps": 55,
-      "taps": 110,
+      "steps": 60,
+      "taps": 121,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "85a05204b8c6f87d3ffae7e8aac2f2546ad99250eee86e3d375bf3a9e6e70fe8",
-      "updatedAt": "2026-12-26T10:06:10+08:00"
+      "sha256": "c6baaf35da3d7356e773fb0f258918cd54c7c5f88565989cda21fd8ed3ddd52a",
+      "updatedAt": "2026-12-26T11:49:55+08:00"
     },
     {
       "id": "dark_tower_f29",
@@ -27,7 +27,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "d8b9478754522c7f13d007f8fc73d8c34d38d2fc8982522a09fbabf53f7b238b",
-      "updatedAt": "2026-12-26T10:06:18+08:00"
+      "updatedAt": "2026-12-26T11:50:03+08:00"
     },
     {
       "id": "dark_tower_f30",
@@ -39,7 +39,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "a004f0e49bef3b40f4daa3e0dd88b755d00adfa43e8f5d51cb9595fa3ac30624",
-      "updatedAt": "2026-12-26T10:06:23+08:00"
+      "updatedAt": "2026-12-26T11:50:08+08:00"
     },
     {
       "id": "dc_grass_3v3_guoweicha",
