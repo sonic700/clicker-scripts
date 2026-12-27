@@ -1,9 +1,9 @@
 {
-  "versionCode": 97,
-  "versionName": "2.4.0",
+  "versionCode": 98,
+  "versionName": "2.4.1",
   "apkFile": "app/PMEXAxisClicker-latest.apk",
   "sizeBytes": 545089,
-  "sha256": "2c9c64beafe4d9f049f144a3ad58e2a4dd2885b1d9cb6c3b4093d997a22e98f4",
-  "updatedAt": "2026-12-27T18:00:35+08:00",
-  "changelog": "v2.4.0: 新增「传说连战自动连打（147/258/369）」功能！支持自定义目标打多少个（场数）与起始队号，自动识别傳說冒險3-Boss页与CLEAR状态、零惯性精准滚动选择1~100预设队、进战自动开AUTO+3倍速、战后自动点OK/报酬/3连胜弹窗，专属悬浮窗实时显示当前第几轮、总进度与队号→Boss映射。"
+  "sha256": "feeb1026399423ccdb2a1e427b5d57313e707a0d2a746d7998e5fb911e00dc5b",
+  "updatedAt": "2026-12-27T18:29:39+08:00",
+  "changelog": "v2.4.1: 实机核验3连胜「已贏得所有對戰」金色OK弹窗(y=1910)，将传说连战弹窗识别升级为y=1620~2560连续金/青色按钮扫描（彻底杜绝白底误判并覆盖任意高度的3连胜/报酬/升级弹窗），统一HUB与结算弹窗的SafeArea锚点。"
 }
