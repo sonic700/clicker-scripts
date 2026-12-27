@@ -1,9 +1,9 @@
 {
-  "versionCode": 100,
-  "versionName": "2.5.1",
+  "versionCode": 101,
+  "versionName": "2.5.2",
   "apkFile": "app/PMEXAxisClicker-latest.apk",
   "sizeBytes": 549185,
-  "sha256": "3578af37305eb59048945df854299dbbaf320e0318bbd83bef54a90af8443986",
-  "updatedAt": "2026-12-27T19:37:00+08:00",
-  "changelog": "v2.5.1: 修复传说连战在无挖孔屏/MuMu(cutoutTop=0)下因参考刘海偏移误设134px导致主页(3 Boss)无法识别并误点底部(600,2400)的致命Bug；收紧青色弹窗阈值防误判背景网格；实机验证主页→Boss1→OCR选No.1→自动出发全链路通过。"
+  "sha256": "1ce9294f01b1b571dbe5cf4b5116fe7084f34ba24a817f39d31637e2387629b5",
+  "updatedAt": "2026-12-27T19:43:30+08:00",
+  "changelog": "v2.5.2: 修复无障碍截屏回退(未开高速录屏时)因轮询<1000ms反复撞上 Android 12 截屏冷却导致的 16s~80s 卡确认/卡选队问题（改为 1120ms 精准节流+防死锁看门狗）；同步修正战斗顶栏(暂停/倍速/AUTO)至 cutoutTop=0 基准坐标，14/14 实机界面 100% 秒识别。"
 }
