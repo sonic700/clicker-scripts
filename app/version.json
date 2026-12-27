@@ -1,9 +1,9 @@
 {
-  "versionCode": 96,
-  "versionName": "2.3.17",
+  "versionCode": 97,
+  "versionName": "2.4.0",
   "apkFile": "app/PMEXAxisClicker-latest.apk",
-  "sizeBytes": 512242,
-  "sha256": "a12e632536083d6bf1d7c9f9ad284f8a5216fb7c64792ed63f4f73539d27a70c",
-  "updatedAt": "2026-12-26T23:49:59+08:00",
-  "changelog": "v2.3.17: 收紧钢系同步招X锁链本体亮度护栏(bodyV>=0.49即判解锁，彻底解决子弹拳·瞬天首次卡10秒)；同步钢塔F15-F30 v1.2省气版脚本(全战0G铁头FMN + 解决R1吃气卡槽)"
+  "sizeBytes": 545089,
+  "sha256": "2c9c64beafe4d9f049f144a3ad58e2a4dd2885b1d9cb6c3b4093d997a22e98f4",
+  "updatedAt": "2026-12-27T18:00:35+08:00",
+  "changelog": "v2.4.0: 新增「传说连战自动连打（147/258/369）」功能！支持自定义目标打多少个（场数）与起始队号，自动识别傳說冒險3-Boss页与CLEAR状态、零惯性精准滚动选择1~100预设队、进战自动开AUTO+3倍速、战后自动点OK/报酬/3连胜弹窗，专属悬浮窗实时显示当前第几轮、总进度与队号→Boss映射。"
 }
