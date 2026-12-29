@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-30T00:40:02+08:00",
+  "updatedAt": "2026-12-30T01:15:42+08:00",
   "scripts": [
     {
       "id": "dark_tower_f28",
@@ -232,6 +232,114 @@
       "gameSpeed": 3,
       "sha256": "7fc529c5b6645609e4917591cd1aeaf7b71d1e5270755b48f0571381cfa43e53",
       "updatedAt": "2026-12-26T20:53:46+08:00"
+    },
+    {
+      "id": "normal_f32",
+      "name": "一般塔 F32 · v2.0",
+      "stage": "一般属性塔 F32",
+      "file": "normal_f32.json",
+      "steps": 36,
+      "taps": 93,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "e48d0fbc1b9c4b2b43ffd90bf83f42aa17fddeabd90fb1e56a4cfdd80fea2711",
+      "updatedAt": "2026-12-30T01:15:42+08:00"
+    },
+    {
+      "id": "normal_f33",
+      "name": "一般塔 F33 · v2.0",
+      "stage": "一般属性塔 F33",
+      "file": "normal_f33.json",
+      "steps": 45,
+      "taps": 116,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "0f1ee8cf05df04251f9da100d44878743b85ba4df51eadb2fddebbe5017de674",
+      "updatedAt": "2026-12-30T01:15:42+08:00"
+    },
+    {
+      "id": "normal_f34",
+      "name": "一般塔 F34 · v2.0",
+      "stage": "一般属性塔 F34",
+      "file": "normal_f34.json",
+      "steps": 36,
+      "taps": 93,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "5858f756818027bc00c7a6b1a2393044b6f8c271c9da8ebe52d869e4788b8a67",
+      "updatedAt": "2026-12-30T01:15:42+08:00"
+    },
+    {
+      "id": "normal_f35",
+      "name": "一般塔 F35 · v2.0",
+      "stage": "一般属性塔 F35",
+      "file": "normal_f35.json",
+      "steps": 48,
+      "taps": 124,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "4402d1304b224847ef9a05baabc04f1cba6c2186727a51911012fa211ff1afbb",
+      "updatedAt": "2026-12-30T01:15:42+08:00"
+    },
+    {
+      "id": "normal_f36",
+      "name": "一般塔 F36 · v2.0",
+      "stage": "一般属性塔 F36",
+      "file": "normal_f36.json",
+      "steps": 36,
+      "taps": 93,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "f3dc77e0830509e5ae02d415f520ba9abbc7adfae6b13fedd3102f1a10ac521a",
+      "updatedAt": "2026-12-30T01:15:42+08:00"
+    },
+    {
+      "id": "normal_f37",
+      "name": "一般塔 F37 · v2.0",
+      "stage": "一般属性塔 F37",
+      "file": "normal_f37.json",
+      "steps": 51,
+      "taps": 132,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "a8e86e01f2b4d24e0887c00d0df60898b09ba8aea1969fe4774b0772b07d1a9d",
+      "updatedAt": "2026-12-30T01:15:42+08:00"
+    },
+    {
+      "id": "normal_f38",
+      "name": "一般塔 F38 · v2.0",
+      "stage": "一般属性塔 F38",
+      "file": "normal_f38.json",
+      "steps": 39,
+      "taps": 101,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "4f58c8bc834715220b06eaae5ef45e9db9c542cd02e0b022408282517a0065c9",
+      "updatedAt": "2026-12-30T01:15:42+08:00"
+    },
+    {
+      "id": "normal_f39",
+      "name": "一般塔 F39 · v2.0",
+      "stage": "一般属性塔 F39",
+      "file": "normal_f39.json",
+      "steps": 48,
+      "taps": 124,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "1484e6cb10e07a6be4542c870b26bdcb9fb3600f8da49f5230a3aecdbc0ba012",
+      "updatedAt": "2026-12-30T01:15:42+08:00"
+    },
+    {
+      "id": "normal_f40",
+      "name": "一般塔 F40 · v2.0",
+      "stage": "一般属性塔 F40",
+      "file": "normal_f40.json",
+      "steps": 39,
+      "taps": 100,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "ab820bde48858840c5397aac96aac0a0de4a332357ed6ac850ff246667fe6f4a",
+      "updatedAt": "2026-12-30T01:15:42+08:00"
     },
     {
       "id": "steel_f15_f27_phys",
