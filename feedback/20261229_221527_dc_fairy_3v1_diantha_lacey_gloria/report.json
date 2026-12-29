@@ -1,0 +1,23 @@
+{
+  "reportId": "20261229_221527_dc_fairy_3v1_diantha_lacey_gloria",
+  "folder": "feedback\/20261229_221527_dc_fairy_3v1_diantha_lacey_gloria",
+  "createdAt": "2026-12-29T22:15:27+08:00",
+  "appVersion": "v2.5.3 (102)",
+  "device": "Xiaomi 23127PN0CC (Android 17)",
+  "screen": "1200x2670",
+  "runMode": "SMART_VISION",
+  "offset": "(0,0)",
+  "scriptId": "dc_fairy_3v1_diantha_lacey_gloria",
+  "scriptName": "★单妖精 3v1 满充 0凹0卡气最优（阿尔沙奈朵\/紫钰\/25A小优 · 19步）",
+  "scriptStage": "伤害挑战 3v1 弱妖精 · 满充 & 艾路雷朵 (180s, bp=64022)",
+  "scriptFileName": "dc_fairy_3v1_diantha_lacey_gloria.json",
+  "logFileName": "run_20261229_221211.log",
+  "userNote": "",
+  "files": [
+    "report.json",
+    "battle.log",
+    "script.json",
+    "fail_20261229_221411_s16.jpg",
+    "snap_20261229_221356_s16_cutscene_end.jpg"
+  ]
+}
