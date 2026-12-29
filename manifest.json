@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-27T09:43:13+08:00",
+  "updatedAt": "2026-12-29T22:01:47+08:00",
   "scripts": [
     {
       "id": "dark_tower_f28",
@@ -40,6 +40,18 @@
       "gameSpeed": 3,
       "sha256": "a004f0e49bef3b40f4daa3e0dd88b755d00adfa43e8f5d51cb9595fa3ac30624",
       "updatedAt": "2026-12-26T20:53:46+08:00"
+    },
+    {
+      "id": "dc_fairy_3v1_diantha_lacey_gloria",
+      "name": "★单妖精 3v1 满充 0凹0卡气最优（阿尔沙奈朵/紫钰/25A小优 · 19步）",
+      "stage": "伤害挑战 3v1 弱妖精 · 满充 & 艾路雷朵 (180s, bp=64022)",
+      "file": "dc_fairy_3v1_diantha_lacey_gloria.json",
+      "steps": 19,
+      "taps": 39,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "45b86c51004e9bf6a5f4fc6d45fde64600527a2f0f7b9da6c79220e8061d3123",
+      "updatedAt": "2026-12-29T22:01:03+08:00"
     },
     {
       "id": "dc_grass_3v3_guoweicha",
