@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "normal_f35",
-  "name": "一般塔 F35 · v2.0",
+  "name": "一般塔 F35 · v2.5",
   "stage": "一般属性塔 F35",
   "resolution": {
     "width": 1200,
@@ -1147,23 +1147,23 @@
       "gridCoords": [
         [
           -2,
-          -3
+          -1
         ],
         [
           -2,
-          -1
+          0
         ],
         [
-          -1,
-          -3
+          -2,
+          2
         ],
         [
-          -1,
-          -2
+          -2,
+          3
         ],
         [
-          -1,
-          -1
+          -2,
+          4
         ],
         [
           -1,
@@ -1232,9 +1232,13 @@
         [
           3,
           -1
+        ],
+        [
+          3,
+          0
         ]
       ],
-      "gridSummary": "3宝 · 22格 · 66/66 E",
+      "gridSummary": "3宝 · 23格 · 66/66 E",
       "gridTiles": [
         [
           -3,
@@ -1314,7 +1318,7 @@
           "y",
           10,
           3,
-          1,
+          0,
           "依攻擊升幅拍組招式↑"
         ],
         [
@@ -1341,7 +1345,7 @@
           "b",
           2,
           1,
-          0,
+          1,
           "速度 + 5"
         ],
         [
@@ -1350,7 +1354,7 @@
           "b",
           2,
           1,
-          0,
+          1,
           "防禦 + 5"
         ],
         [
@@ -1359,7 +1363,7 @@
           "g",
           3,
           1,
-          0,
+          1,
           "多屬性攻擊・神纏：威力 + 4"
         ],
         [
@@ -1368,7 +1372,7 @@
           "y",
           8,
           2,
-          0,
+          1,
           "攻擊時賦予麻痺4"
         ],
         [
@@ -1386,7 +1390,7 @@
           "b",
           2,
           1,
-          1,
+          0,
           "防禦 + 5"
         ],
         [
@@ -1395,7 +1399,7 @@
           "g",
           3,
           1,
-          1,
+          0,
           "撕裂爪・天爪：威力 + 4"
         ],
         [
@@ -1404,7 +1408,7 @@
           "b",
           2,
           1,
-          1,
+          0,
           "特防 + 5"
         ],
         [
@@ -1683,7 +1687,7 @@
           "b",
           2,
           1,
-          0,
+          1,
           "防禦 + 5"
         ],
         [
@@ -4295,13 +4299,13 @@
       "step": 27,
       "round": 9,
       "slotInRound": 3,
-      "label": "浴衣青木·溫馨之撒嬌",
+      "label": "浴衣青木·傷藥→浴衣青木",
       "actorSlot": 1,
-      "moveId": 6193,
-      "moveName": "溫馨之撒嬌",
-      "moveType": "normal",
-      "moveSlot": 3,
-      "target": "enemy_C",
+      "moveId": 19000,
+      "moveName": "傷藥",
+      "moveType": "potion",
+      "moveSlot": 2,
+      "target": "ally_1",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
       "gaugeCost": 0,
@@ -4324,13 +4328,23 @@
         },
         {
           "action": "tap",
-          "x": 412,
-          "y": 2394,
-          "x2": 412,
-          "y2": 2394,
+          "x": 788,
+          "y": 2175,
+          "x2": 788,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 320,
+          "comment": "点傷藥"
+        },
+        {
+          "action": "tap",
+          "x": 602,
+          "y": 2304,
+          "x2": 602,
+          "y2": 2304,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点溫馨之撒嬌"
+          "comment": "选择目标：浴衣青木 & 树枕尾熊"
         }
       ]
     },
@@ -4689,13 +4703,13 @@
       "step": 35,
       "round": 12,
       "slotInRound": 2,
-      "label": "浴衣青木·傷藥→浴衣青木",
+      "label": "浴衣青木·溫馨之撒嬌",
       "actorSlot": 1,
-      "moveId": 19000,
-      "moveName": "傷藥",
-      "moveType": "potion",
-      "moveSlot": 2,
-      "target": "ally_1",
+      "moveId": 6193,
+      "moveName": "溫馨之撒嬌",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
       "gaugeCost": 0,
@@ -4718,23 +4732,13 @@
         },
         {
           "action": "tap",
-          "x": 788,
-          "y": 2175,
-          "x2": 788,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 320,
-          "comment": "点傷藥"
-        },
-        {
-          "action": "tap",
-          "x": 602,
-          "y": 2304,
-          "x2": 602,
-          "y2": 2304,
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "选择目标：浴衣青木 & 树枕尾熊"
+          "comment": "点溫馨之撒嬌"
         }
       ]
     },
@@ -5232,7 +5236,7 @@
       "step": 46,
       "round": 16,
       "slotInRound": 1,
-      "label": "周年小青·晶光星群→中敌 (FMN 0G)",
+      "label": "周年小青·晶光星群→中敌",
       "actorSlot": 0,
       "moveId": 906,
       "moveName": "晶光星群",
@@ -5241,7 +5245,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 0,
+      "gaugeCost": 4,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
