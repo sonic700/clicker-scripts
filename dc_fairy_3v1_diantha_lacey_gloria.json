@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "dc_fairy_3v1_diantha_lacey_gloria",
-  "name": "★单妖精 3v1 满充 v4 900w冲榜版（阿尔沙奈朵/紫钰/25A小优 · 21步）",
+  "name": "★单妖精 3v1 满充 v5 不抢拍876w稳核版（阿尔沙奈朵/紫钰/25A小优 · 20步）",
   "stage": "伤害挑战 3v1 弱妖精 · 满充 & 艾路雷朵 (180s, bp=64022)",
   "resolution": {
     "width": 1200,
@@ -13,7 +13,7 @@
     1,
     0
   ],
-  "notes": "左(1号位)：5宝紫钰&布鲁皇(首次上场时计数加速1, 70/70E) | 中(2号位·默认展开)：5宝阿尔卡露妮&沙奈朵(效果绝佳时威力提升3, 70/70E) | 右(3号位)：5宝25A小优&闪焰王牌(首次上场时计数加速1, 22/70E极速0弹窗盘)\n【★3v1 弱妖精·满充 v4 900w冲榜版（卡洛斯+伽勒尔双斗阵 + 双1.5×特爆 + 紫钰+120%拍 · 21步）】\n• 阿尔沙奈朵 70/70E 新增 (-3,-2)「卡洛斯斗阵(特殊)」1.20×，与小优入场「伽勒尔斗阵(防御)」1.10× 实机叠乘为 1.32×（天轮 #1 262w→309w）。\n• 消除 R6→R7 预排偷动：把「流星 #2」移至 R6.3 (BC 3→0, 特爆2层)，由敌6十字剪自然耗至1层，R7.1 [S4] 沙拍 → R7.2 紫魔法闪耀 → R7.3 沙天轮 #2 稳吃 1.50× 特爆（273w→402w）！\n• R5.2 改用 25A小优「火热起来吧～！？」(4.8bc极速0G) 取代0伤火焰球，[S3] 紫钰拍 70/70E 换装 (2,2) 降幅拍招+120%（7.2w→30.0w）。\n• 站位、潜能、25A小优 22/70E 石盘全部不变：左 = 紫钰，中 = 阿尔沙奈朵（默认展开），右 = 25A小优。",
+  "notes": "左(1号位)：5宝紫钰&布鲁皇(首次上场时计数加速1, 68/70E；不改盘沿用v4盘也可跑859w均值) | 中(2号位·默认展开)：5宝阿尔卡露妮&沙奈朵(效果绝佳时威力提升3, 70/70E) | 右(3号位)：5宝25A小优&闪焰王牌(首次上场时计数加速1, 22/70E极速0弹窗盘)\n【★3v1 弱妖精·满充 v5 不抢拍876w稳核版（3拍20步 · 全程零抢拍 · 天轮#2双层特爆+伽勒尔+EX妖精）】\n• 根治 v4 实机 (20261229_235413) 问题：v4 的 R7.1 [S4]沙拍 → R7.2 紫 → R7.3 沙天轮#2 需等沙拍后10.5s解暗导致地震先出手，不抢拍必丢特爆；新引擎已新增同回合拍后自重排门禁拦截。\n• v5 全程 0 次同回合拍后自重排、0 次抢拍：S1 沙(卡洛斯1.20×) → S2 优(伽勒尔1.10×, 天轮#1吃1.32×双斗阵) → S3 沙@R5.3(-6特防保底, SB6, 10拍强) → 敌5结束后全新回合 R6.1 光辉(+3蓝) → R6.2 流星#2(满10蓝, 挂2层特爆!) → R6.3 天轮#2(SB6/稳吃1.5×特爆+伽勒尔1.10×+EX妖精3.0×，约t=158bc结算，余量充裕!)。\n• 石盘微调：沙奈朵仅将 (2,3) 换为 (-1,4)「拍后赋予特殊增强(1)9」保天轮#2满10蓝；紫钰换装 68/70E 降防增伤盘(-3,4)/( -2,4)；25A小优 22/70E 及3人潜能/站位完全不变。",
   "team": [
     {
       "slot": 0,
@@ -630,11 +630,11 @@
           -5
         ],
         [
-          1,
-          3
+          -1,
+          4
         ],
         [
-          2,
+          1,
           3
         ],
         [
@@ -859,7 +859,7 @@
           "y",
           10,
           3,
-          0,
+          1,
           "拍組招式後賦予特殊增強(1)9"
         ],
         [
@@ -1048,7 +1048,7 @@
           "y",
           10,
           3,
-          1,
+          0,
           "依特攻升幅拍組招式↑"
         ],
         [
@@ -1124,7 +1124,7 @@
           "聖光之魔法閃耀：招式後招式計量槽增加3"
         ]
       ],
-      "gridSummary": "5LV 70/70E双斗阵盘：0E全点、(-3,-2)卡洛斯斗阵(特殊)1.20×、(1,3)3v1圣光+1蓝、(2,3)特攻拍+100%、(2,-5)特防降幅+30%、SpA+10、天轮+3、SpD+5",
+      "gridSummary": "5LV 70/70E不抢拍双斗阵盘：0E全点、(-3,-2)卡洛斯斗阵(特殊)1.20×、(-1,4)拍后特殊增强+1、(1,3)3v1圣光+1蓝、(2,-5)特防降幅+30%、SpA+10、天轮+3、SpD+5",
       "gridPng": "diantha-arc-5lv-fairy3v1-70e.png"
     },
     {
@@ -1136,12 +1136,12 @@
       "tankOrder": 1,
       "name": "紫钰",
       "pair": "紫钰 & 布鲁皇",
-      "role": "左翼EX妖精领域(3.0×) / S3 +120%拍伤翻倍降防至-6 + 全队+4蓝 / 开局MGA & -1BC",
+      "role": "左翼EX妖精领域(3.0×) / 开局MGA & -1BC / 降防辅助与魔法闪耀补伤（沿用v4盘也可跑859w均值）",
       "moveLevel": 5,
       "level": 180,
       "luckySkill": "首次上场时计数加速1（Head Start 1）",
       "luckySkillId": 15010101,
-      "gridEnergy": 70,
+      "gridEnergy": 68,
       "gridMaxEnergy": 70,
       "gridCoords": [
         [
@@ -1189,27 +1189,35 @@
           -4
         ],
         [
+          -2,
+          1
+        ],
+        [
+          -3,
+          2
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -3,
+          4
+        ],
+        [
+          -2,
+          2
+        ],
+        [
+          -2,
+          4
+        ],
+        [
           1,
           1
         ],
         [
           1,
-          2
-        ],
-        [
-          1,
-          3
-        ],
-        [
-          0,
-          3
-        ],
-        [
-          -1,
-          4
-        ],
-        [
-          2,
           2
         ],
         [
@@ -1219,6 +1227,10 @@
         [
           2,
           -1
+        ],
+        [
+          1,
+          -2
         ]
       ],
       "gridTiles": [
@@ -1255,7 +1267,7 @@
           "b",
           2,
           1,
-          0,
+          1,
           "防禦 + 5"
         ],
         [
@@ -1264,7 +1276,7 @@
           "b",
           4,
           2,
-          0,
+          1,
           "HP + 20"
         ],
         [
@@ -1273,7 +1285,7 @@
           "y",
           10,
           3,
-          0,
+          1,
           "攻擊時能力下降9"
         ],
         [
@@ -1318,7 +1330,7 @@
           "b",
           2,
           1,
-          0,
+          1,
           "特防 + 5"
         ],
         [
@@ -1327,7 +1339,7 @@
           "g",
           3,
           1,
-          0,
+          1,
           "魔法閃耀：威力 + 3"
         ],
         [
@@ -1345,7 +1357,7 @@
           "y",
           10,
           3,
-          0,
+          1,
           "特攻提升時威力提升5"
         ],
         [
@@ -1426,7 +1438,7 @@
           "y",
           10,
           4,
-          1,
+          0,
           "對手首次中拍組招式後能力下降2倍"
         ],
         [
@@ -1498,7 +1510,7 @@
           "p",
           5,
           3,
-          1,
+          0,
           "可愛就是最強之魔法閃耀：威力 + 25"
         ],
         [
@@ -1534,7 +1546,7 @@
           "b",
           2,
           1,
-          0,
+          1,
           "特攻 + 5"
         ],
         [
@@ -1579,7 +1591,7 @@
           "y",
           10,
           5,
-          1,
+          0,
           "拍組招式後賦予特殊增強(2)G9"
         ],
         [
@@ -1651,7 +1663,7 @@
           "y",
           10,
           3,
-          1,
+          0,
           "依對手能力降幅拍組招式威力提升"
         ],
         [
@@ -1709,8 +1721,8 @@
           "首次拍組招式後場地招式計量槽加速"
         ]
       ],
-      "gridSummary": "5LV 70/70E EX领域高伤拍盘：开局MGA(-1,-4)、开局-1BC(-2,-4)、(2,2)降幅拍招+120%、拍后+2蓝(1,3)、首拍降能力2倍(-1,4)、闪耀+3(2,0)、特攻+5(2,-1)",
-      "gridPng": "lacey-5lv-fairy3v1-70e.png"
+      "gridSummary": "5LV 68/70E EX领域降防盘：开局MGA(-1,-4)、开局-1BC(-2,-4)、(-3,4)攻击时能力下降9、(-2,4)特攻↑威力+50%、魔法闪耀+12、SpA+10",
+      "gridPng": "lacey-5lv-fairy3v1-68e.png"
     }
   ],
   "hudCoords": {
@@ -3283,7 +3295,7 @@
       "step": 5,
       "round": 2,
       "slotInRound": 2,
-      "label": "紫「魔法闪耀 #1」(2G/预排不卡拍/BC6→5)",
+      "label": "紫「魔法闪耀 #1」(2G/异人预排不抢拍/BC6→5)",
       "actorSlot": 2,
       "moveId": 605,
       "moveName": "魔法闪耀",
@@ -3451,7 +3463,7 @@
       "step": 9,
       "round": 3,
       "slotInRound": 3,
-      "label": "沙「月亮之力・天轮 #1」(SB5/双斗阵1.32×/1.5×特爆/EX妖精!)",
+      "label": "沙「月亮之力・天轮 #1」(SB5/异人秒预排/双斗阵1.32×/1.5×特爆!)",
       "actorSlot": 1,
       "moveId": 6208,
       "moveName": "月亮之力・天轮",
@@ -3535,7 +3547,49 @@
       "step": 11,
       "round": 4,
       "slotInRound": 2,
-      "label": "紫「伤药 #1」(0G快跳→中位沙奈朵/BC4→3)",
+      "label": "沙「圣光之魔法闪耀 #2」(Mega实耗2G/-4特防/+1蓝/BC4→3)",
+      "actorSlot": 1,
+      "moveId": 6207,
+      "moveName": "圣光之魔法闪耀",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "pipelineGroup": 7,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到沙（center）"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点沙「圣光之魔法闪耀」"
+        }
+      ]
+    },
+    {
+      "step": 12,
+      "round": 4,
+      "slotInRound": 3,
+      "label": "紫「伤药 #1」(0G快跳→中位沙奈朵/BC3→2)",
       "actorSlot": 2,
       "moveId": 19000,
       "moveName": "伤药",
@@ -3543,7 +3597,7 @@
       "moveSlot": 2,
       "target": "ally_1",
       "waitBeforeMs": 0,
-      "waitAfterMs": 1500,
+      "waitAfterMs": 4800,
       "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
@@ -3553,9 +3607,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 140,
+          "x": 141,
           "y": 2390,
-          "x2": 140,
+          "x2": 141,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -3584,10 +3638,10 @@
       ]
     },
     {
-      "step": 12,
-      "round": 4,
-      "slotInRound": 3,
-      "label": "沙「圣光之魔法闪耀 #2」(Mega实耗2G/-4特防/+3蓝/BC3→2)",
+      "step": 13,
+      "round": 5,
+      "slotInRound": 1,
+      "label": "沙「圣光之魔法闪耀 #3」(Mega实耗2G/-6特防保底/BC2→1)",
       "actorSlot": 1,
       "moveId": 6207,
       "moveName": "圣光之魔法闪耀",
@@ -3595,11 +3649,11 @@
       "moveSlot": 1,
       "target": "enemy_C",
       "waitBeforeMs": 0,
-      "waitAfterMs": 4800,
+      "waitAfterMs": 1800,
       "gaugeCost": 2,
       "waitCondition": "move_ready",
       "branchIf": "",
-      "pipelineGroup": 7,
+      "pipelineGroup": 8,
       "barrier": false,
       "targetSwitch": false,
       "taps": [
@@ -3626,58 +3680,6 @@
       ]
     },
     {
-      "step": 13,
-      "round": 5,
-      "slotInRound": 1,
-      "label": "紫「伤药 #2」(0G快跳→中位沙奈朵/BC2→1)",
-      "actorSlot": 2,
-      "moveId": 19000,
-      "moveName": "伤药",
-      "moveType": "potion",
-      "moveSlot": 2,
-      "target": "ally_1",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 1500,
-      "gaugeCost": 0,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "pipelineGroup": 8,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 141,
-          "y": 2390,
-          "x2": 141,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到紫（left）"
-        },
-        {
-          "action": "tap",
-          "x": 534,
-          "y": 2175,
-          "x2": 534,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 320,
-          "comment": "点紫「伤药」，等待选人弹窗"
-        },
-        {
-          "action": "tap",
-          "x": 602,
-          "y": 2304,
-          "x2": 602,
-          "y2": 2304,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "选择目标：阿尔套装卡露妮 & 沙奈朵（center）"
-        }
-      ]
-    },
-    {
       "step": 14,
       "round": 5,
       "slotInRound": 2,
@@ -3699,9 +3701,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 1060,
+          "x": 1058,
           "y": 2390,
-          "x2": 1060,
+          "x2": 1058,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -3723,175 +3725,7 @@
       "step": 15,
       "round": 5,
       "slotInRound": 3,
-      "label": "[S3] 紫拍组招式(SB6/EX速战BC→6/+120%拍伤/翻倍-6特防/EX+30s)",
-      "actorSlot": 2,
-      "moveId": 113100,
-      "moveName": "可爱就是最强之魔法闪耀",
-      "moveType": "sync",
-      "moveSlot": 0,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 4500,
-      "gaugeCost": 0,
-      "waitCondition": "sync_ready",
-      "branchIf": "",
-      "pipelineGroup": 9,
-      "barrier": true,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 140,
-          "y": 2390,
-          "x2": 140,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到紫（left）"
-        },
-        {
-          "action": "tap",
-          "x": 346,
-          "y": 2266,
-          "x2": 346,
-          "y2": 2266,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点紫拍组招式"
-        }
-      ]
-    },
-    {
-      "step": 16,
-      "round": 6,
-      "slotInRound": 1,
-      "label": "沙「展现生命的光辉！」(0G/-2BC→4/+3蓝)",
-      "actorSlot": 1,
-      "moveId": 11588,
-      "moveName": "展现生命的光辉！",
-      "moveType": "normal",
-      "moveSlot": 4,
-      "target": "none",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 1800,
-      "gaugeCost": 0,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "pipelineGroup": 10,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 806,
-          "y": 2390,
-          "x2": 806,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到沙（center）"
-        },
-        {
-          "action": "tap",
-          "x": 788,
-          "y": 2394,
-          "x2": 788,
-          "y2": 2394,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点沙「展现生命的光辉！」"
-        }
-      ]
-    },
-    {
-      "step": 17,
-      "round": 6,
-      "slotInRound": 2,
-      "label": "紫「魔法闪耀 #3」(2G/BC4→3)",
-      "actorSlot": 2,
-      "moveId": 605,
-      "moveName": "魔法闪耀",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 1800,
-      "gaugeCost": 2,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "pipelineGroup": 10,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 141,
-          "y": 2390,
-          "x2": 141,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到紫（left）"
-        },
-        {
-          "action": "tap",
-          "x": 158,
-          "y": 2175,
-          "x2": 158,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点紫「魔法闪耀」"
-        }
-      ]
-    },
-    {
-      "step": 18,
-      "round": 6,
-      "slotInRound": 3,
-      "label": "优「流星之电光一闪 #2」(0G/-4BC→0/满10蓝/敌6后保1层特爆!)",
-      "actorSlot": 0,
-      "moveId": 6144,
-      "moveName": "流星之电光一闪",
-      "moveType": "normal",
-      "moveSlot": 3,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 4800,
-      "gaugeCost": 0,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "pipelineGroup": 10,
-      "barrier": true,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 1060,
-          "y": 2390,
-          "x2": 1060,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到优（right）"
-        },
-        {
-          "action": "tap",
-          "x": 666,
-          "y": 2394,
-          "x2": 666,
-          "y2": 2394,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点优「流星之电光一闪」"
-        }
-      ]
-    },
-    {
-      "step": 19,
-      "round": 7,
-      "slotInRound": 1,
-      "label": "[S4] 沙拍组招式(SB7/10拍强/伽勒尔1.10×/61w+)",
+      "label": "[S3] 沙拍组招式(SB6/10拍强/伽勒尔1.10×/-6特防/53.6w)",
       "actorSlot": 1,
       "moveId": 65100,
       "moveName": "刹那光芒的神招之月亮之力",
@@ -3903,7 +3737,7 @@
       "gaugeCost": 0,
       "waitCondition": "sync_ready",
       "branchIf": "",
-      "pipelineGroup": 11,
+      "pipelineGroup": 9,
       "barrier": true,
       "targetSwitch": false,
       "taps": [
@@ -3930,10 +3764,126 @@
       ]
     },
     {
-      "step": 20,
-      "round": 7,
+      "step": 16,
+      "round": 6,
+      "slotInRound": 1,
+      "label": "沙「展现生命的光辉！」(0G/敌5后全新回合/+3蓝/不抢拍!)",
+      "actorSlot": 1,
+      "moveId": 11588,
+      "moveName": "展现生命的光辉！",
+      "moveType": "normal",
+      "moveSlot": 4,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "pipelineGroup": 10,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 788,
+          "y": 2394,
+          "x2": 788,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点沙「展现生命的光辉！」"
+        }
+      ]
+    },
+    {
+      "step": 17,
+      "round": 6,
       "slotInRound": 2,
-      "label": "紫「魔法闪耀 #4」(2G/异人秒预排/14.8w+)",
+      "label": "优「流星之电光一闪 #2」(0G/满10蓝/新挂2层特爆1.5×!)",
+      "actorSlot": 0,
+      "moveId": 6144,
+      "moveName": "流星之电光一闪",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 1800,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "pipelineGroup": 10,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1058,
+          "y": 2390,
+          "x2": 1058,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到优（right）"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2394,
+          "x2": 666,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点优「流星之电光一闪」"
+        }
+      ]
+    },
+    {
+      "step": 18,
+      "round": 6,
+      "slotInRound": 3,
+      "label": "沙「月亮之力・天轮 #2」(SB6/10拍强10蓝/稳吃1.5×特爆+伽勒尔+EX妖精!)",
+      "actorSlot": 1,
+      "moveId": 6208,
+      "moveName": "月亮之力・天轮",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 4800,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "pipelineGroup": 10,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到沙（center）"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点沙「月亮之力・天轮」"
+        }
+      ]
+    },
+    {
+      "step": 19,
+      "round": 7,
+      "slotInRound": 1,
+      "label": "紫「魔法闪耀 #3」(2G/收尾补伤)",
       "actorSlot": 2,
       "moveId": 605,
       "moveName": "魔法闪耀",
@@ -3945,7 +3895,7 @@
       "gaugeCost": 2,
       "waitCondition": "move_ready",
       "branchIf": "",
-      "pipelineGroup": 12,
+      "pipelineGroup": 11,
       "barrier": false,
       "targetSwitch": false,
       "taps": [
@@ -3972,23 +3922,23 @@
       ]
     },
     {
-      "step": 21,
+      "step": 20,
       "round": 7,
-      "slotInRound": 3,
-      "label": "沙「月亮之力・天轮 #2」(SB7/10拍强10蓝/保1.5×特爆+EX妖精3.0×!)",
+      "slotInRound": 2,
+      "label": "沙「圣光之魔法闪耀 #4」(Mega实耗2G/收尾补伤)",
       "actorSlot": 1,
-      "moveId": 6208,
-      "moveName": "月亮之力・天轮",
+      "moveId": 6207,
+      "moveName": "圣光之魔法闪耀",
       "moveType": "normal",
-      "moveSlot": 3,
+      "moveSlot": 1,
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 1800,
       "gaugeCost": 2,
       "waitCondition": "move_ready",
       "branchIf": "",
-      "pipelineGroup": 12,
-      "barrier": true,
+      "pipelineGroup": 11,
+      "barrier": false,
       "targetSwitch": false,
       "taps": [
         {
@@ -4004,12 +3954,12 @@
         {
           "action": "tap",
           "x": 412,
-          "y": 2394,
+          "y": 2175,
           "x2": 412,
-          "y2": 2394,
+          "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点沙「月亮之力・天轮」"
+          "comment": "点沙「圣光之魔法闪耀」"
         }
       ]
     }
