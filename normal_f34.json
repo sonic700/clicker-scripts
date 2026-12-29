@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "normal_f34",
-  "name": "一般塔 F34 · v2.2",
+  "name": "一般塔 F34 · v2.3",
   "stage": "一般属性塔 F34",
   "resolution": {
     "width": 1200,
@@ -3742,6 +3742,49 @@
       "step": 16,
       "round": 6,
       "slotInRound": 1,
+      "label": "阿尔格拉吉欧·這就是決心!",
+      "actorSlot": 2,
+      "moveId": 11197,
+      "moveName": "這就是決心!",
+      "moveType": "normal",
+      "moveSlot": 4,
+      "target": "none",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到阿尔格拉吉欧 & 银伴战兽"
+        },
+        {
+          "action": "tap",
+          "x": 534,
+          "y": 2394,
+          "x2": 534,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点這就是決心!"
+        }
+      ]
+    },
+    {
+      "step": 17,
+      "round": 6,
+      "slotInRound": 2,
       "label": "浴衣青木·太晶爆發・沸石→右敌",
       "actorSlot": 1,
       "moveId": 4054,
@@ -3771,9 +3814,9 @@
         },
         {
           "action": "tap",
-          "x": 394,
+          "x": 806,
           "y": 2390,
-          "x2": 394,
+          "x2": 806,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -3792,9 +3835,9 @@
       ]
     },
     {
-      "step": 17,
+      "step": 18,
       "round": 6,
-      "slotInRound": 2,
+      "slotInRound": 3,
       "label": "周年小青·晶光星群→中敌 (FMN 0G)",
       "actorSlot": 0,
       "moveId": 906,
@@ -3845,16 +3888,16 @@
       ]
     },
     {
-      "step": 18,
-      "round": 6,
-      "slotInRound": 3,
-      "label": "阿尔格拉吉欧·這就是決心!",
-      "actorSlot": 2,
-      "moveId": 11197,
-      "moveName": "這就是決心!",
-      "moveType": "normal",
-      "moveSlot": 4,
-      "target": "none",
+      "step": 19,
+      "round": 7,
+      "slotInRound": 1,
+      "label": "浴衣青木·傷藥→阿尔格拉吉欧",
+      "actorSlot": 1,
+      "moveId": 19000,
+      "moveName": "傷藥",
+      "moveType": "potion",
+      "moveSlot": 2,
+      "target": "ally_2",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
       "gaugeCost": 0,
@@ -3867,62 +3910,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 140,
+          "x": 394,
           "y": 2390,
-          "x2": 140,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到阿尔格拉吉欧 & 银伴战兽"
-        },
-        {
-          "action": "tap",
-          "x": 534,
-          "y": 2394,
-          "x2": 534,
-          "y2": 2394,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点這就是決心!"
-        }
-      ]
-    },
-    {
-      "step": 19,
-      "round": 7,
-      "slotInRound": 1,
-      "label": "浴衣青木·太晶爆發・沸石→右敌",
-      "actorSlot": 1,
-      "moveId": 4054,
-      "moveName": "太晶爆發・沸石",
-      "moveType": "tera",
-      "moveSlot": 0,
-      "target": "enemy_R",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 2,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 3,
-      "barrier": false,
-      "targetSwitch": true,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 856,
-          "y": 752,
-          "x2": 856,
-          "y2": 752,
-          "durationMs": 60,
-          "delayAfterMs": 200,
-          "comment": "切敌靶→右敌"
-        },
-        {
-          "action": "tap",
-          "x": 806,
-          "y": 2390,
-          "x2": 806,
+          "x2": 394,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -3930,13 +3920,23 @@
         },
         {
           "action": "tap",
-          "x": 600,
-          "y": 2443,
-          "x2": 600,
-          "y2": 2443,
+          "x": 788,
+          "y": 2175,
+          "x2": 788,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 320,
+          "comment": "点傷藥"
+        },
+        {
+          "action": "tap",
+          "x": 319,
+          "y": 2304,
+          "x2": 319,
+          "y2": 2304,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点太晶爆發・沸石"
+          "comment": "选择目标：阿尔格拉吉欧 & 银伴战兽"
         }
       ]
     },

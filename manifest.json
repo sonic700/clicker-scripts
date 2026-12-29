@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-30T03:05:27+08:00",
+  "updatedAt": "2026-12-30T03:24:19+08:00",
   "scripts": [
     {
       "id": "dark_tower_f28",
@@ -259,15 +259,15 @@
     },
     {
       "id": "normal_f34",
-      "name": "一般塔 F34 · v2.2",
+      "name": "一般塔 F34 · v2.3",
       "stage": "一般属性塔 F34",
       "file": "normal_f34.json",
       "steps": 33,
       "taps": 84,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "10f2640a383f8255422b2f79dc640efc9d40a93cc7dd266da86b9f5da379d0e0",
-      "updatedAt": "2026-12-30T03:05:27+08:00"
+      "sha256": "4c25dc2a9a22b389eb67301af08a892bc5a737a227acc6003ebfdb1fd130da25",
+      "updatedAt": "2026-12-30T03:24:19+08:00"
     },
     {
       "id": "normal_f35",
