@@ -1,9 +1,9 @@
 {
-  "versionCode": 102,
-  "versionName": "2.5.3",
-  "apkFile": "app/PMEXAxisClicker-latest.apk",
-  "sizeBytes": 549185,
-  "sha256": "963964e194d830f6a015cb48dfda6aaab85a1afee07e3b215d3769adc3f60df2",
-  "updatedAt": "2026-12-27T20:15:00+08:00",
-  "changelog": "v2.5.3: 彻底修复第3关结算页淡入误判为选队页并死锁在「识别队伍编号中」的Bug（要求选队页顶栏饱和度S>=0.18+底部双白键，并加全阶段防死锁逃生口）；新增全链路点击延迟防抖与闭环校验（编队页稳定2帧再点，Boss/選擇隊伍/選隊/出發/OK 全部校验是否真正切页并自动补点）；新增投屏卡帧/暂停自动重建与未开高速录屏提醒。"
+    "versionCode":  103,
+    "versionName":  "2.5.4",
+    "apkFile":  "app/PMEXAxisClicker-latest.apk",
+    "sizeBytes":  668752,
+    "sha256":  "fd7e6094612576fc48a566af8afff7b15181d9f65d368f7eed16bf0ebc6d8efc",
+    "updatedAt":  "2026-12-30T00:39:37+08:00",
+    "changelog":  "v2.5.4: 主界面「传说连战自动连打」卡片新增折叠/展开按钮，默认折叠以节省屏幕空间，展开状态自动记忆（折叠时保留单行当前配置摘要）；内置最新校准版妖精 3v1 满充 v5 不抢拍脚本。"
 }
