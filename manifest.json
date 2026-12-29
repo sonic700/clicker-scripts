@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-29T22:01:47+08:00",
+  "updatedAt": "2026-12-29T22:26:53+08:00",
   "scripts": [
     {
       "id": "dark_tower_f28",
@@ -50,8 +50,8 @@
       "taps": 39,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "45b86c51004e9bf6a5f4fc6d45fde64600527a2f0f7b9da6c79220e8061d3123",
-      "updatedAt": "2026-12-29T22:01:03+08:00"
+      "sha256": "c1d2f2fa6701046d924866315eb6ea90c98d1e1ca1900e3bfe6d377de5c3f3f9",
+      "updatedAt": "2026-12-29T22:26:21+08:00"
     },
     {
       "id": "dc_grass_3v3_guoweicha",
