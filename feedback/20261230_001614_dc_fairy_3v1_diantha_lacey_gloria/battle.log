@@ -1,0 +1,183 @@
+=== PMEX 拍轴助手 运行日志 ===
+Time   : 2026-12-30 00:14:02.816
+Device : Xiaomi 23127PN0CC | Android 17 (API 37)
+Build  : CP2A.260605.016
+App    : v2.5.3 (versionCode=102) | trigger=startFromCurrent
+Screen : 1200x2670 @ 480dpi cutoutTop=134px
+Script : dc_fairy_3v1_diantha_lacey_gloria | ★单妖精 3v1 满充 v5 不抢拍876w稳核版（阿尔沙奈朵/紫钰/25A小优 · 20步） (steps=20, res=1200×2670)
+Config : mode=SMART_VISION strictOrder=true speed=1.0 offset=(0,0) jitter=false countdown=1s
+Capture: 1200x2670@480
+---------------------------------
++0000001ms [RUN_START] startIdx=0 total=20 mode=SMART_VISION strict=true speed=1.0 cd=1s single=false
++0001007ms [STEP_START] 1/20 R1.1 actor=0 move=尽情享受吧! type=normal mSlot=2 target=none cond=round_ready cost=0.0 branch=
++0001082ms [CUTSCENE] START step=1 move=尽情享受吧! taps=0
++0002448ms [CUTSCENE] END step=1 dur=1366ms
++0002731ms [SNAPSHOT] snap_20261230_001405_s1_cutscene_end.jpg (450x1001, 51KB, cutscene_end)
++0002714ms [SWITCH_TAP] step=1 attempt=1/4 from=1 toActor=0 tap=(1058,2390)
++0002993ms [READY_TAP] step=1 #1 (1042,2175) G=4 nq=0A/0E V=0.60 wr=0.03
++0003273ms [CONFIRM] READY_OK step=1 taps=1 右边入队(0→1A)✓
++0003349ms [STEP_START] 2/20 R1.2 actor=1 move=圣光之魔法闪耀 type=normal mSlot=1 target=enemy_C cond=move_ready cost=4.0 branch=
++0003352ms [SWITCH_TAP] step=2 attempt=1/4 from=2 toActor=1 tap=(394,2390)
++0003580ms [READY_TAP] step=2 #1 (412,2175) G=5 nq=1A/1E V=0.55 wr=0.00
++0004447ms [READY_RETRY] step=2 tap=#1 G=5 nq=1A/1E V=0.67 wr=0.00
++0004556ms [READY_TAP] step=2 #2 (412,2175) G=5 nq=1A/1E V=0.68 wr=0.00
++0004889ms [CONFIRM] READY_OK step=2 taps=2 白圈入队✓
++0004965ms [STEP_START] 3/20 R1.3 actor=2 move=爱的魔法闪耀 type=normal mSlot=3 target=enemy_C cond=move_ready cost=2.0 branch=
++0004970ms [SWITCH_TAP] step=3 attempt=1/4 from=1 toActor=2 tap=(141,2390)
++0005251ms [READY_TAP] step=3 #1 (158,2394) G=2 nq=2A/0E V=0.83 wr=0.00
++0005527ms [CONFIRM] READY_OK step=3 taps=1 白圈入队✓
++0005603ms [STEP_START] 4/20 R2.1 actor=1 move=刹那光芒的神招之月亮之力 type=sync mSlot=0 target=enemy_C cond=sync_ready cost=0.0 branch=
++0005606ms [SWITCH_TAP] step=4 attempt=1/4 from=0 toActor=1 tap=(806,2390)
++0010403ms [CUTSCENE] START step=4 move=刹那光芒的神招之月亮之力 taps=0
++0010534ms [CUTSCENE] END step=4 dur=131ms
++0019515ms [SPAM_TAP] step=4 #1 (600,2266) G=6 nq=0A/1E V=0.84 wr=0.00
++0019686ms [CONFIRM] SPAM_OK step=4 taps=1 拍招入队(白圈0.75)✓
++0019724ms [SNAPSHOT] snap_20261230_001422_s4_sync_fire.jpg (450x1001, 60KB, sync_fire)
++0019806ms [STEP_START] 5/20 R2.2 actor=2 move=魔法闪耀 type=normal mSlot=1 target=enemy_C cond=move_ready cost=2.0 branch=
++0019809ms [SWITCH_TAP] step=5 attempt=1/4 from=1 toActor=2 tap=(141,2390)
++0020084ms [READY_TAP] step=5 #1 (158,2175) G=6 nq=0A/2E V=0.84 wr=0.00
++0020414ms [CONFIRM] READY_OK step=5 taps=1 白圈入队✓
++0020489ms [STEP_START] 6/20 R2.3 actor=0 move=流星之电光一闪 type=normal mSlot=3 target=enemy_C cond=move_ready cost=0.0 branch=
++0020492ms [SWITCH_TAP] step=6 attempt=1/4 from=0 toActor=0 tap=(1060,2390)
++0020770ms [READY_TAP] step=6 #1 (666,2394) G=4 nq=2A/0E V=0.63 wr=0.00
++0021101ms [CONFIRM] READY_OK step=6 taps=1 右边入队(2→3A)✓
++0021175ms [STEP_START] 7/20 R3.1 actor=2 move=魔法闪耀 type=normal mSlot=1 target=enemy_C cond=move_ready cost=2.0 branch=
++0021179ms [SWITCH_TAP] step=7 attempt=1/4 from=2 toActor=2 tap=(140,2390)
++0021352ms [WAIT_READY] step=7 G=4 nq=3A/0E V=0.41 S=0.45 wr=0.36
++0022859ms [WAIT_READY] step=7 G=5 nq=3A/0E V=0.43 S=0.47 wr=0.44
++0024306ms [CUTSCENE] START step=7 move=魔法闪耀 taps=0
++0024306ms [SYNC_RESET] cleared on cutscene step=7
++0025154ms [CUTSCENE] END step=7 dur=848ms
++0025397ms [CUTSCENE] START step=7 move=魔法闪耀 taps=0
++0026975ms [CUTSCENE] END step=7 dur=1578ms
++0027259ms [SNAPSHOT] snap_20261230_001430_s7_cutscene_end.jpg (450x1001, 57KB, cutscene_end)
++0027240ms [WAIT_READY] step=7 G=5 nq=2A/0E V=0.43 S=0.47 wr=0.36
++0028724ms [WAIT_READY] step=7 G=5 nq=2A/0E V=0.43 S=0.47 wr=0.33
++0030261ms [WAIT_READY] step=7 G=6 nq=2A/1E V=0.43 S=0.47 wr=0.36
++0031812ms [WAIT_READY] step=7 G=6 nq=2A/1E V=0.43 S=0.47 wr=0.39
++0033361ms [WAIT_READY] step=7 G=6 nq=2A/1E V=0.43 S=0.47 wr=0.42
++0034904ms [WAIT_READY] step=7 G=6 nq=1A/1E V=0.43 S=0.47 wr=0.00
++0036510ms [READY_TAP] step=7 #1 (158,2175) G=6 nq=1A/1E V=0.84 wr=0.00
++0036840ms [CONFIRM] READY_OK step=7 taps=1 白圈入队✓
++0036914ms [STEP_START] 8/20 R3.2 actor=0 move=乐极生辉之太晶爆发 type=sync mSlot=0 target=enemy_C cond=sync_ready cost=0.0 branch=
++0036920ms [SWITCH_TAP] step=8 attempt=1/4 from=0 toActor=0 tap=(1060,2390)
++0047795ms [SPAM_TAP] step=8 #1 (854,2266) G=6 nq=0A/1E V=0.71 wr=0.03
++0048218ms [CONFIRM] SPAM_OK step=8 taps=3 拍招入队(0→1A)✓
++0048263ms [SNAPSHOT] snap_20261230_001451_s8_sync_fire.jpg (450x1001, 60KB, sync_fire)
++0048345ms [STEP_START] 9/20 R3.3 actor=1 move=月亮之力・天轮 type=normal mSlot=3 target=enemy_C cond=move_ready cost=2.0 branch=
++0048349ms [SWITCH_TAP] step=9 attempt=1/4 from=2 toActor=1 tap=(394,2390)
++0048576ms [READY_TAP] step=9 #1 (412,2394) G=6 nq=1A/1E V=0.81 wr=0.03
++0049011ms [CONFIRM] READY_OK step=9 taps=1 白圈入队✓
++0049083ms [STEP_START] 10/20 R4.1 actor=0 move=尽情享受吧! type=normal mSlot=2 target=none cond=move_ready cost=0.0 branch=
++0049086ms [SWITCH_TAP] step=10 attempt=1/4 from=1 toActor=0 tap=(1058,2390)
++0049307ms [WAIT_READY] step=10 G=4 nq=2A/0E V=0.37 S=0.54 wr=0.00
++0050854ms [WAIT_READY] step=10 G=5 nq=1A/0E V=0.37 S=0.54 wr=0.00
++0051015ms [CUTSCENE] START step=10 move=尽情享受吧! taps=0
++0051017ms [SYNC_RESET] cleared on cutscene step=10
++0054099ms [CUTSCENE] END step=10 dur=3084ms
++0054381ms [SNAPSHOT] snap_20261230_001457_s10_cutscene_end.jpg (450x1001, 58KB, cutscene_end)
++0054361ms [WAIT_READY] step=10 G=5 nq=1A/0E V=0.37 S=0.54 wr=0.00
++0055697ms [READY_TAP] step=10 #1 (1042,2175) G=5 nq=1A/1E V=0.60 wr=0.03
++0055972ms [CONFIRM] READY_OK step=10 taps=1 右边入队(1→2A)✓
++0056047ms [STEP_START] 11/20 R4.2 actor=1 move=圣光之魔法闪耀 type=normal mSlot=1 target=enemy_C cond=move_ready cost=2.0 branch=
++0056051ms [SWITCH_TAP] step=11 attempt=1/4 from=2 toActor=1 tap=(394,2390)
++0056221ms [WAIT_READY] step=11 G=5 nq=2A/1E V=0.41 S=0.45 wr=0.06
++0057766ms [WAIT_READY] step=11 G=6 nq=1A/1E V=0.43 S=0.47 wr=0.06
++0059315ms [WAIT_READY] step=11 G=6 nq=2A/1E V=0.43 S=0.47 wr=0.06
++0060860ms [WAIT_READY] step=11 G=6 nq=1A/1E V=0.43 S=0.47 wr=0.00
++0062400ms [WAIT_READY] step=11 G=6 nq=1A/1E V=0.43 S=0.47 wr=0.00
++0063950ms [WAIT_READY] step=11 G=6 nq=1A/1E V=0.43 S=0.47 wr=0.00
++0064372ms [READY_TAP] step=11 #1 (412,2175) G=6 nq=1A/1E V=0.83 wr=0.00
++0064753ms [CONFIRM] READY_OK step=11 taps=1 白圈入队✓
++0064828ms [STEP_START] 12/20 R4.3 actor=2 move=伤药 type=potion mSlot=2 target=ally_1 cond=move_ready cost=0.0 branch=
++0064842ms [WAIT_TICK] step=12 cy=1.00 br=0.97 exp=1(tgt=0) G=-1 nq=3A/1E seq=1068 age=9ms swap=false vdP=false | wrong_slot
++0064843ms [SWITCH_TAP] step=12 attempt=1/4 from=1 toActor=2 tap=(141,2390)
++0065073ms [READY] step=12 slot=0 G=4 nq=2A/0E 招式亮(V0.66S0.40) seq=1071 age=41ms
++0065149ms [READY] step=12 slot=0 G=4 nq=2A/0E 招式亮(V0.65S0.40) seq=1072 age=58ms
++0065151ms [ACTION_TAP] step=12 idx=1 tap=(534,2175) cmt=点紫「伤药」，等待选人弹窗 preG=4 preQ=2/2 preSync=false preMove=false
++0065340ms [MODAL] OPEN step=12 type=potion elapsed=120ms 伤药选人窗已开
++0065421ms [ACTION_TAP] step=12 idx=2 tap=(602,2304) cmt=选择目标：阿尔套装卡露妮 & 沙奈朵（center） preG=4 preQ=2/2 preSync=false preMove=false
++0065629ms [CONFIRM] OK step=12 伤药入队(2→3)✓
++0065953ms [STEP_START] 13/20 R5.1 actor=1 move=圣光之魔法闪耀 type=normal mSlot=1 target=enemy_C cond=move_ready cost=2.0 branch=
++0065956ms [SWITCH_TAP] step=13 attempt=1/4 from=0 toActor=1 tap=(806,2390)
++0066180ms [WAIT_READY] step=13 G=5 nq=3A/0E V=0.43 S=0.47 wr=0.25
++0067710ms [WAIT_READY] step=13 G=6 nq=2A/1E V=0.43 S=0.47 wr=0.31
++0069256ms [WAIT_READY] step=13 G=6 nq=2A/1E V=0.43 S=0.47 wr=0.22
++0070794ms [WAIT_READY] step=13 G=6 nq=1A/1E V=0.43 S=0.47 wr=0.00
++0072343ms [WAIT_READY] step=13 G=6 nq=1A/1E V=0.43 S=0.47 wr=0.39
++0074098ms [READY_TAP] step=13 #1 (412,2175) G=6 nq=1A/1E V=0.86 wr=0.00
++0074580ms [CONFIRM] READY_OK step=13 taps=1 白圈入队✓
++0074654ms [STEP_START] 14/20 R5.2 actor=0 move=火热起来吧～！ type=normal mSlot=4 target=none cond=move_ready cost=0.0 branch=
++0074657ms [SWITCH_TAP] step=14 attempt=1/4 from=1 toActor=0 tap=(1058,2390)
++0074879ms [READY_TAP] step=14 #1 (1042,2394) G=4 nq=1A/1E V=0.60 wr=0.00
++0075150ms [CONFIRM] READY_OK step=14 taps=1 右边入队(1→2A)✓
++0075223ms [STEP_START] 15/20 R5.3 actor=1 move=刹那光芒的神招之月亮之力 type=sync mSlot=0 target=enemy_C cond=sync_ready cost=0.0 branch=
++0075225ms [SWITCH_TAP] step=15 attempt=1/4 from=2 toActor=1 tap=(394,2390)
++0084075ms [SPAM_TAP] step=15 #1 (600,2266) G=6 nq=0A/0E V=0.86 wr=0.11
++0084377ms [CONFIRM] SPAM_OK step=15 taps=2 拍招入队(0→1A)✓
++0084420ms [SNAPSHOT] snap_20261230_001527_s15_sync_fire.jpg (450x1001, 59KB, sync_fire)
++0084503ms [STEP_START] 16/20 R6.1 actor=1 move=展现生命的光辉！ type=normal mSlot=4 target=none cond=move_ready cost=0.0 branch=
++0084506ms [WAIT_READY] step=16 G=6 nq=1A/0E V=0.38 S=0.53 wr=0.00
++0086045ms [WAIT_READY] step=16 G=6 nq=1A/0E V=0.38 S=0.53 wr=0.03
++0087547ms [WAIT_READY] step=16 G=6 nq=1A/0E V=0.38 S=0.53 wr=0.00
++0088133ms [CUTSCENE] START step=16 move=展现生命的光辉！ taps=0
++0088133ms [SYNC_RESET] cleared on cutscene step=16
++0090721ms [CUTSCENE] END step=16 dur=2588ms
++0091004ms [SNAPSHOT] snap_20261230_001533_s16_cutscene_end.jpg (450x1001, 55KB, cutscene_end)
++0090986ms [WAIT_READY] step=16 G=6 nq=0A/0E V=0.38 S=0.53 wr=0.00
++0092473ms [WAIT_READY] step=16 G=6 nq=0A/0E V=0.38 S=0.53 wr=0.00
++0093649ms [READY_TAP] step=16 #1 (788,2394) G=6 nq=0A/1E V=0.64 wr=0.00
++0093873ms [CUTSCENE] START step=16 move=展现生命的光辉！ taps=1
++0093926ms [CUTSCENE] END step=16 dur=53ms
++0093979ms [CONFIRM] READY_OK step=16 taps=1 右边入队(0→3A)✓
++0094054ms [STEP_START] 17/20 R6.2 actor=0 move=流星之电光一闪 type=normal mSlot=3 target=enemy_C cond=move_ready cost=0.0 branch=
++0094059ms [SWITCH_TAP] step=17 attempt=1/4 from=1 toActor=0 tap=(1058,2390)
++0094336ms [READY_TAP] step=17 #1 (666,2394) G=6 nq=3A/1E V=0.63 wr=0.00
++0094556ms [CUTSCENE] START step=17 move=流星之电光一闪 taps=1
++0094608ms [CUTSCENE] END step=17 dur=52ms
++0094712ms [CONFIRM] READY_OK step=17 taps=1 白圈入队✓
++0094785ms [STEP_START] 18/20 R6.3 actor=1 move=月亮之力・天轮 type=normal mSlot=3 target=enemy_C cond=move_ready cost=2.0 branch=
++0094789ms [SWITCH_TAP] step=18 attempt=1/4 from=2 toActor=1 tap=(394,2390)
++0095014ms [READY_TAP] step=18 #1 (412,2394) G=6 nq=2A/0E V=0.48 wr=0.00
++0095553ms [CUTSCENE] START step=18 move=月亮之力・天轮 taps=1
++0097503ms [CUTSCENE] END step=18 dur=1950ms
++0097790ms [SNAPSHOT] snap_20261230_001540_s18_cutscene_end.jpg (450x1001, 59KB, cutscene_end)
++0097770ms [READY_RETRY] step=18 tap=#1 G=6 nq=2A/0E V=0.47 wr=0.00
++0097876ms [READY_TAP] step=18 #2 (412,2394) G=6 nq=2A/0E V=0.47 wr=0.00
++0098742ms [READY_RETRY] step=18 tap=#2 G=6 nq=2A/0E V=0.47 wr=0.00
++0098848ms [READY_TAP] step=18 #3 (412,2394) G=6 nq=2A/0E V=0.47 wr=0.00
++0099668ms [READY_RETRY] step=18 tap=#3 G=6 nq=2A/0E V=0.47 wr=0.00
++0099776ms [READY_TAP] step=18 #4 (412,2394) G=6 nq=2A/0E V=0.47 wr=0.00
++0100645ms [READY_RETRY] step=18 tap=#4 G=6 nq=1A/1E V=0.47 wr=0.00
++0100752ms [READY_TAP] step=18 #5 (412,2394) G=6 nq=1A/1E V=0.47 wr=0.00
++0101617ms [READY_RETRY] step=18 tap=#5 G=6 nq=1A/1E V=0.47 wr=0.00
++0101726ms [READY_TAP] step=18 #6 (412,2394) G=6 nq=1A/1E V=0.47 wr=0.00
++0102581ms [READY_RETRY] step=18 tap=#6 G=6 nq=1A/1E V=0.48 wr=0.00
++0102689ms [READY_TAP] step=18 #7 (412,2394) G=6 nq=1A/1E V=0.47 wr=0.00
++0103508ms [READY_RETRY] step=18 tap=#7 G=6 nq=1A/1E V=0.47 wr=0.00
++0103613ms [READY_TAP] step=18 #8 (412,2394) G=6 nq=1A/1E V=0.82 wr=0.00
++0104051ms [CONFIRM] READY_OK step=18 taps=8 白圈入队✓
++0104124ms [STEP_START] 19/20 R7.1 actor=2 move=魔法闪耀 type=normal mSlot=1 target=enemy_C cond=move_ready cost=2.0 branch=
++0104126ms [SWITCH_TAP] step=19 attempt=1/4 from=1 toActor=2 tap=(141,2390)
++0104352ms [READY_TAP] step=19 #1 (158,2175) G=4 nq=1A/1E V=0.85 wr=0.00
++0104730ms [CONFIRM] READY_OK step=19 taps=1 白圈入队✓
++0104806ms [STEP_START] 20/20 R7.2 actor=1 move=圣光之魔法闪耀 type=normal mSlot=1 target=enemy_C cond=move_ready cost=2.0 branch=
++0104810ms [SWITCH_TAP] step=20 attempt=1/4 from=0 toActor=1 tap=(806,2390)
++0104982ms [WAIT_READY] step=20 G=2 nq=2A/1E V=0.41 S=0.45 wr=0.06
++0106522ms [WAIT_READY] step=20 G=3 nq=2A/1E V=0.43 S=0.47 wr=0.03
++0107794ms [CUTSCENE] START step=20 move=圣光之魔法闪耀 taps=0
++0107848ms [CUTSCENE] END step=20 dur=54ms
++0108060ms [WAIT_READY] step=20 G=4 nq=2A/1E V=0.43 S=0.47 wr=0.06
++0109607ms [WAIT_READY] step=20 G=4 nq=3A/1E V=0.43 S=0.47 wr=0.03
++0111143ms [WAIT_READY] step=20 G=5 nq=2A/1E V=0.43 S=0.47 wr=0.06
++0112687ms [WAIT_READY] step=20 G=6 nq=2A/0E V=0.43 S=0.47 wr=0.06
++0114223ms [WAIT_READY] step=20 G=6 nq=1A/1E V=0.43 S=0.47 wr=0.00
++0115766ms [WAIT_READY] step=20 G=6 nq=1A/1E V=0.43 S=0.47 wr=0.00
++0117299ms [WAIT_READY] step=20 G=6 nq=1A/1E V=0.43 S=0.47 wr=0.00
++0118842ms [WAIT_READY] step=20 G=6 nq=1A/1E V=0.43 S=0.47 wr=0.08
++0120375ms [WAIT_READY] step=20 G=6 nq=2A/0E V=0.43 S=0.47 wr=0.00
++0121926ms [WAIT_READY] step=20 G=6 nq=2A/0E V=0.43 S=0.47 wr=0.00
++0123471ms [WAIT_READY] step=20 G=6 nq=2A/0E V=0.43 S=0.47 wr=0.00
++0124103ms [CUTSCENE] START step=20 move=圣光之魔法闪耀 taps=0
++0130690ms [PAUSE] manual/interrupt at idx=19
++0130690ms [STATE] PAUSED 已暂停
