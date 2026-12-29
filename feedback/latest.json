@@ -1,23 +1,23 @@
 {
-  "reportId": "20261229_235413_dc_fairy_3v1_diantha_lacey_gloria",
-  "folder": "feedback\/20261229_235413_dc_fairy_3v1_diantha_lacey_gloria",
-  "createdAt": "2026-12-29T23:54:13+08:00",
+  "reportId": "20261230_001614_dc_fairy_3v1_diantha_lacey_gloria",
+  "folder": "feedback\/20261230_001614_dc_fairy_3v1_diantha_lacey_gloria",
+  "createdAt": "2026-12-30T00:16:14+08:00",
   "appVersion": "v2.5.3 (102)",
   "device": "Xiaomi 23127PN0CC (Android 17)",
   "screen": "1200x2670",
   "runMode": "SMART_VISION",
   "offset": "(0,0)",
   "scriptId": "dc_fairy_3v1_diantha_lacey_gloria",
-  "scriptName": "★单妖精 3v1 满充 v4 900w冲榜版（阿尔沙奈朵\/紫钰\/25A小优 · 21步）",
+  "scriptName": "★单妖精 3v1 满充 v5 不抢拍876w稳核版（阿尔沙奈朵\/紫钰\/25A小优 · 20步）",
   "scriptStage": "伤害挑战 3v1 弱妖精 · 满充 & 艾路雷朵 (180s, bp=64022)",
   "scriptFileName": "dc_fairy_3v1_diantha_lacey_gloria.json",
-  "logFileName": "run_20261229_235203.log",
+  "logFileName": "run_20261230_001402.log",
   "userNote": "",
   "files": [
     "report.json",
     "battle.log",
     "script.json",
-    "snap_20261229_235407_s21_run_done.jpg",
-    "snap_20261229_235403_s21_cutscene_end.jpg"
+    "snap_20261230_001540_s18_cutscene_end.jpg",
+    "snap_20261230_001533_s16_cutscene_end.jpg"
   ]
 }
