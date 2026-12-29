@@ -1,0 +1,23 @@
+{
+  "reportId": "20261229_230339_dc_fairy_3v1_diantha_lacey_gloria",
+  "folder": "feedback\/20261229_230339_dc_fairy_3v1_diantha_lacey_gloria",
+  "createdAt": "2026-12-29T23:03:39+08:00",
+  "appVersion": "v2.5.3 (102)",
+  "device": "Xiaomi 23127PN0CC (Android 17)",
+  "screen": "1200x2670",
+  "runMode": "SMART_VISION",
+  "offset": "(0,0)",
+  "scriptId": "dc_fairy_3v1_diantha_lacey_gloria",
+  "scriptName": "★单妖精 3v1 满充 v3实机稳拍版（阿尔沙奈朵\/紫钰\/25A小优 · 20步）",
+  "scriptStage": "伤害挑战 3v1 弱妖精 · 满充 & 艾路雷朵 (180s, bp=64022)",
+  "scriptFileName": "dc_fairy_3v1_diantha_lacey_gloria.json",
+  "logFileName": "run_20261229_230118.log",
+  "userNote": "",
+  "files": [
+    "report.json",
+    "battle.log",
+    "script.json",
+    "snap_20261229_230313_s20_run_done.jpg",
+    "snap_20261229_230309_s20_cutscene_end.jpg"
+  ]
+}
