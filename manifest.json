@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-30T04:43:19+08:00",
+  "updatedAt": "2026-12-30T06:22:21+08:00",
   "scripts": [
     {
       "id": "dark_tower_f28",
@@ -283,51 +283,51 @@
     },
     {
       "id": "normal_f36",
-      "name": "一般塔 F36 · v2.0",
+      "name": "一般塔 F36 · v2.6",
       "stage": "一般属性塔 F36",
       "file": "normal_f36.json",
       "steps": 36,
       "taps": 93,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "f3dc77e0830509e5ae02d415f520ba9abbc7adfae6b13fedd3102f1a10ac521a",
-      "updatedAt": "2026-12-30T01:15:42+08:00"
+      "sha256": "bb354f5d599035c01e022c5fe7d9611202ae77a6c6c9d2677ae949b3ea3a2d5d",
+      "updatedAt": "2026-12-30T06:21:23+08:00"
     },
     {
       "id": "normal_f37",
-      "name": "一般塔 F37 · v2.0",
+      "name": "一般塔 F37 · v2.6",
       "stage": "一般属性塔 F37",
       "file": "normal_f37.json",
-      "steps": 51,
-      "taps": 132,
+      "steps": 45,
+      "taps": 115,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "a8e86e01f2b4d24e0887c00d0df60898b09ba8aea1969fe4774b0772b07d1a9d",
-      "updatedAt": "2026-12-30T01:15:42+08:00"
+      "sha256": "2750b786159808267d2eee2845026105f2fea1f2280ea9221f7cbe91d9339122",
+      "updatedAt": "2026-12-30T06:21:31+08:00"
     },
     {
       "id": "normal_f38",
-      "name": "一般塔 F38 · v2.0",
+      "name": "一般塔 F38 · v2.6",
       "stage": "一般属性塔 F38",
       "file": "normal_f38.json",
-      "steps": 39,
-      "taps": 101,
+      "steps": 42,
+      "taps": 110,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "4f58c8bc834715220b06eaae5ef45e9db9c542cd02e0b022408282517a0065c9",
-      "updatedAt": "2026-12-30T01:15:42+08:00"
+      "sha256": "41de464da6639180c273a34ca710731e17c1984b35d71a6449bf28af82dcb09f",
+      "updatedAt": "2026-12-30T06:21:43+08:00"
     },
     {
       "id": "normal_f39",
-      "name": "一般塔 F39 · v2.0",
+      "name": "一般塔 F39 · v2.6",
       "stage": "一般属性塔 F39",
       "file": "normal_f39.json",
-      "steps": 48,
-      "taps": 124,
+      "steps": 42,
+      "taps": 107,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "1484e6cb10e07a6be4542c870b26bdcb9fb3600f8da49f5230a3aecdbc0ba012",
-      "updatedAt": "2026-12-30T01:15:42+08:00"
+      "sha256": "135e41accde82084c4d8a7061e045b1dae2f84bad436146df4d3acb9b855cc8f",
+      "updatedAt": "2026-12-30T06:21:53+08:00"
     },
     {
       "id": "normal_f40",
