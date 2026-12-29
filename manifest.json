@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-30T04:28:50+08:00",
+  "updatedAt": "2026-12-30T04:43:19+08:00",
   "scripts": [
     {
       "id": "dark_tower_f28",
@@ -271,15 +271,15 @@
     },
     {
       "id": "normal_f35",
-      "name": "一般塔 F35 · v2.5",
+      "name": "一般塔 F35 · v2.6",
       "stage": "一般属性塔 F35",
       "file": "normal_f35.json",
-      "steps": 48,
-      "taps": 124,
+      "steps": 45,
+      "taps": 115,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "c43a98e09ec2984e01b8cc4cc83db0246c0d7c69ae48434ea3b419230a494005",
-      "updatedAt": "2026-12-30T04:28:31+08:00"
+      "sha256": "ed0bab7df373c5ad11d09e817da82a16cbd16918713a869cbbd6fda5a324947d",
+      "updatedAt": "2026-12-30T04:43:03+08:00"
     },
     {
       "id": "normal_f36",

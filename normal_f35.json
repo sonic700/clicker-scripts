@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "normal_f35",
-  "name": "一般塔 F35 · v2.5",
+  "name": "一般塔 F35 · v2.6",
   "stage": "一般属性塔 F35",
   "resolution": {
     "width": 1200,
@@ -3372,23 +3372,33 @@
       "step": 8,
       "round": 3,
       "slotInRound": 2,
-      "label": "浴衣青木·傷藥→阿尔格拉吉欧",
+      "label": "浴衣青木·岩石封鎖→右敌",
       "actorSlot": 1,
-      "moveId": 19000,
-      "moveName": "傷藥",
-      "moveType": "potion",
-      "moveSlot": 2,
-      "target": "ally_2",
+      "moveId": 317,
+      "moveName": "岩石封鎖",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_R",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 0,
+      "gaugeCost": 2,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
       "pipelineGroup": 2,
       "barrier": false,
-      "targetSwitch": false,
+      "targetSwitch": true,
       "taps": [
+        {
+          "action": "tap",
+          "x": 856,
+          "y": 752,
+          "x2": 856,
+          "y2": 752,
+          "durationMs": 60,
+          "delayAfterMs": 200,
+          "comment": "切敌靶→右敌"
+        },
         {
           "action": "tap",
           "x": 394,
@@ -3401,23 +3411,13 @@
         },
         {
           "action": "tap",
-          "x": 788,
+          "x": 412,
           "y": 2175,
-          "x2": 788,
+          "x2": 412,
           "y2": 2175,
           "durationMs": 60,
-          "delayAfterMs": 320,
-          "comment": "点傷藥"
-        },
-        {
-          "action": "tap",
-          "x": 319,
-          "y": 2304,
-          "x2": 319,
-          "y2": 2304,
-          "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "选择目标：阿尔格拉吉欧 & 银伴战兽"
+          "comment": "点岩石封鎖"
         }
       ]
     },
@@ -4554,33 +4554,23 @@
       "step": 32,
       "round": 11,
       "slotInRound": 2,
-      "label": "浴衣青木·太晶爆發・沸石→中敌",
+      "label": "浴衣青木·傷藥→周年小青",
       "actorSlot": 1,
-      "moveId": 4054,
-      "moveName": "太晶爆發・沸石",
-      "moveType": "tera",
-      "moveSlot": 0,
-      "target": "enemy_C",
+      "moveId": 19000,
+      "moveName": "傷藥",
+      "moveType": "potion",
+      "moveSlot": 2,
+      "target": "ally_0",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 2,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
       "pipelineGroup": 5,
       "barrier": false,
-      "targetSwitch": true,
+      "targetSwitch": false,
       "taps": [
-        {
-          "action": "tap",
-          "x": 618,
-          "y": 718,
-          "x2": 618,
-          "y2": 718,
-          "durationMs": 60,
-          "delayAfterMs": 200,
-          "comment": "切敌靶→中敌"
-        },
         {
           "action": "tap",
           "x": 394,
@@ -4593,13 +4583,23 @@
         },
         {
           "action": "tap",
-          "x": 600,
-          "y": 2443,
-          "x2": 600,
-          "y2": 2443,
+          "x": 788,
+          "y": 2175,
+          "x2": 788,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 320,
+          "comment": "点傷藥"
+        },
+        {
+          "action": "tap",
+          "x": 885,
+          "y": 2304,
+          "x2": 885,
+          "y2": 2304,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点太晶爆發・沸石"
+          "comment": "选择目标：周年小青 & 太乐巴戈斯"
         }
       ]
     },
@@ -4650,6 +4650,49 @@
       "step": 34,
       "round": 12,
       "slotInRound": 1,
+      "label": "浴衣青木·溫馨之撒嬌",
+      "actorSlot": 1,
+      "moveId": 6193,
+      "moveName": "溫馨之撒嬌",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到浴衣青木 & 树枕尾熊"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点溫馨之撒嬌"
+        }
+      ]
+    },
+    {
+      "step": 35,
+      "round": 12,
+      "slotInRound": 2,
       "label": "周年小青·晶光星群→中敌 (FMN 0G)",
       "actorSlot": 0,
       "moveId": 906,
@@ -4679,9 +4722,9 @@
         },
         {
           "action": "tap",
-          "x": 1060,
+          "x": 1058,
           "y": 2390,
-          "x2": 1060,
+          "x2": 1058,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -4696,49 +4739,6 @@
           "durationMs": 60,
           "delayAfterMs": 0,
           "comment": "点晶光星群"
-        }
-      ]
-    },
-    {
-      "step": 35,
-      "round": 12,
-      "slotInRound": 2,
-      "label": "浴衣青木·溫馨之撒嬌",
-      "actorSlot": 1,
-      "moveId": 6193,
-      "moveName": "溫馨之撒嬌",
-      "moveType": "normal",
-      "moveSlot": 3,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 0,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 5,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 394,
-          "y": 2390,
-          "x2": 394,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到浴衣青木 & 树枕尾熊"
-        },
-        {
-          "action": "tap",
-          "x": 412,
-          "y": 2394,
-          "x2": 412,
-          "y2": 2394,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点溫馨之撒嬌"
         }
       ]
     },
@@ -4765,9 +4765,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 141,
+          "x": 140,
           "y": 2390,
-          "x2": 141,
+          "x2": 140,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -4788,155 +4788,6 @@
     {
       "step": 37,
       "round": 13,
-      "slotInRound": 1,
-      "label": "周年小青·晶光星群→中敌 (FMN 0G)",
-      "actorSlot": 0,
-      "moveId": 906,
-      "moveName": "晶光星群",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 0,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 5,
-      "barrier": false,
-      "targetSwitch": true,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 618,
-          "y": 718,
-          "x2": 618,
-          "y2": 718,
-          "durationMs": 60,
-          "delayAfterMs": 200,
-          "comment": "切敌靶→中敌"
-        },
-        {
-          "action": "tap",
-          "x": 1060,
-          "y": 2390,
-          "x2": 1060,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到周年小青 & 太乐巴戈斯"
-        },
-        {
-          "action": "tap",
-          "x": 666,
-          "y": 2175,
-          "x2": 666,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点晶光星群"
-        }
-      ]
-    },
-    {
-      "step": 38,
-      "round": 13,
-      "slotInRound": 2,
-      "label": "浴衣青木·太晶爆發・沸石→中敌",
-      "actorSlot": 1,
-      "moveId": 4054,
-      "moveName": "太晶爆發・沸石",
-      "moveType": "tera",
-      "moveSlot": 0,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 2,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 5,
-      "barrier": false,
-      "targetSwitch": true,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 618,
-          "y": 718,
-          "x2": 618,
-          "y2": 718,
-          "durationMs": 60,
-          "delayAfterMs": 200,
-          "comment": "切敌靶→中敌"
-        },
-        {
-          "action": "tap",
-          "x": 394,
-          "y": 2390,
-          "x2": 394,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到浴衣青木 & 树枕尾熊"
-        },
-        {
-          "action": "tap",
-          "x": 600,
-          "y": 2443,
-          "x2": 600,
-          "y2": 2443,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点太晶爆發・沸石"
-        }
-      ]
-    },
-    {
-      "step": 39,
-      "round": 13,
-      "slotInRound": 3,
-      "label": "阿尔格拉吉欧·多屬性攻擊・神纏",
-      "actorSlot": 2,
-      "moveId": 6240,
-      "moveName": "多屬性攻擊・神纏",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 4,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 5,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 141,
-          "y": 2390,
-          "x2": 141,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到阿尔格拉吉欧 & 银伴战兽"
-        },
-        {
-          "action": "tap",
-          "x": 158,
-          "y": 2175,
-          "x2": 158,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点多屬性攻擊・神纏"
-        }
-      ]
-    },
-    {
-      "step": 40,
-      "round": 14,
       "slotInRound": 1,
       "label": "浴衣青木·太晶爆發・沸石→中敌",
       "actorSlot": 1,
@@ -4988,9 +4839,52 @@
       ]
     },
     {
-      "step": 41,
-      "round": 14,
+      "step": 38,
+      "round": 13,
       "slotInRound": 2,
+      "label": "阿尔格拉吉欧·多屬性攻擊・神纏",
+      "actorSlot": 2,
+      "moveId": 6240,
+      "moveName": "多屬性攻擊・神纏",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到阿尔格拉吉欧 & 银伴战兽"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2175,
+          "x2": 158,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点多屬性攻擊・神纏"
+        }
+      ]
+    },
+    {
+      "step": 39,
+      "round": 13,
+      "slotInRound": 3,
       "label": "周年小青·自古流傳的藍之圓盤之晶光星群→中敌",
       "actorSlot": 0,
       "moveId": 201901,
@@ -5020,9 +4914,9 @@
         },
         {
           "action": "tap",
-          "x": 1058,
+          "x": 1060,
           "y": 2390,
-          "x2": 1058,
+          "x2": 1060,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -5037,6 +4931,102 @@
           "durationMs": 60,
           "delayAfterMs": 0,
           "comment": "点自古流傳的藍之圓盤之晶光星群"
+        }
+      ]
+    },
+    {
+      "step": 40,
+      "round": 14,
+      "slotInRound": 1,
+      "label": "周年小青·晶光星群→中敌 (FMN 0G)",
+      "actorSlot": 0,
+      "moveId": 906,
+      "moveName": "晶光星群",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 6,
+      "barrier": false,
+      "targetSwitch": true,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 618,
+          "y": 718,
+          "x2": 618,
+          "y2": 718,
+          "durationMs": 60,
+          "delayAfterMs": 200,
+          "comment": "切敌靶→中敌"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点晶光星群"
+        }
+      ]
+    },
+    {
+      "step": 41,
+      "round": 14,
+      "slotInRound": 2,
+      "label": "浴衣青木·太晶爆發・沸石→中敌",
+      "actorSlot": 1,
+      "moveId": 4054,
+      "moveName": "太晶爆發・沸石",
+      "moveType": "tera",
+      "moveSlot": 0,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 2,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 6,
+      "barrier": false,
+      "targetSwitch": true,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 618,
+          "y": 718,
+          "x2": 618,
+          "y2": 718,
+          "durationMs": 60,
+          "delayAfterMs": 200,
+          "comment": "切敌靶→中敌"
+        },
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到浴衣青木 & 树枕尾熊"
+        },
+        {
+          "action": "tap",
+          "x": 600,
+          "y": 2443,
+          "x2": 600,
+          "y2": 2443,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点太晶爆發・沸石"
         }
       ]
     },
@@ -5063,9 +5053,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 140,
+          "x": 141,
           "y": 2390,
-          "x2": 140,
+          "x2": 141,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -5192,155 +5182,6 @@
     {
       "step": 45,
       "round": 15,
-      "slotInRound": 3,
-      "label": "阿尔格拉吉欧·多屬性攻擊・神纏",
-      "actorSlot": 2,
-      "moveId": 6240,
-      "moveName": "多屬性攻擊・神纏",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 4,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 6,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 141,
-          "y": 2390,
-          "x2": 141,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到阿尔格拉吉欧 & 银伴战兽"
-        },
-        {
-          "action": "tap",
-          "x": 158,
-          "y": 2175,
-          "x2": 158,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点多屬性攻擊・神纏"
-        }
-      ]
-    },
-    {
-      "step": 46,
-      "round": 16,
-      "slotInRound": 1,
-      "label": "周年小青·晶光星群→中敌",
-      "actorSlot": 0,
-      "moveId": 906,
-      "moveName": "晶光星群",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 4,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 6,
-      "barrier": false,
-      "targetSwitch": true,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 618,
-          "y": 718,
-          "x2": 618,
-          "y2": 718,
-          "durationMs": 60,
-          "delayAfterMs": 200,
-          "comment": "切敌靶→中敌"
-        },
-        {
-          "action": "tap",
-          "x": 1060,
-          "y": 2390,
-          "x2": 1060,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到周年小青 & 太乐巴戈斯"
-        },
-        {
-          "action": "tap",
-          "x": 666,
-          "y": 2175,
-          "x2": 666,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点晶光星群"
-        }
-      ]
-    },
-    {
-      "step": 47,
-      "round": 16,
-      "slotInRound": 2,
-      "label": "浴衣青木·太晶爆發・沸石→中敌",
-      "actorSlot": 1,
-      "moveId": 4054,
-      "moveName": "太晶爆發・沸石",
-      "moveType": "tera",
-      "moveSlot": 0,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 2,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 6,
-      "barrier": false,
-      "targetSwitch": true,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 618,
-          "y": 718,
-          "x2": 618,
-          "y2": 718,
-          "durationMs": 60,
-          "delayAfterMs": 200,
-          "comment": "切敌靶→中敌"
-        },
-        {
-          "action": "tap",
-          "x": 394,
-          "y": 2390,
-          "x2": 394,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到浴衣青木 & 树枕尾熊"
-        },
-        {
-          "action": "tap",
-          "x": 600,
-          "y": 2443,
-          "x2": 600,
-          "y2": 2443,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点太晶爆發・沸石"
-        }
-      ]
-    },
-    {
-      "step": 48,
-      "round": 16,
       "slotInRound": 3,
       "label": "阿尔格拉吉欧·多屬性攻擊・神纏",
       "actorSlot": 2,
