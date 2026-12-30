@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "steel_f30_boss",
-  "name": "钢塔 F30 Boss 水君 稳轴版（Lv200+3★钢装·v1.3校准版）",
+  "name": "钢塔 F30 Boss 水君 稳轴版（Lv200+3★钢装·v1.5校准版）",
   "stage": "帕希欧高塔 钢系 30F Boss (水君 195.8万HP)",
   "resolution": {
     "width": 1200,
@@ -13,7 +13,7 @@
     2,
     1
   ],
-  "notes": "左(2号位)：3宝波琵&铁辙迹(击中要害时威力提升2, 64/66E, 盘内(2,-6)击中要害无效) | 中(3号位)：3宝小阳&奈克洛兹玛(击中要害无效, 66/66E, 全程同盘) | 右(1号位)：4宝阿尔大吾&巨金怪(击中要害时威力提升2, 67/68E, 全程同盘)\n【v1.3 修正拍招不解锁子弹拳 + 省气FMN】R2.1直接0G子弹拳#1激活大吾全战0G铁头(FMN·实际0G)；R3.1拍招不解锁子弹拳，改R4.1 0G铁头→R5.1子弹拳#2→R6.1 0G铁头→R7.2子弹拳#3拉满双防+6，配合点击器v2.3.17。\n【验证门槛】Lv200 + 3★ 12%钢装 9/9角点 + 200/200双随机MC(never/random) + 0.6~1.6延迟压测 100%通关、0违规。",
+  "notes": "左(2号位)：3宝波琵&铁辙迹(击中要害时威力提升2, 64/66E, 盘内(2,-6)击中要害无效) | 中(3号位)：3宝小阳&奈克洛兹玛(寻找光芒的尖牙 99056301, 66/66E, 全程同盘同潜能) | 右(1号位)：4宝阿尔大吾&巨金怪(击中要害时威力提升2, 67/68E, 全程同盘同潜能)\n【v1.5 零换潜能】小阳固定塔潜「寻找光芒的尖牙」(依气魄升幅威力↑ + 要害2 + 首次上场-1BC)，与 F15–F29 全程共用同一套潜能与石盘。\n【验证门槛】Lv200 + 3★ 12%钢装 9/9角点 + 200/200双随机MC(never/random) + 0.6~1.6延迟压测 + 强制必暴校验 100%通关、0违规。",
   "team": [
     {
       "slot": 0,
@@ -124,8 +124,8 @@
       "role": "物理主C / 阿罗拉物理斗阵 / 冲刺-3BC",
       "moveLevel": 3,
       "level": 200,
-      "luckySkill": "击中要害无效",
-      "luckySkillId": 21010101,
+      "luckySkill": "寻找光芒的尖牙",
+      "luckySkillId": 99056301,
       "gridEnergy": 66,
       "gridMaxEnergy": 66,
       "gridCoords": [
@@ -3283,19 +3283,19 @@
       "step": 38,
       "round": 13,
       "slotInRound": 2,
-      "label": "阳「晨光」",
+      "label": "阳「流星閃衝」",
       "actorSlot": 1,
-      "moveId": 234,
-      "moveName": "晨光",
+      "moveId": 665,
+      "moveName": "流星閃衝",
       "moveType": "normal",
-      "moveSlot": 2,
-      "target": "none",
+      "moveSlot": 1,
+      "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 2,
+      "gaugeCost": 3,
       "waitCondition": "move_ready",
       "branchIf": "",
-      "skipIfDead": false,
+      "skipIfDead": true,
       "pipelineGroup": 5,
       "barrier": false,
       "targetSwitch": false,
@@ -3312,13 +3312,13 @@
         },
         {
           "action": "tap",
-          "x": 788,
+          "x": 412,
           "y": 2175,
-          "x2": 788,
+          "x2": 412,
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点阳「晨光」"
+          "comment": "点阳「流星閃衝」"
         }
       ]
     },
@@ -3369,7 +3369,7 @@
       "step": 40,
       "round": 14,
       "slotInRound": 1,
-      "label": "吾「鐵頭」(FMN·实际0G)",
+      "label": "吾「鐵頭」",
       "actorSlot": 0,
       "moveId": 442,
       "moveName": "鐵頭",
@@ -3378,7 +3378,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 0,
+      "gaugeCost": 3,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -3404,7 +3404,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」(FMN·实际0G)"
+          "comment": "点吾「鐵頭」"
         }
       ]
     },
@@ -3498,7 +3498,7 @@
       "step": 43,
       "round": 15,
       "slotInRound": 1,
-      "label": "吾「鐵頭」(FMN·实际0G)",
+      "label": "吾「鐵頭」",
       "actorSlot": 0,
       "moveId": 442,
       "moveName": "鐵頭",
@@ -3507,7 +3507,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 0,
+      "gaugeCost": 3,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -3533,7 +3533,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」(FMN·实际0G)"
+          "comment": "点吾「鐵頭」"
         }
       ]
     },
@@ -3627,7 +3627,7 @@
       "step": 46,
       "round": 16,
       "slotInRound": 1,
-      "label": "吾「鐵頭」(FMN·实际0G)",
+      "label": "吾「鐵頭」",
       "actorSlot": 0,
       "moveId": 442,
       "moveName": "鐵頭",
@@ -3636,7 +3636,7 @@
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 0,
+      "gaugeCost": 3,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": true,
@@ -3662,7 +3662,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」(FMN·实际0G)"
+          "comment": "点吾「鐵頭」"
         }
       ]
     },

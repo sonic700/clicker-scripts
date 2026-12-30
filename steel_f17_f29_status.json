@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "steel_f17_f29_status",
-  "name": "钢塔 F17–F29 状态层永久麻痹轴（4层·v1.4）",
+  "name": "钢塔 F17–F29 状态层永久麻痹轴（4层·v1.5）",
   "stage": "帕希欧高塔 钢系 F17/23/26/29 (非异常妨害无效)",
   "resolution": {
     "width": 1200,
@@ -13,7 +13,7 @@
     2,
     1
   ],
-  "notes": "左(2号位)：5宝波琵&巨锻匠(击中要害无效, 66/70E, 点(1,-3)命中+1电磁波必中、(2,-4)变化回2气、(-2,-3)加速槽、(3,-4)巨力锤免气、(-1,4)首拍-1BC) | 中(3号位)：3宝小阳&奈克洛兹玛(击中要害无效, 66/66E, 全程同盘) | 右(1号位)：4宝阿尔大吾&巨金怪(击中要害时威力提升2, 67/68E, 全程同盘)\n【v1.4 彻底根治畏缩免疫/混乱解除0伤】① R1.1巨锻匠开加速槽MGA，R2.1/R3.2/R4.1在大吾放任何铁头(畏缩)前，用3发100%必中+净0G的电磁波给中/左/右全敌挂上【永久麻痹】(永不自愈、绝不触发17040101异常妨害免疫)；② 即使R4.2后大吾铁头触发畏缩，永久麻痹依然常驻到敌方阵亡，全场0空招、0锁链、卡气e+0。\n【验证门槛】Lv180 0技能装备全4层(F17/23/26/29) 9/9角点 + 200/200双随机MC(含17040101畏缩免疫校验) + 0.6~1.6延迟压测 100%全员存活通关、0违规。",
+  "notes": "左(2号位)：5宝波琵&巨锻匠(击中要害无效, 66/70E, 点(1,-3)命中+1电磁波必中、(2,-4)变化回2气、(-2,-3)加速槽、(3,-4)巨力锤免气、(-1,4)首拍-1BC) | 中(3号位)：3宝小阳&奈克洛兹玛(寻找光芒的尖牙 99056301, 66/66E, 全程同盘同潜能) | 右(1号位)：4宝阿尔大吾&巨金怪(击中要害时威力提升2, 67/68E, 全程同盘同潜能)\n【v1.5 塔潜提速 R2.3 首拍】利用小阳「寻找光芒的尖牙」进场-1BC提速至 R2.3 大吾首拍 → R6.1 小阳二拍 → R8.2 巨锻匠三拍；R2.1/R4.1/R6.3 依次以 100% 必中净 0G 电磁波挂全敌永久麻痹，全 15 回合 0 连续同角色、0 换潜能、0 卡气。\n【验证门槛】Lv200 + 3★12%钢装 全4层(F17/23/26/29) 9/9角点 + 200/200双随机MC(never/random) + 0.6~1.6延迟压测 + 强制必暴校验 100%全员存活通关、0违规。",
   "team": [
     {
       "slot": 0,
@@ -25,7 +25,7 @@
       "pair": "阿尔大吾 & 巨金怪",
       "role": "坦克 / 双防+6 / 钢抗性-2 / 伤药",
       "moveLevel": 4,
-      "level": 180,
+      "level": 200,
       "luckySkill": "击中要害时威力提升2",
       "luckySkillId": 13010602,
       "gridEnergy": 67,
@@ -123,9 +123,9 @@
       "pair": "小阳 & 奈克洛兹玛",
       "role": "物理主C / 阿罗拉物理斗阵 / 冲刺-3BC",
       "moveLevel": 3,
-      "level": 180,
-      "luckySkill": "击中要害无效",
-      "luckySkillId": 21010101,
+      "level": 200,
+      "luckySkill": "寻找光芒的尖牙",
+      "luckySkillId": 99056301,
       "gridEnergy": 66,
       "gridMaxEnergy": 66,
       "gridCoords": [
@@ -215,7 +215,7 @@
       "pair": "波琵 & 巨锻匠",
       "role": "永久麻痹手 / 加速槽MGA / 速战-4BC / 450BP大锤",
       "moveLevel": 5,
-      "level": 180,
+      "level": 200,
       "luckySkill": "击中要害无效",
       "luckySkillId": 21010101,
       "gridEnergy": 66,
@@ -1839,49 +1839,6 @@
       "step": 5,
       "round": 2,
       "slotInRound": 2,
-      "label": "吾「子彈拳・瞬天」",
-      "actorSlot": 0,
-      "moveId": 6077,
-      "moveName": "子彈拳・瞬天",
-      "moveType": "normal",
-      "moveSlot": 3,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 0,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 1,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 1060,
-          "y": 2390,
-          "x2": 1060,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到吾(right)"
-        },
-        {
-          "action": "tap",
-          "x": 666,
-          "y": 2394,
-          "x2": 666,
-          "y2": 2394,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点吾「子彈拳・瞬天」"
-        }
-      ]
-    },
-    {
-      "step": 6,
-      "round": 2,
-      "slotInRound": 3,
       "label": "阳「流星閃衝」",
       "actorSlot": 1,
       "moveId": 665,
@@ -1901,9 +1858,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 394,
+          "x": 806,
           "y": 2390,
-          "x2": 394,
+          "x2": 806,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -1922,9 +1879,9 @@
       ]
     },
     {
-      "step": 7,
-      "round": 3,
-      "slotInRound": 1,
+      "step": 6,
+      "round": 2,
+      "slotInRound": 3,
       "label": "[S1] 吾拍组招式",
       "actorSlot": 0,
       "moveId": 64500,
@@ -1965,10 +1922,139 @@
       ]
     },
     {
+      "step": 7,
+      "round": 3,
+      "slotInRound": 1,
+      "label": "匠「硬梆梆巨力錘」",
+      "actorSlot": 2,
+      "moveId": 6058,
+      "moveName": "硬梆梆巨力錘",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到匠(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2394,
+          "x2": 158,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点匠「硬梆梆巨力錘」"
+        }
+      ]
+    },
+    {
       "step": 8,
       "round": 3,
       "slotInRound": 2,
-      "label": "匠「電磁波」→左敌",
+      "label": "吾「子彈拳・瞬天」",
+      "actorSlot": 0,
+      "moveId": 6077,
+      "moveName": "子彈拳・瞬天",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到吾(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2394,
+          "x2": 666,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点吾「子彈拳・瞬天」"
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "round": 3,
+      "slotInRound": 3,
+      "label": "阳「日輪流星閃衝」",
+      "actorSlot": 1,
+      "moveId": 6126,
+      "moveName": "日輪流星閃衝",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 1,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到阳(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点阳「日輪流星閃衝」"
+        }
+      ]
+    },
+    {
+      "step": 10,
+      "round": 4,
+      "slotInRound": 1,
+      "label": "匠「電磁波」→左敌(FMN·实际0G)",
       "actorSlot": 2,
       "moveId": 86,
       "moveName": "電磁波",
@@ -1977,7 +2063,7 @@
       "target": "enemy_L",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 2,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -1997,112 +2083,6 @@
         },
         {
           "action": "tap",
-          "x": 140,
-          "y": 2390,
-          "x2": 140,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到匠(left)"
-        },
-        {
-          "action": "tap",
-          "x": 534,
-          "y": 2175,
-          "x2": 534,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点匠「電磁波」→左敌"
-        }
-      ]
-    },
-    {
-      "step": 9,
-      "round": 3,
-      "slotInRound": 3,
-      "label": "阳「流星閃衝」→中敌",
-      "actorSlot": 1,
-      "moveId": 665,
-      "moveName": "流星閃衝",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 3,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 2,
-      "barrier": false,
-      "targetSwitch": true,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 618,
-          "y": 718,
-          "x2": 618,
-          "y2": 718,
-          "durationMs": 60,
-          "delayAfterMs": 200,
-          "comment": "切敌靶→中敌"
-        },
-        {
-          "action": "tap",
-          "x": 806,
-          "y": 2390,
-          "x2": 806,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到阳(center)"
-        },
-        {
-          "action": "tap",
-          "x": 412,
-          "y": 2175,
-          "x2": 412,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点阳「流星閃衝」→中敌"
-        }
-      ]
-    },
-    {
-      "step": 10,
-      "round": 4,
-      "slotInRound": 1,
-      "label": "匠「電磁波」→右敌",
-      "actorSlot": 2,
-      "moveId": 86,
-      "moveName": "電磁波",
-      "moveType": "normal",
-      "moveSlot": 2,
-      "target": "enemy_R",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 2,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 2,
-      "barrier": false,
-      "targetSwitch": true,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 856,
-          "y": 752,
-          "x2": 856,
-          "y2": 752,
-          "durationMs": 60,
-          "delayAfterMs": 200,
-          "comment": "切敌靶→右敌"
-        },
-        {
-          "action": "tap",
           "x": 141,
           "y": 2390,
           "x2": 141,
@@ -2119,7 +2099,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点匠「電磁波」→右敌"
+          "comment": "点匠「電磁波」→左敌(FMN·实际0G)"
         }
       ]
     },
@@ -2180,16 +2160,16 @@
       "step": 12,
       "round": 4,
       "slotInRound": 3,
-      "label": "阳「日輪流星閃衝」",
+      "label": "阳「流星閃衝」",
       "actorSlot": 1,
-      "moveId": 6126,
-      "moveName": "日輪流星閃衝",
+      "moveId": 665,
+      "moveName": "流星閃衝",
       "moveType": "normal",
-      "moveSlot": 3,
+      "moveSlot": 1,
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 1,
+      "gaugeCost": 3,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -2210,12 +2190,12 @@
         {
           "action": "tap",
           "x": 412,
-          "y": 2394,
+          "y": 2175,
           "x2": 412,
-          "y2": 2394,
+          "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点阳「日輪流星閃衝」"
+          "comment": "点阳「流星閃衝」"
         }
       ]
     },
@@ -2266,49 +2246,6 @@
       "step": 14,
       "round": 5,
       "slotInRound": 2,
-      "label": "匠「硬梆梆巨力錘」",
-      "actorSlot": 2,
-      "moveId": 6058,
-      "moveName": "硬梆梆巨力錘",
-      "moveType": "normal",
-      "moveSlot": 3,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 4,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 2,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 140,
-          "y": 2390,
-          "x2": 140,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到匠(left)"
-        },
-        {
-          "action": "tap",
-          "x": 158,
-          "y": 2394,
-          "x2": 158,
-          "y2": 2394,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点匠「硬梆梆巨力錘」"
-        }
-      ]
-    },
-    {
-      "step": 15,
-      "round": 5,
-      "slotInRound": 3,
       "label": "阳「流星閃衝」",
       "actorSlot": 1,
       "moveId": 665,
@@ -2328,9 +2265,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 806,
+          "x": 394,
           "y": 2390,
-          "x2": 806,
+          "x2": 394,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -2349,9 +2286,95 @@
       ]
     },
     {
+      "step": 15,
+      "round": 5,
+      "slotInRound": 3,
+      "label": "匠「硬梆梆巨力錘」",
+      "actorSlot": 2,
+      "moveId": 6058,
+      "moveName": "硬梆梆巨力錘",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 2,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到匠(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2394,
+          "x2": 158,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点匠「硬梆梆巨力錘」"
+        }
+      ]
+    },
+    {
       "step": 16,
       "round": 6,
       "slotInRound": 1,
+      "label": "[S2] 阳拍组招式",
+      "actorSlot": 1,
+      "moveId": 114000,
+      "moveName": "耀亮黃昏天空的日蝕之流星閃衝",
+      "moveType": "sync",
+      "moveSlot": 0,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 3800,
+      "gaugeCost": 0,
+      "waitCondition": "sync_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到阳(center)"
+        },
+        {
+          "action": "tap",
+          "x": 600,
+          "y": 2266,
+          "x2": 600,
+          "y2": 2266,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点[S2] 阳拍组招式"
+        }
+      ]
+    },
+    {
+      "step": 17,
+      "round": 6,
+      "slotInRound": 2,
       "label": "吾「鐵頭」(FMN·实际0G)",
       "actorSlot": 0,
       "moveId": 442,
@@ -2365,7 +2388,7 @@
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
-      "pipelineGroup": 2,
+      "pipelineGroup": 3,
       "barrier": false,
       "targetSwitch": false,
       "taps": [
@@ -2392,59 +2415,16 @@
       ]
     },
     {
-      "step": 17,
-      "round": 6,
-      "slotInRound": 2,
-      "label": "[S2] 阳拍组招式",
-      "actorSlot": 1,
-      "moveId": 114000,
-      "moveName": "耀亮黃昏天空的日蝕之流星閃衝",
-      "moveType": "sync",
-      "moveSlot": 0,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 3800,
-      "gaugeCost": 0,
-      "waitCondition": "sync_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 3,
-      "barrier": true,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 394,
-          "y": 2390,
-          "x2": 394,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到阳(center)"
-        },
-        {
-          "action": "tap",
-          "x": 600,
-          "y": 2266,
-          "x2": 600,
-          "y2": 2266,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点[S2] 阳拍组招式"
-        }
-      ]
-    },
-    {
       "step": 18,
       "round": 6,
       "slotInRound": 3,
-      "label": "匠「電磁波」(FMN·实际0G)",
+      "label": "匠「電磁波」→右敌(FMN·实际0G)",
       "actorSlot": 2,
       "moveId": 86,
       "moveName": "電磁波",
       "moveType": "normal",
       "moveSlot": 2,
-      "target": "enemy_C",
+      "target": "enemy_R",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
       "gaugeCost": 0,
@@ -2453,13 +2433,23 @@
       "skipIfDead": false,
       "pipelineGroup": 3,
       "barrier": false,
-      "targetSwitch": false,
+      "targetSwitch": true,
       "taps": [
         {
           "action": "tap",
-          "x": 141,
+          "x": 856,
+          "y": 752,
+          "x2": 856,
+          "y2": 752,
+          "durationMs": 60,
+          "delayAfterMs": 200,
+          "comment": "切敌靶→右敌"
+        },
+        {
+          "action": "tap",
+          "x": 140,
           "y": 2390,
-          "x2": 141,
+          "x2": 140,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -2473,7 +2463,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点匠「電磁波」(FMN·实际0G)"
+          "comment": "点匠「電磁波」→右敌(FMN·实际0G)"
         }
       ]
     },
@@ -2481,7 +2471,7 @@
       "step": 19,
       "round": 7,
       "slotInRound": 1,
-      "label": "阳「日輪流星閃衝」",
+      "label": "阳「日輪流星閃衝」→中敌",
       "actorSlot": 1,
       "moveId": 6126,
       "moveName": "日輪流星閃衝",
@@ -2496,8 +2486,18 @@
       "skipIfDead": false,
       "pipelineGroup": 3,
       "barrier": false,
-      "targetSwitch": false,
+      "targetSwitch": true,
       "taps": [
+        {
+          "action": "tap",
+          "x": 618,
+          "y": 718,
+          "x2": 618,
+          "y2": 718,
+          "durationMs": 60,
+          "delayAfterMs": 200,
+          "comment": "切敌靶→中敌"
+        },
         {
           "action": "tap",
           "x": 806,
@@ -2516,7 +2516,7 @@
           "y2": 2394,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点阳「日輪流星閃衝」"
+          "comment": "点阳「日輪流星閃衝」→中敌"
         }
       ]
     },
@@ -2663,21 +2663,21 @@
       "step": 23,
       "round": 8,
       "slotInRound": 2,
-      "label": "匠「電磁波」(FMN·实际0G)",
+      "label": "[S3] 匠拍组招式",
       "actorSlot": 2,
-      "moveId": 86,
-      "moveName": "電磁波",
-      "moveType": "normal",
-      "moveSlot": 2,
+      "moveId": 104100,
+      "moveName": "硬梆梆超強的喔之巨力錘",
+      "moveType": "sync",
+      "moveSlot": 0,
       "target": "enemy_C",
       "waitBeforeMs": 0,
-      "waitAfterMs": 450,
+      "waitAfterMs": 3800,
       "gaugeCost": 0,
-      "waitCondition": "move_ready",
+      "waitCondition": "sync_ready",
       "branchIf": "",
       "skipIfDead": false,
-      "pipelineGroup": 3,
-      "barrier": false,
+      "pipelineGroup": 4,
+      "barrier": true,
       "targetSwitch": false,
       "taps": [
         {
@@ -2692,13 +2692,13 @@
         },
         {
           "action": "tap",
-          "x": 534,
-          "y": 2175,
-          "x2": 534,
-          "y2": 2175,
+          "x": 346,
+          "y": 2266,
+          "x2": 346,
+          "y2": 2266,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点匠「電磁波」(FMN·实际0G)"
+          "comment": "点[S3] 匠拍组招式"
         }
       ]
     },
@@ -2719,7 +2719,7 @@
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
-      "pipelineGroup": 3,
+      "pipelineGroup": 4,
       "barrier": false,
       "targetSwitch": false,
       "taps": [
@@ -2749,49 +2749,6 @@
       "step": 25,
       "round": 9,
       "slotInRound": 1,
-      "label": "[S3] 匠拍组招式",
-      "actorSlot": 2,
-      "moveId": 104100,
-      "moveName": "硬梆梆超強的喔之巨力錘",
-      "moveType": "sync",
-      "moveSlot": 0,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 3800,
-      "gaugeCost": 0,
-      "waitCondition": "sync_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 4,
-      "barrier": true,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 141,
-          "y": 2390,
-          "x2": 141,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到匠(left)"
-        },
-        {
-          "action": "tap",
-          "x": 346,
-          "y": 2266,
-          "x2": 346,
-          "y2": 2266,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点[S3] 匠拍组招式"
-        }
-      ]
-    },
-    {
-      "step": 26,
-      "round": 9,
-      "slotInRound": 2,
       "label": "吾「鐵頭」(FMN·实际0G)",
       "actorSlot": 0,
       "moveId": 442,
@@ -2811,9 +2768,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 1060,
+          "x": 1058,
           "y": 2390,
-          "x2": 1060,
+          "x2": 1058,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -2828,6 +2785,49 @@
           "durationMs": 60,
           "delayAfterMs": 0,
           "comment": "点吾「鐵頭」(FMN·实际0G)"
+        }
+      ]
+    },
+    {
+      "step": 26,
+      "round": 9,
+      "slotInRound": 2,
+      "label": "匠「電磁波」(FMN·实际0G)",
+      "actorSlot": 2,
+      "moveId": 86,
+      "moveName": "電磁波",
+      "moveType": "normal",
+      "moveSlot": 2,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 4,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 140,
+          "y": 2390,
+          "x2": 140,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到匠(left)"
+        },
+        {
+          "action": "tap",
+          "x": 534,
+          "y": 2175,
+          "x2": 534,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点匠「電磁波」(FMN·实际0G)"
         }
       ]
     },
@@ -2854,9 +2854,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 394,
+          "x": 806,
           "y": 2390,
-          "x2": 394,
+          "x2": 806,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -2921,92 +2921,6 @@
       "step": 29,
       "round": 10,
       "slotInRound": 2,
-      "label": "匠「電磁波」",
-      "actorSlot": 2,
-      "moveId": 86,
-      "moveName": "電磁波",
-      "moveType": "normal",
-      "moveSlot": 2,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 2,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 4,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 140,
-          "y": 2390,
-          "x2": 140,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到匠(left)"
-        },
-        {
-          "action": "tap",
-          "x": 534,
-          "y": 2175,
-          "x2": 534,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点匠「電磁波」"
-        }
-      ]
-    },
-    {
-      "step": 30,
-      "round": 10,
-      "slotInRound": 3,
-      "label": "阳「流星閃衝」",
-      "actorSlot": 1,
-      "moveId": 665,
-      "moveName": "流星閃衝",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 3,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 4,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 806,
-          "y": 2390,
-          "x2": 806,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到阳(center)"
-        },
-        {
-          "action": "tap",
-          "x": 412,
-          "y": 2175,
-          "x2": 412,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点阳「流星閃衝」"
-        }
-      ]
-    },
-    {
-      "step": 31,
-      "round": 11,
-      "slotInRound": 1,
       "label": "[S4] 阳拍组招式",
       "actorSlot": 1,
       "moveId": 114000,
@@ -3026,6 +2940,16 @@
       "taps": [
         {
           "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到阳(center)"
+        },
+        {
+          "action": "tap",
           "x": 600,
           "y": 2266,
           "x2": 600,
@@ -3037,9 +2961,52 @@
       ]
     },
     {
-      "step": 32,
+      "step": 30,
+      "round": 10,
+      "slotInRound": 3,
+      "label": "匠「硬梆梆巨力錘」",
+      "actorSlot": 2,
+      "moveId": 6058,
+      "moveName": "硬梆梆巨力錘",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到匠(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2394,
+          "x2": 158,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点匠「硬梆梆巨力錘」"
+        }
+      ]
+    },
+    {
+      "step": 31,
       "round": 11,
-      "slotInRound": 2,
+      "slotInRound": 1,
       "label": "吾「傷藥」→阿尔大吾(1号位)",
       "actorSlot": 0,
       "moveId": 19000,
@@ -3059,9 +3026,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 1058,
+          "x": 1060,
           "y": 2390,
-          "x2": 1058,
+          "x2": 1060,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -3090,52 +3057,9 @@
       ]
     },
     {
-      "step": 33,
+      "step": 32,
       "round": 11,
-      "slotInRound": 3,
-      "label": "匠「硬梆梆巨力錘」",
-      "actorSlot": 2,
-      "moveId": 6058,
-      "moveName": "硬梆梆巨力錘",
-      "moveType": "normal",
-      "moveSlot": 3,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 4,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 5,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 140,
-          "y": 2390,
-          "x2": 140,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到匠(left)"
-        },
-        {
-          "action": "tap",
-          "x": 158,
-          "y": 2394,
-          "x2": 158,
-          "y2": 2394,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点匠「硬梆梆巨力錘」"
-        }
-      ]
-    },
-    {
-      "step": 34,
-      "round": 12,
-      "slotInRound": 1,
+      "slotInRound": 2,
       "label": "阳「日輪流星閃衝」",
       "actorSlot": 1,
       "moveId": 6126,
@@ -3155,9 +3079,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 806,
+          "x": 394,
           "y": 2390,
-          "x2": 806,
+          "x2": 394,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -3176,51 +3100,8 @@
       ]
     },
     {
-      "step": 35,
-      "round": 12,
-      "slotInRound": 2,
-      "label": "吾「鐵頭」(FMN·实际0G)",
-      "actorSlot": 0,
-      "moveId": 442,
-      "moveName": "鐵頭",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 0,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 5,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 1058,
-          "y": 2390,
-          "x2": 1058,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到吾(right)"
-        },
-        {
-          "action": "tap",
-          "x": 666,
-          "y": 2175,
-          "x2": 666,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」(FMN·实际0G)"
-        }
-      ]
-    },
-    {
-      "step": 36,
-      "round": 12,
+      "step": 33,
+      "round": 11,
       "slotInRound": 3,
       "label": "匠「電磁波」(FMN·实际0G)",
       "actorSlot": 2,
@@ -3241,9 +3122,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 140,
+          "x": 141,
           "y": 2390,
-          "x2": 140,
+          "x2": 141,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -3258,6 +3139,135 @@
           "durationMs": 60,
           "delayAfterMs": 0,
           "comment": "点匠「電磁波」(FMN·实际0G)"
+        }
+      ]
+    },
+    {
+      "step": 34,
+      "round": 12,
+      "slotInRound": 1,
+      "label": "吾「鐵頭」(FMN·实际0G)",
+      "actorSlot": 0,
+      "moveId": 442,
+      "moveName": "鐵頭",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 1060,
+          "y": 2390,
+          "x2": 1060,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到吾(right)"
+        },
+        {
+          "action": "tap",
+          "x": 666,
+          "y": 2175,
+          "x2": 666,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点吾「鐵頭」(FMN·实际0G)"
+        }
+      ]
+    },
+    {
+      "step": 35,
+      "round": 12,
+      "slotInRound": 2,
+      "label": "阳「流星閃衝」",
+      "actorSlot": 1,
+      "moveId": 665,
+      "moveName": "流星閃衝",
+      "moveType": "normal",
+      "moveSlot": 1,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 3,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到阳(center)"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2175,
+          "x2": 412,
+          "y2": 2175,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点阳「流星閃衝」"
+        }
+      ]
+    },
+    {
+      "step": 36,
+      "round": 12,
+      "slotInRound": 3,
+      "label": "匠「硬梆梆巨力錘」",
+      "actorSlot": 2,
+      "moveId": 6058,
+      "moveName": "硬梆梆巨力錘",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 4,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 5,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 141,
+          "y": 2390,
+          "x2": 141,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到匠(left)"
+        },
+        {
+          "action": "tap",
+          "x": 158,
+          "y": 2394,
+          "x2": 158,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点匠「硬梆梆巨力錘」"
         }
       ]
     },
@@ -3308,59 +3318,16 @@
       "step": 38,
       "round": 13,
       "slotInRound": 2,
-      "label": "阳「流星閃衝」",
-      "actorSlot": 1,
-      "moveId": 665,
-      "moveName": "流星閃衝",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 3,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 5,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 394,
-          "y": 2390,
-          "x2": 394,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到阳(center)"
-        },
-        {
-          "action": "tap",
-          "x": 412,
-          "y": 2175,
-          "x2": 412,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点阳「流星閃衝」"
-        }
-      ]
-    },
-    {
-      "step": 39,
-      "round": 13,
-      "slotInRound": 3,
-      "label": "匠「硬梆梆巨力錘」",
+      "label": "匠「電磁波」(FMN·实际0G)",
       "actorSlot": 2,
-      "moveId": 6058,
-      "moveName": "硬梆梆巨力錘",
+      "moveId": 86,
+      "moveName": "電磁波",
       "moveType": "normal",
-      "moveSlot": 3,
+      "moveSlot": 2,
       "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
-      "gaugeCost": 4,
+      "gaugeCost": 0,
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": false,
@@ -3370,9 +3337,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 141,
+          "x": 140,
           "y": 2390,
-          "x2": 141,
+          "x2": 140,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -3380,13 +3347,56 @@
         },
         {
           "action": "tap",
-          "x": 158,
-          "y": 2394,
-          "x2": 158,
-          "y2": 2394,
+          "x": 534,
+          "y": 2175,
+          "x2": 534,
+          "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点匠「硬梆梆巨力錘」"
+          "comment": "点匠「電磁波」(FMN·实际0G)"
+        }
+      ]
+    },
+    {
+      "step": 39,
+      "round": 13,
+      "slotInRound": 3,
+      "label": "[S5] 阳拍组招式",
+      "actorSlot": 1,
+      "moveId": 114000,
+      "moveName": "耀亮黃昏天空的日蝕之流星閃衝",
+      "moveType": "sync",
+      "moveSlot": 0,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 3800,
+      "gaugeCost": 0,
+      "waitCondition": "sync_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 6,
+      "barrier": true,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 806,
+          "y": 2390,
+          "x2": 806,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到阳(center)"
+        },
+        {
+          "action": "tap",
+          "x": 600,
+          "y": 2266,
+          "x2": 600,
+          "y2": 2266,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点[S5] 阳拍组招式"
         }
       ]
     },
@@ -3407,15 +3417,15 @@
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": true,
-      "pipelineGroup": 5,
+      "pipelineGroup": 6,
       "barrier": false,
       "targetSwitch": false,
       "taps": [
         {
           "action": "tap",
-          "x": 1060,
+          "x": 1058,
           "y": 2390,
-          "x2": 1060,
+          "x2": 1058,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -3437,92 +3447,6 @@
       "step": 41,
       "round": 14,
       "slotInRound": 2,
-      "label": "[S5] 阳拍组招式",
-      "actorSlot": 1,
-      "moveId": 114000,
-      "moveName": "耀亮黃昏天空的日蝕之流星閃衝",
-      "moveType": "sync",
-      "moveSlot": 0,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 3800,
-      "gaugeCost": 0,
-      "waitCondition": "sync_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 6,
-      "barrier": true,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 394,
-          "y": 2390,
-          "x2": 394,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到阳(center)"
-        },
-        {
-          "action": "tap",
-          "x": 600,
-          "y": 2266,
-          "x2": 600,
-          "y2": 2266,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点[S5] 阳拍组招式"
-        }
-      ]
-    },
-    {
-      "step": 42,
-      "round": 14,
-      "slotInRound": 3,
-      "label": "匠「電磁波」(FMN·实际0G)",
-      "actorSlot": 2,
-      "moveId": 86,
-      "moveName": "電磁波",
-      "moveType": "normal",
-      "moveSlot": 2,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 0,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": true,
-      "pipelineGroup": 6,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 141,
-          "y": 2390,
-          "x2": 141,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到匠(left)"
-        },
-        {
-          "action": "tap",
-          "x": 534,
-          "y": 2175,
-          "x2": 534,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点匠「電磁波」(FMN·实际0G)"
-        }
-      ]
-    },
-    {
-      "step": 43,
-      "round": 15,
-      "slotInRound": 1,
       "label": "阳「日輪流星閃衝」",
       "actorSlot": 1,
       "moveId": 6126,
@@ -3542,9 +3466,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 806,
+          "x": 394,
           "y": 2390,
-          "x2": 806,
+          "x2": 394,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -3563,61 +3487,8 @@
       ]
     },
     {
-      "step": 44,
-      "round": 15,
-      "slotInRound": 2,
-      "label": "吾「鐵頭」→左敌(FMN·实际0G)",
-      "actorSlot": 0,
-      "moveId": 442,
-      "moveName": "鐵頭",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "enemy_L",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 0,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": true,
-      "pipelineGroup": 6,
-      "barrier": false,
-      "targetSwitch": true,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 376,
-          "y": 755,
-          "x2": 376,
-          "y2": 755,
-          "durationMs": 60,
-          "delayAfterMs": 200,
-          "comment": "切敌靶→左敌"
-        },
-        {
-          "action": "tap",
-          "x": 1058,
-          "y": 2390,
-          "x2": 1058,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到吾(right)"
-        },
-        {
-          "action": "tap",
-          "x": 666,
-          "y": 2175,
-          "x2": 666,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」→左敌(FMN·实际0G)"
-        }
-      ]
-    },
-    {
-      "step": 45,
-      "round": 15,
+      "step": 42,
+      "round": 14,
       "slotInRound": 3,
       "label": "匠「硬梆梆巨力錘」",
       "actorSlot": 2,
@@ -3625,7 +3496,7 @@
       "moveName": "硬梆梆巨力錘",
       "moveType": "normal",
       "moveSlot": 3,
-      "target": "enemy_L",
+      "target": "enemy_C",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
       "gaugeCost": 4,
@@ -3638,9 +3509,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 140,
+          "x": 141,
           "y": 2390,
-          "x2": 140,
+          "x2": 141,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -3659,13 +3530,13 @@
       ]
     },
     {
-      "step": 46,
-      "round": 16,
+      "step": 43,
+      "round": 15,
       "slotInRound": 1,
-      "label": "阳「流星閃衝」→中敌",
-      "actorSlot": 1,
-      "moveId": 665,
-      "moveName": "流星閃衝",
+      "label": "吾「鐵頭」",
+      "actorSlot": 0,
+      "moveId": 442,
+      "moveName": "鐵頭",
       "moveType": "normal",
       "moveSlot": 1,
       "target": "enemy_C",
@@ -3677,66 +3548,13 @@
       "skipIfDead": true,
       "pipelineGroup": 6,
       "barrier": false,
-      "targetSwitch": true,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 618,
-          "y": 718,
-          "x2": 618,
-          "y2": 718,
-          "durationMs": 60,
-          "delayAfterMs": 200,
-          "comment": "切敌靶→中敌"
-        },
-        {
-          "action": "tap",
-          "x": 806,
-          "y": 2390,
-          "x2": 806,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到阳(center)"
-        },
-        {
-          "action": "tap",
-          "x": 412,
-          "y": 2175,
-          "x2": 412,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点阳「流星閃衝」→中敌"
-        }
-      ]
-    },
-    {
-      "step": 47,
-      "round": 16,
-      "slotInRound": 2,
-      "label": "吾「鐵頭」(FMN·实际0G)",
-      "actorSlot": 0,
-      "moveId": 442,
-      "moveName": "鐵頭",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 0,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": true,
-      "pipelineGroup": 6,
-      "barrier": false,
       "targetSwitch": false,
       "taps": [
         {
           "action": "tap",
-          "x": 1058,
+          "x": 1060,
           "y": 2390,
-          "x2": 1058,
+          "x2": 1060,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -3750,57 +3568,14 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」(FMN·实际0G)"
+          "comment": "点吾「鐵頭」"
         }
       ]
     },
     {
-      "step": 48,
-      "round": 16,
-      "slotInRound": 3,
-      "label": "匠「電磁波」(FMN·实际0G)",
-      "actorSlot": 2,
-      "moveId": 86,
-      "moveName": "電磁波",
-      "moveType": "normal",
-      "moveSlot": 2,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 0,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": true,
-      "pipelineGroup": 6,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 140,
-          "y": 2390,
-          "x2": 140,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到匠(left)"
-        },
-        {
-          "action": "tap",
-          "x": 534,
-          "y": 2175,
-          "x2": 534,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点匠「電磁波」(FMN·实际0G)"
-        }
-      ]
-    },
-    {
-      "step": 49,
-      "round": 17,
-      "slotInRound": 1,
+      "step": 44,
+      "round": 15,
+      "slotInRound": 2,
       "label": "阳「流星閃衝」",
       "actorSlot": 1,
       "moveId": 665,
@@ -3820,9 +3595,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 806,
+          "x": 394,
           "y": 2390,
-          "x2": 806,
+          "x2": 394,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -3841,180 +3616,8 @@
       ]
     },
     {
-      "step": 50,
-      "round": 17,
-      "slotInRound": 2,
-      "label": "吾「鐵頭」(FMN·实际0G)",
-      "actorSlot": 0,
-      "moveId": 442,
-      "moveName": "鐵頭",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 0,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": true,
-      "pipelineGroup": 6,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 1058,
-          "y": 2390,
-          "x2": 1058,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到吾(right)"
-        },
-        {
-          "action": "tap",
-          "x": 666,
-          "y": 2175,
-          "x2": 666,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」(FMN·实际0G)"
-        }
-      ]
-    },
-    {
-      "step": 51,
-      "round": 17,
-      "slotInRound": 3,
-      "label": "匠「硬梆梆巨力錘」",
-      "actorSlot": 2,
-      "moveId": 6058,
-      "moveName": "硬梆梆巨力錘",
-      "moveType": "normal",
-      "moveSlot": 3,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 4,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": true,
-      "pipelineGroup": 6,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 140,
-          "y": 2390,
-          "x2": 140,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到匠(left)"
-        },
-        {
-          "action": "tap",
-          "x": 158,
-          "y": 2394,
-          "x2": 158,
-          "y2": 2394,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点匠「硬梆梆巨力錘」"
-        }
-      ]
-    },
-    {
-      "step": 52,
-      "round": 18,
-      "slotInRound": 1,
-      "label": "[S6] 阳拍组招式",
-      "actorSlot": 1,
-      "moveId": 114000,
-      "moveName": "耀亮黃昏天空的日蝕之流星閃衝",
-      "moveType": "sync",
-      "moveSlot": 0,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 3800,
-      "gaugeCost": 0,
-      "waitCondition": "sync_ready",
-      "branchIf": "",
-      "skipIfDead": true,
-      "pipelineGroup": 7,
-      "barrier": true,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 806,
-          "y": 2390,
-          "x2": 806,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到阳(center)"
-        },
-        {
-          "action": "tap",
-          "x": 600,
-          "y": 2266,
-          "x2": 600,
-          "y2": 2266,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点[S6] 阳拍组招式"
-        }
-      ]
-    },
-    {
-      "step": 53,
-      "round": 18,
-      "slotInRound": 2,
-      "label": "吾「鐵頭」",
-      "actorSlot": 0,
-      "moveId": 442,
-      "moveName": "鐵頭",
-      "moveType": "normal",
-      "moveSlot": 1,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 3,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": true,
-      "pipelineGroup": 7,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 1058,
-          "y": 2390,
-          "x2": 1058,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到吾(right)"
-        },
-        {
-          "action": "tap",
-          "x": 666,
-          "y": 2175,
-          "x2": 666,
-          "y2": 2175,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」"
-        }
-      ]
-    },
-    {
-      "step": 54,
-      "round": 18,
+      "step": 45,
+      "round": 15,
       "slotInRound": 3,
       "label": "匠「電磁波」",
       "actorSlot": 2,
@@ -4029,15 +3632,15 @@
       "waitCondition": "move_ready",
       "branchIf": "",
       "skipIfDead": true,
-      "pipelineGroup": 7,
+      "pipelineGroup": 6,
       "barrier": false,
       "targetSwitch": false,
       "taps": [
         {
           "action": "tap",
-          "x": 140,
+          "x": 141,
           "y": 2390,
-          "x2": 140,
+          "x2": 141,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
