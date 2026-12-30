@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "normal_f40",
-  "name": "一般塔 F40 · v2.7",
+  "name": "一般塔 F40 · v2.8",
   "stage": "一般属性塔 F40",
   "resolution": {
     "width": 1200,
@@ -51,6 +51,10 @@
         ],
         [
           0,
+          -3
+        ],
+        [
+          0,
           -2
         ],
         [
@@ -66,8 +70,8 @@
           2
         ],
         [
-          1,
-          -3
+          0,
+          3
         ],
         [
           1,
@@ -76,10 +80,6 @@
         [
           1,
           0
-        ],
-        [
-          1,
-          2
         ],
         [
           1,
@@ -316,7 +316,7 @@
           "p",
           5,
           3,
-          0,
+          1,
           "自古流傳的藍之圓盤之晶光星群：威力 + 25"
         ],
         [
@@ -361,7 +361,7 @@
           "p",
           5,
           3,
-          0,
+          1,
           "自古流傳的藍之圓盤之晶光星群：威力 + 25"
         ],
         [
@@ -370,7 +370,7 @@
           "y",
           8,
           2,
-          1,
+          0,
           "訓練家出招後場地招式計量槽加速9"
         ],
         [
@@ -415,7 +415,7 @@
           "b",
           2,
           1,
-          1,
+          0,
           "速度 + 5"
         ],
         [
@@ -3801,49 +3801,6 @@
       "step": 17,
       "round": 6,
       "slotInRound": 2,
-      "label": "浴衣青木·溫馨之撒嬌",
-      "actorSlot": 1,
-      "moveId": 6193,
-      "moveName": "溫馨之撒嬌",
-      "moveType": "normal",
-      "moveSlot": 3,
-      "target": "enemy_C",
-      "waitBeforeMs": 0,
-      "waitAfterMs": 450,
-      "gaugeCost": 0,
-      "waitCondition": "move_ready",
-      "branchIf": "",
-      "skipIfDead": false,
-      "pipelineGroup": 3,
-      "barrier": false,
-      "targetSwitch": false,
-      "taps": [
-        {
-          "action": "tap",
-          "x": 806,
-          "y": 2390,
-          "x2": 806,
-          "y2": 2390,
-          "durationMs": 60,
-          "delayAfterMs": 220,
-          "comment": "切到浴衣青木 & 树枕尾熊"
-        },
-        {
-          "action": "tap",
-          "x": 412,
-          "y": 2394,
-          "x2": 412,
-          "y2": 2394,
-          "durationMs": 60,
-          "delayAfterMs": 0,
-          "comment": "点溫馨之撒嬌"
-        }
-      ]
-    },
-    {
-      "step": 18,
-      "round": 6,
-      "slotInRound": 3,
       "label": "周年小青·晶光星群→中敌 (FMN 0G)",
       "actorSlot": 0,
       "moveId": 906,
@@ -3873,9 +3830,9 @@
         },
         {
           "action": "tap",
-          "x": 1058,
+          "x": 1060,
           "y": 2390,
-          "x2": 1058,
+          "x2": 1060,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
@@ -3890,6 +3847,49 @@
           "durationMs": 60,
           "delayAfterMs": 0,
           "comment": "点晶光星群"
+        }
+      ]
+    },
+    {
+      "step": 18,
+      "round": 6,
+      "slotInRound": 3,
+      "label": "浴衣青木·溫馨之撒嬌",
+      "actorSlot": 1,
+      "moveId": 6193,
+      "moveName": "溫馨之撒嬌",
+      "moveType": "normal",
+      "moveSlot": 3,
+      "target": "enemy_C",
+      "waitBeforeMs": 0,
+      "waitAfterMs": 450,
+      "gaugeCost": 0,
+      "waitCondition": "move_ready",
+      "branchIf": "",
+      "skipIfDead": false,
+      "pipelineGroup": 3,
+      "barrier": false,
+      "targetSwitch": false,
+      "taps": [
+        {
+          "action": "tap",
+          "x": 394,
+          "y": 2390,
+          "x2": 394,
+          "y2": 2390,
+          "durationMs": 60,
+          "delayAfterMs": 220,
+          "comment": "切到浴衣青木 & 树枕尾熊"
+        },
+        {
+          "action": "tap",
+          "x": 412,
+          "y": 2394,
+          "x2": 412,
+          "y2": 2394,
+          "durationMs": 60,
+          "delayAfterMs": 0,
+          "comment": "点溫馨之撒嬌"
         }
       ]
     },
@@ -3916,9 +3916,9 @@
       "taps": [
         {
           "action": "tap",
-          "x": 140,
+          "x": 141,
           "y": 2390,
-          "x2": 140,
+          "x2": 141,
           "y2": 2390,
           "durationMs": 60,
           "delayAfterMs": 220,
