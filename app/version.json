@@ -1,9 +1,9 @@
 {
-  "versionCode": 106,
-  "versionName": "2.6.2",
+  "versionCode": 108,
+  "versionName": "2.6.4",
   "apkFile": "app/PMEXAxisClicker-latest.apk",
   "sizeBytes": 693328,
-  "sha256": "9ccb02c602271c28aaac2ae7126920395c2e43e8776eca27ab1fe219ea284b48",
-  "updatedAt": "2026-12-30T02:04:01+08:00",
-  "changelog": "v2.6.2: 新增石盘详情页「自动点此人石盘」闭环自动化：280×280 L1 纹理跟踪拖动 + 复选首格自动居中重锚 + 选中黄标像素确认（实测 3/5 阿尔格拉吉欧 22/22、1/5 浴衣青木 26/26、5/5 周年小青 20/20 共 68/68 格 100% 命中，并直通一般塔 F32）；内置一般塔 F32–F40 v2.0 全部脚本。"
+  "sha256": "475bf461a40549e98447c748374d415a6100dd36f5946263f6762cbede453925",
+  "updatedAt": "2026-12-30T10:02:17+08:00",
+  "changelog": "v2.6.4: fix dark Rock-type Tera ready-wait (<0.43), Rock move S<0.48, Auto Sync Grid 276/276 (100%), Normal Tower F32-F40 40/40 cleared"
 }
