@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-30T08:32:47+08:00",
+  "updatedAt": "2026-12-30T08:58:29+08:00",
   "scripts": [
     {
       "id": "dark_tower_f28",
@@ -331,15 +331,15 @@
     },
     {
       "id": "normal_f40",
-      "name": "一般塔 F40 · v2.0",
+      "name": "一般塔 F40 · v2.7",
       "stage": "一般属性塔 F40",
       "file": "normal_f40.json",
-      "steps": 39,
-      "taps": 100,
+      "steps": 33,
+      "taps": 83,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "ab820bde48858840c5397aac96aac0a0de4a332357ed6ac850ff246667fe6f4a",
-      "updatedAt": "2026-12-30T01:15:42+08:00"
+      "sha256": "e111b832df80184f7c1b5123f6daae3f57fbedcf4f0d5b36fe4ff9f2ded57c8c",
+      "updatedAt": "2026-12-30T08:57:47+08:00"
     },
     {
       "id": "steel_f15_f27_phys",
