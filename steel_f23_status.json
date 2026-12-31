@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "steel_f23_status",
-  "name": "钢塔 F17/F23 状态层双波琵必过轴（全员要害无效·v1.6）",
+  "name": "钢塔 F17/F23 状态层双波琵必过轴（全员要害无效·v1.7）",
   "stage": "帕希欧高塔 钢系 F17/F23 (非异常妨害无效)",
   "resolution": {
     "width": 1200,
@@ -13,7 +13,7 @@
     2,
     1
   ],
-  "notes": "左(2号位)：3宝波琵&铁辙迹(击中要害时威力提升2, 64/66E, 盘内(2,-6)击中要害无效 + EX钢领域, 与F21/F24/F30共用同盘同潜能) | 中(3号位)：5宝波琵&巨锻匠(击中要害无效, 68/70E, 100%必中净0G电磁波 + 巨力锤免气 + 依攻击升幅拍招↑ + 首拍-1BC) | 右(1号位)：4宝阿尔大吾&巨金怪(击中要害时威力提升2, 67/68E, 天生要害无效, 全程同盘同潜能)\n【v1.6 Lv180 0装备稳过】全员击中要害无效，零换潜能、零新增拍组；R2.1/R4.1/R6.3 依次以 100% 必中净 0G 电磁波挂全敌永久麻痹，全 15 回合 0 连续同角色、0 卡额外敌动。\n【验证门槛】Lv180 0技能装备 F17/F23 9/9角点 + 200/200双随机MC(never/random) + 0.6~1.6延迟压测 + high_crit 100%全员存活通关、0违规。",
+  "notes": "左(2号位)：3宝波琵&铁辙迹(击中要害时威力提升2, 64/66E, 盘内(2,-6)击中要害无效 + EX钢领域, 与F21/F24/F30共用同盘同潜能) | 中(3号位)：5宝波琵&巨锻匠(击中要害无效, 68/70E, 100%必中净0G电磁波 + 巨力锤免气 + 依攻击升幅拍招↑ + 首拍-1BC) | 右(1号位)：4宝阿尔大吾&巨金怪(击中要害时威力提升2, 67/68E, 天生要害无效, 全程同盘同潜能)\n【v1.7 Lv180 0装备稳过】全员击中要害无效，零换潜能、零新增拍组；R2.1/R4.1/R6.1 依次以 100% 必中净 0G 电磁波挂全敌永久麻痹，R4/R6 全回合锁定翼位光标（R5.1/R7.1 切回中敌）彻底防止 PMEX 全局目标光标抢靶导致右敌漏麻痹。\n【验证门槛】Lv180 0技能装备 F17/F23 9/9角点 + 200/200双随机MC(never/random) + 0.6~1.6延迟压测 + high_crit 100%全员存活通关、0违规。",
   "team": [
     {
       "slot": 0,
@@ -2103,13 +2103,13 @@
       "step": 11,
       "round": 4,
       "slotInRound": 2,
-      "label": "吾「鐵頭」→中敌(FMN·实际0G)",
+      "label": "吾「鐵頭」(FMN·实际0G)",
       "actorSlot": 0,
       "moveId": 442,
       "moveName": "鐵頭",
       "moveType": "normal",
       "moveSlot": 1,
-      "target": "enemy_C",
+      "target": "enemy_L",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
       "gaugeCost": 0,
@@ -2118,18 +2118,8 @@
       "skipIfDead": false,
       "pipelineGroup": 2,
       "barrier": false,
-      "targetSwitch": true,
+      "targetSwitch": false,
       "taps": [
-        {
-          "action": "tap",
-          "x": 618,
-          "y": 718,
-          "x2": 618,
-          "y2": 718,
-          "durationMs": 60,
-          "delayAfterMs": 200,
-          "comment": "切敌靶→中敌"
-        },
         {
           "action": "tap",
           "x": 1058,
@@ -2148,7 +2138,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」→中敌(FMN·实际0G)"
+          "comment": "点吾「鐵頭」(FMN·实际0G)"
         }
       ]
     },
@@ -2162,7 +2152,7 @@
       "moveName": "鐵蹄光線",
       "moveType": "normal",
       "moveSlot": 1,
-      "target": "enemy_C",
+      "target": "enemy_L",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
       "gaugeCost": 4,
@@ -2199,7 +2189,7 @@
       "step": 13,
       "round": 5,
       "slotInRound": 1,
-      "label": "匠「硬梆梆巨力錘」",
+      "label": "匠「硬梆梆巨力錘」→中敌",
       "actorSlot": 1,
       "moveId": 6058,
       "moveName": "硬梆梆巨力錘",
@@ -2214,8 +2204,18 @@
       "skipIfDead": false,
       "pipelineGroup": 2,
       "barrier": false,
-      "targetSwitch": false,
+      "targetSwitch": true,
       "taps": [
+        {
+          "action": "tap",
+          "x": 618,
+          "y": 718,
+          "x2": 618,
+          "y2": 718,
+          "durationMs": 60,
+          "delayAfterMs": 200,
+          "comment": "切敌靶→中敌"
+        },
         {
           "action": "tap",
           "x": 806,
@@ -2234,7 +2234,7 @@
           "y2": 2394,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点匠「硬梆梆巨力錘」"
+          "comment": "点匠「硬梆梆巨力錘」→中敌"
         }
       ]
     },
@@ -2381,13 +2381,13 @@
       "step": 17,
       "round": 6,
       "slotInRound": 2,
-      "label": "吾「鐵頭」→中敌(FMN·实际0G)",
+      "label": "吾「鐵頭」(FMN·实际0G)",
       "actorSlot": 0,
       "moveId": 442,
       "moveName": "鐵頭",
       "moveType": "normal",
       "moveSlot": 1,
-      "target": "enemy_C",
+      "target": "enemy_R",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
       "gaugeCost": 0,
@@ -2396,18 +2396,8 @@
       "skipIfDead": false,
       "pipelineGroup": 2,
       "barrier": false,
-      "targetSwitch": true,
+      "targetSwitch": false,
       "taps": [
-        {
-          "action": "tap",
-          "x": 618,
-          "y": 718,
-          "x2": 618,
-          "y2": 718,
-          "durationMs": 60,
-          "delayAfterMs": 200,
-          "comment": "切敌靶→中敌"
-        },
         {
           "action": "tap",
           "x": 1058,
@@ -2426,7 +2416,7 @@
           "y2": 2175,
           "durationMs": 60,
           "delayAfterMs": 0,
-          "comment": "点吾「鐵頭」→中敌(FMN·实际0G)"
+          "comment": "点吾「鐵頭」(FMN·实际0G)"
         }
       ]
     },
@@ -2440,7 +2430,7 @@
       "moveName": "鐵蹄光線",
       "moveType": "normal",
       "moveSlot": 1,
-      "target": "enemy_C",
+      "target": "enemy_R",
       "waitBeforeMs": 0,
       "waitAfterMs": 450,
       "gaugeCost": 4,
@@ -2492,8 +2482,18 @@
       "skipIfDead": false,
       "pipelineGroup": 3,
       "barrier": true,
-      "targetSwitch": false,
+      "targetSwitch": true,
       "taps": [
+        {
+          "action": "tap",
+          "x": 618,
+          "y": 718,
+          "x2": 618,
+          "y2": 718,
+          "durationMs": 60,
+          "delayAfterMs": 200,
+          "comment": "切敌靶→中敌"
+        },
         {
           "action": "tap",
           "x": 806,

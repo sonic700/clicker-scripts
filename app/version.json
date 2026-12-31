@@ -1,9 +1,9 @@
 {
-  "versionCode": 108,
-  "versionName": "2.6.4",
+  "versionCode": 110,
+  "versionName": "2.6.6",
   "apkFile": "app/PMEXAxisClicker-latest.apk",
-  "sizeBytes": 693328,
-  "sha256": "475bf461a40549e98447c748374d415a6100dd36f5946263f6762cbede453925",
-  "updatedAt": "2026-12-30T10:02:17+08:00",
-  "changelog": "v2.6.4: fix dark Rock-type Tera ready-wait (<0.43), Rock move S<0.48, Auto Sync Grid 276/276 (100%), Normal Tower F32-F40 40/40 cleared"
+  "sizeBytes": 705698,
+  "sha256": "e4efccdfb5954e0386d9176de1c18e3c6c088f4a3571d75f92dda8c77fdcce05",
+  "updatedAt": "2026-12-31T22:09:49+08:00",
+  "changelog": "v2.6.6: ① 普通招式切靶延后至招式亮起稳定后执行(>=100ms)，彻底防镜头缩放吞切靶；② 新增同步招被畏缩卡锁 6.5s 自动补放1号位解锁兜底(BUDDY_UNLOCK_RECOVER)；③ 收紧 0G 招式击杀白闪防误判 + BC_RECOVER 补拍回退2号位/标准1号位坐标；④ 钢塔状态层更新 steel_f23_status v1.7 与 steel_f17_f29_status v1.6（全回合锁翼位光标防PMEX抢靶）。"
 }

@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-30T21:03:16+08:00",
+  "updatedAt": "2026-12-31T22:10:22+08:00",
   "scripts": [
     {
       "id": "dark_tower_f28",
@@ -15,7 +15,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "c6baaf35da3d7356e773fb0f258918cd54c7c5f88565989cda21fd8ed3ddd52a",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "dark_tower_f29",
@@ -27,7 +27,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "a71853be0ccac1e41231426bc14b09e5edf8fcfa969624cc9be496ce1b7473a1",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "dark_tower_f30",
@@ -39,7 +39,19 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "a004f0e49bef3b40f4daa3e0dd88b755d00adfa43e8f5d51cb9595fa3ac30624",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
+    },
+    {
+      "id": "dc_fairy_3v1_diantha_lacey_gloria",
+      "name": "★单妖精 3v1 满充 v5 不抢拍校准稳核版（阿尔沙奈朵/紫钰/25A小优 · 20步）",
+      "stage": "伤害挑战 3v1 弱妖精 · 满充 & 艾路雷朵 (180s, bp=64022)",
+      "file": "dc_fairy_3v1_diantha_lacey_gloria.json",
+      "steps": 20,
+      "taps": 40,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "515b002a4f8f52697d1e88a75f1654644c2e800eb5b7225fa0927ab80227a525",
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "dc_grass_3v3_guoweicha",
@@ -51,7 +63,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "31f44f95490be3bfd647092df4cb879e8c1e9034a22b752257e042bee8440c6c",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "dc_grass_3v3_guoweicha_gloria",
@@ -63,7 +75,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "1d69b99ac87d1f2f4dd01221630045a8135aeb3c18562da40fbba1e9f328c40e",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "dc_grass_3v3_haru_ball_adaman",
@@ -75,7 +87,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "ca97a4452fb45ffd82cc9ced546aad858be11f705104b9ea6995b9b616d93b8d",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "dc_grass_3v3_haru_ball_adaman_safe",
@@ -87,7 +99,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "73cc38925dd0edb5cd10f1be67e7e998771d32b30e50e85d0f3d2859e4d2f914",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "dc_steel_3v1_elio_poppy_gloria",
@@ -99,7 +111,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "96639e8d32cdf69b517fc09209b0078b5b348dfb700dc31bc8ac44228637e6cd",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "electric_tower_f33_b96i",
@@ -111,7 +123,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "1ef0958e9a103a276342478aae425cdabfe5cab0fd1752aad81db4e82e42dfb5",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "electric_tower_f35_b96i",
@@ -123,7 +135,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "9c438eef71a277ecc7399dd3036a5c3213f4b51439871a7f543caf62b2acca32",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "electric_tower_f37_b96i",
@@ -135,7 +147,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "678f2e46e9cfe14e9d640f2924aebbdf92ebb89293012a03263cb0e0fe1d04a3",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "electric_tower_f39_b96i",
@@ -147,7 +159,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "addaeeaf278bdcd45b2866611ae2b2794df88323429bb98328e3da8627df9b08",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "electric_tower_f40_b96i",
@@ -159,7 +171,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "d7eb1bfc0df3c7ab14c79e47ba304d84ab579dfc50b2d32ff0bb3de368e62923",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "fire_tower_f39_double_mga",
@@ -171,7 +183,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "90cb90076b44e6c4b1c4903a719f0bcce5c0819ed9826c0782a2ac501d4ea33f",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "fire_tower_f40_sll_all_alive",
@@ -183,7 +195,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "ac41befd8df13a3f5f5f4cabb782ab041980cf949e76b61183a3bfb827acf5a1",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "fly_f23_f29_spec",
@@ -194,20 +206,8 @@
       "taps": 86,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "813805f48d33f78eeb845d8cd95561534db9d1138dfa8d1f07f3caf67f38ff24",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
-    },
-    {
-      "id": "fly_f23_f30_spec",
-      "name": "飞行塔 F23/25/26/28/29/30 三神特攻通杀（雕+洛+龙）",
-      "stage": "帕希欧高塔 · 飞行属性 F23 / F25 / F26 / F28 / F29 / F30",
-      "file": "fly_f23_f30_spec.json",
-      "steps": 24,
-      "taps": 48,
-      "resolution": "1200x2670",
-      "gameSpeed": 3,
-      "sha256": "bdeb0b5c1fcc7cb105897e8a056c23ecb9679712f3a1b70bb1fc01bffb306fd6",
-      "updatedAt": "2026-12-25T21:14:42+08:00"
+      "sha256": "5daff367c26c154feed092a6e7baa580a9ebc7e63a938904ad22e2d813f4119d",
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "fly_f24_f27_phys",
@@ -218,8 +218,8 @@
       "taps": 110,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "1a9f58b67504fc6baa0933a26322f34897482a0e97ebab563daba4ee3cc07a2e",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "sha256": "116f117b203e68cc913c9ceca3ecf03c40380fb4b6ebee89ab78a979e3c8121e",
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "fly_f30_boss",
@@ -230,8 +230,116 @@
       "taps": 86,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "fb74dd9fb7ae87ac69d60b324415c857c2c9be99f9097e3bd7c593a221f3e9b9",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "sha256": "7fc529c5b6645609e4917591cd1aeaf7b71d1e5270755b48f0571381cfa43e53",
+      "updatedAt": "2026-12-30T20:41:55+08:00"
+    },
+    {
+      "id": "normal_f32",
+      "name": "一般塔 F32 · v2.0",
+      "stage": "一般属性塔 F32",
+      "file": "normal_f32.json",
+      "steps": 36,
+      "taps": 93,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "e48d0fbc1b9c4b2b43ffd90bf83f42aa17fddeabd90fb1e56a4cfdd80fea2711",
+      "updatedAt": "2026-12-30T20:41:55+08:00"
+    },
+    {
+      "id": "normal_f33",
+      "name": "一般塔 F33 · v2.0",
+      "stage": "一般属性塔 F33",
+      "file": "normal_f33.json",
+      "steps": 45,
+      "taps": 116,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "0f1ee8cf05df04251f9da100d44878743b85ba4df51eadb2fddebbe5017de674",
+      "updatedAt": "2026-12-30T20:41:55+08:00"
+    },
+    {
+      "id": "normal_f34",
+      "name": "一般塔 F34 · v2.5",
+      "stage": "一般属性塔 F34",
+      "file": "normal_f34.json",
+      "steps": 33,
+      "taps": 84,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "d6814e5e023592bf70f0d28353bea9aececf5f3d6b178ab3fe97d3be296abe90",
+      "updatedAt": "2026-12-30T20:41:55+08:00"
+    },
+    {
+      "id": "normal_f35",
+      "name": "一般塔 F35 · v2.6",
+      "stage": "一般属性塔 F35",
+      "file": "normal_f35.json",
+      "steps": 45,
+      "taps": 115,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "ed0bab7df373c5ad11d09e817da82a16cbd16918713a869cbbd6fda5a324947d",
+      "updatedAt": "2026-12-30T20:41:55+08:00"
+    },
+    {
+      "id": "normal_f36",
+      "name": "一般塔 F36 · v2.7",
+      "stage": "一般属性塔 F36",
+      "file": "normal_f36.json",
+      "steps": 42,
+      "taps": 110,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "be8f76ae26ea6e6dfb459b07879722f862f4dc10f44410beaa2c37ab91e345ab",
+      "updatedAt": "2026-12-30T20:41:55+08:00"
+    },
+    {
+      "id": "normal_f37",
+      "name": "一般塔 F37 · v2.7",
+      "stage": "一般属性塔 F37",
+      "file": "normal_f37.json",
+      "steps": 45,
+      "taps": 115,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "b20bc6b80b0dd5a7a1130fc2009b01fb5f2b04fa0c261ffa7ffecb2c60ce10aa",
+      "updatedAt": "2026-12-30T20:41:55+08:00"
+    },
+    {
+      "id": "normal_f38",
+      "name": "一般塔 F38 · v2.8",
+      "stage": "一般属性塔 F38",
+      "file": "normal_f38.json",
+      "steps": 45,
+      "taps": 118,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "ad76ff629af09f13d891e068af94b4511506dccaa0d2f963718f3c0df43e07bb",
+      "updatedAt": "2026-12-30T20:41:55+08:00"
+    },
+    {
+      "id": "normal_f39",
+      "name": "一般塔 F39 · v2.7",
+      "stage": "一般属性塔 F39",
+      "file": "normal_f39.json",
+      "steps": 45,
+      "taps": 115,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "82dcfab0338b0f19c060024e7bae03d916af51411cb46902c252f466e9085360",
+      "updatedAt": "2026-12-30T20:41:55+08:00"
+    },
+    {
+      "id": "normal_f40",
+      "name": "一般塔 F40 · v2.9",
+      "stage": "一般属性塔 F40",
+      "file": "normal_f40.json",
+      "steps": 42,
+      "taps": 109,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "64ecfed8e6821fb1d9630e939e19eedc3bf373cdbe3ae48b909e2779d00e6ede",
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "steel_f15_f27_phys",
@@ -259,27 +367,27 @@
     },
     {
       "id": "steel_f17_f29_status",
-      "name": "钢塔 F17–F29 状态层永久麻痹轴（4层·v1.5）",
+      "name": "钢塔 F17–F29 状态层永久麻痹轴（4层·v1.6）",
       "stage": "帕希欧高塔 钢系 F17/23/26/29 (非异常妨害无效)",
       "file": "steel_f17_f29_status.json",
       "steps": 45,
       "taps": 96,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "36c149b1a759a42545fa0dd06ef99d12aa5591bd4978b69e30452302a1b3619e",
-      "updatedAt": "2026-12-30T20:39:25+08:00"
+      "sha256": "e3d61b9e2725e112216245d15905df4143f65f26bd3eed18f0fb5ce33aed1f40",
+      "updatedAt": "2026-12-31T22:09:49+08:00"
     },
     {
       "id": "steel_f23_status",
-      "name": "钢塔 F17/F23 状态层双波琵必过轴（全员要害无效·v1.6）",
+      "name": "钢塔 F17/F23 状态层双波琵必过轴（全员要害无效·v1.7）",
       "stage": "帕希欧高塔 钢系 F17/F23 (非异常妨害无效)",
       "file": "steel_f23_status.json",
       "steps": 45,
       "taps": 96,
       "resolution": "1200x2670",
       "gameSpeed": 3,
-      "sha256": "1b2c60bd69d10b37f3b06338b45a3c5474f93e3388192078cb6549aa7cef757b",
-      "updatedAt": "2026-12-30T21:03:16+08:00"
+      "sha256": "ea7519afc85976dde0827d885ea36b991fb8313ef5f43cdf8677fa8167095a7b",
+      "updatedAt": "2026-12-31T22:09:49+08:00"
     },
     {
       "id": "steel_f30_boss",
@@ -303,7 +411,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "75cc3e1e866a82c14086b3d0a2405afba330157829f7f79ed8da37e153acdff4",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "water_tower_f35_amm",
@@ -315,7 +423,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "5da27b88635b5a6a018ae0f62f8ba194bc0d9a09e4e6dd5ca271af8f38259200",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "water_tower_f37_amm",
@@ -327,7 +435,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "414245adcdbc89bf606dd9ae25e9bf45ac3a3abb50caf02921b0e7f6e688ebc3",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     },
     {
       "id": "water_tower_f39_amm",
@@ -339,7 +447,7 @@
       "resolution": "1200x2670",
       "gameSpeed": 3,
       "sha256": "9820864b13d3a3a8711fbcbf8fe318925c0de8ae4277abd8d5a5ec847e653b3d",
-      "updatedAt": "2026-12-26T20:49:01+08:00"
+      "updatedAt": "2026-12-30T20:41:55+08:00"
     }
   ]
 }
