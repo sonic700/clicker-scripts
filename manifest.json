@@ -3,7 +3,7 @@
   "repo": "sonic700/clicker-scripts",
   "branch": "main",
   "basePath": "",
-  "updatedAt": "2026-12-31T22:10:22+08:00",
+  "updatedAt": "2027-01-01T18:17:42+08:00",
   "scripts": [
     {
       "id": "dark_tower_f28",
@@ -100,6 +100,18 @@
       "gameSpeed": 3,
       "sha256": "73cc38925dd0edb5cd10f1be67e7e998771d32b30e50e85d0f3d2859e4d2f914",
       "updatedAt": "2026-12-30T20:41:55+08:00"
+    },
+    {
+      "id": "dc_ice_3v3_red_hilbert_kieran",
+      "name": "★冰系 3v3 伤害挑战（4宝赤红塔潜/1宝乌栗/3宝斗也 · 4拍21步 · 0抢拍）",
+      "stage": "伤害挑战 3v3 弱冰 · 小银 & 叉字蝠 (180s, bp=64133)",
+      "file": "dc_ice_3v3_red_hilbert_kieran.json",
+      "steps": 21,
+      "taps": 43,
+      "resolution": "1200x2670",
+      "gameSpeed": 3,
+      "sha256": "d7dab292736c37880eeae1c759731106c6b3a0ad370d9b79b2879ddbaf07a4cd",
+      "updatedAt": "2027-01-01T18:17:42+08:00"
     },
     {
       "id": "dc_steel_3v1_elio_poppy_gloria",
